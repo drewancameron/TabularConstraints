@@ -1,0 +1,6 @@
+checked,pmcid,pmid,doi,pubmed_record,correction_links,retrieved_xml
+2026-12-16,PMC11261082,39040339,10.1016/j.heliyon.2024.e33425,https://pubmed.ncbi.nlm.nih.gov/39040339/,0,https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=39040339&retmode=xml
+2026-12-16,PMC11054689,38674905,10.3390/nu16081215,https://pubmed.ncbi.nlm.nih.gov/38674905/,0,https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=38674905&retmode=xml
+2026-12-16,PMC11628244,39659624,10.3389/fmed.2024.1484071,https://pubmed.ncbi.nlm.nih.gov/39659624/,0,https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=39659624&retmode=xml
+2026-12-16,PMC11153174,38845863,10.1016/j.heliyon.2024.e31735,https://pubmed.ncbi.nlm.nih.gov/38845863/,0,https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=38845863&retmode=xml
+2026-12-16,PMC11616239,39633328,10.1186/s12883-024-03974-9,https://pubmed.ncbi.nlm.nih.gov/39633328/,0,https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=39633328&retmode=xml

@@ -1,0 +1,200 @@
+age,duration,occupancy,soap,meals,fruit,hygiene,trimming,cases,controls
+25–34,One and/or more than 1 year,< 10,Water and soap,Always,After washing,Clean,Trimmed,0,1
+35–44,One and/or more than 1 year,< 10,Water and soap,Always,After washing,Clean,Trimmed,0,1
+25–34,Less than 1 year,≥ 10,Water and soap,Always,After washing,Clean,Trimmed,0,1
+≥ 45,One and/or more than 1 year,≥ 10,Water and soap,Always,After washing,Clean,Trimmed,0,7
+18–24,One and/or more than 1 year,≥ 10,Water and soap,Always,After washing,Clean,Trimmed,0,1
+25–34,One and/or more than 1 year,≥ 10,Water and soap,Always,After washing,Clean,Trimmed,1,1
+35–44,One and/or more than 1 year,≥ 10,Water and soap,Always,After washing,Clean,Trimmed,0,2
+25–34,One and/or more than 1 year,< 10,Without soap,Always,After washing,Clean,Trimmed,0,3
+35–44,One and/or more than 1 year,< 10,Without soap,Always,After washing,Clean,Trimmed,0,1
+25–34,Less than 1 year,≥ 10,Without soap,Always,After washing,Clean,Trimmed,0,1
+25–34,One and/or more than 1 year,≥ 10,Without soap,Always,After washing,Clean,Trimmed,1,2
+35–44,One and/or more than 1 year,≥ 10,Without soap,Always,After washing,Clean,Trimmed,0,1
+18–24,One and/or more than 1 year,< 10,Water and soap,Sometimes,After washing,Clean,Trimmed,1,2
+25–34,Less than 1 year,≥ 10,Water and soap,Sometimes,After washing,Clean,Trimmed,0,6
+35–44,Less than 1 year,≥ 10,Water and soap,Sometimes,After washing,Clean,Trimmed,0,2
+18–24,One and/or more than 1 year,≥ 10,Water and soap,Sometimes,After washing,Clean,Trimmed,1,1
+35–44,One and/or more than 1 year,≥ 10,Water and soap,Sometimes,After washing,Clean,Trimmed,3,1
+≥ 45,One and/or more than 1 year,< 10,Without soap,Sometimes,After washing,Clean,Trimmed,1,0
+25–34,One and/or more than 1 year,< 10,Without soap,Sometimes,After washing,Clean,Trimmed,1,0
+≥ 45,Less than 1 year,≥ 10,Without soap,Sometimes,After washing,Clean,Trimmed,0,1
+18–24,Less than 1 year,≥ 10,Without soap,Sometimes,After washing,Clean,Trimmed,0,3
+25–34,Less than 1 year,≥ 10,Without soap,Sometimes,After washing,Clean,Trimmed,0,1
+35–44,Less than 1 year,≥ 10,Without soap,Sometimes,After washing,Clean,Trimmed,0,1
+≥ 45,One and/or more than 1 year,≥ 10,Without soap,Sometimes,After washing,Clean,Trimmed,0,1
+25–34,One and/or more than 1 year,≥ 10,Without soap,Sometimes,After washing,Clean,Trimmed,0,1
+35–44,One and/or more than 1 year,≥ 10,Without soap,Sometimes,After washing,Clean,Trimmed,1,1
+25–34,One and/or more than 1 year,< 10,Water and soap,Always,Without washing,Clean,Trimmed,0,1
+18–24,One and/or more than 1 year,< 10,Without soap,Always,Without washing,Clean,Trimmed,0,1
+25–34,One and/or more than 1 year,< 10,Without soap,Always,Without washing,Clean,Trimmed,0,1
+25–34,One and/or more than 1 year,≥ 10,Without soap,Always,Without washing,Clean,Trimmed,3,0
+18–24,One and/or more than 1 year,< 10,Water and soap,Sometimes,Without washing,Clean,Trimmed,1,1
+35–44,One and/or more than 1 year,≥ 10,Water and soap,Sometimes,Without washing,Clean,Trimmed,1,0
+35–44,Less than 1 year,< 10,Without soap,Sometimes,Without washing,Clean,Trimmed,0,1
+25–34,One and/or more than 1 year,< 10,Without soap,Sometimes,Without washing,Clean,Trimmed,0,1
+18–24,One and/or more than 1 year,< 10,Water and soap,Always,After washing,Not clean,Trimmed,1,0
+35–44,One and/or more than 1 year,< 10,Water and soap,Always,After washing,Not clean,Trimmed,0,1
+25–34,Less than 1 year,≥ 10,Water and soap,Always,After washing,Not clean,Trimmed,0,6
+35–44,Less than 1 year,≥ 10,Water and soap,Always,After washing,Not clean,Trimmed,0,3
+35–44,One and/or more than 1 year,≥ 10,Water and soap,Always,After washing,Not clean,Trimmed,0,1
+≥ 45,One and/or more than 1 year,< 10,Without soap,Always,After washing,Not clean,Trimmed,1,0
+18–24,One and/or more than 1 year,< 10,Without soap,Always,After washing,Not clean,Trimmed,0,1
+18–24,Less than 1 year,≥ 10,Without soap,Always,After washing,Not clean,Trimmed,0,1
+25–34,Less than 1 year,≥ 10,Without soap,Always,After washing,Not clean,Trimmed,0,1
+35–44,Less than 1 year,≥ 10,Without soap,Always,After washing,Not clean,Trimmed,0,3
+≥ 45,One and/or more than 1 year,≥ 10,Without soap,Always,After washing,Not clean,Trimmed,0,1
+25–34,One and/or more than 1 year,≥ 10,Without soap,Always,After washing,Not clean,Trimmed,0,1
+35–44,One and/or more than 1 year,≥ 10,Without soap,Always,After washing,Not clean,Trimmed,2,0
+≥ 45,Less than 1 year,< 10,Water and soap,Sometimes,After washing,Not clean,Trimmed,0,1
+18–24,One and/or more than 1 year,< 10,Water and soap,Sometimes,After washing,Not clean,Trimmed,1,1
+25–34,One and/or more than 1 year,< 10,Water and soap,Sometimes,After washing,Not clean,Trimmed,1,0
+35–44,One and/or more than 1 year,< 10,Water and soap,Sometimes,After washing,Not clean,Trimmed,1,0
+≥ 45,Less than 1 year,≥ 10,Water and soap,Sometimes,After washing,Not clean,Trimmed,0,1
+≥ 45,One and/or more than 1 year,≥ 10,Water and soap,Sometimes,After washing,Not clean,Trimmed,0,1
+25–34,One and/or more than 1 year,≥ 10,Water and soap,Sometimes,After washing,Not clean,Trimmed,0,2
+≥ 45,Less than 1 year,< 10,Without soap,Sometimes,After washing,Not clean,Trimmed,0,1
+18–24,Less than 1 year,< 10,Without soap,Sometimes,After washing,Not clean,Trimmed,0,1
+≥ 45,One and/or more than 1 year,< 10,Without soap,Sometimes,After washing,Not clean,Trimmed,2,0
+25–34,Less than 1 year,≥ 10,Without soap,Sometimes,After washing,Not clean,Trimmed,2,1
+35–44,Less than 1 year,≥ 10,Without soap,Sometimes,After washing,Not clean,Trimmed,1,1
+25–34,One and/or more than 1 year,< 10,Water and soap,Always,Without washing,Not clean,Trimmed,0,2
+≥ 45,One and/or more than 1 year,≥ 10,Water and soap,Always,Without washing,Not clean,Trimmed,0,1
+35–44,One and/or more than 1 year,≥ 10,Water and soap,Always,Without washing,Not clean,Trimmed,1,0
+25–34,Less than 1 year,< 10,Without soap,Always,Without washing,Not clean,Trimmed,0,1
+18–24,One and/or more than 1 year,< 10,Without soap,Always,Without washing,Not clean,Trimmed,1,0
+25–34,One and/or more than 1 year,< 10,Without soap,Always,Without washing,Not clean,Trimmed,0,1
+35–44,One and/or more than 1 year,< 10,Without soap,Always,Without washing,Not clean,Trimmed,1,0
+25–34,Less than 1 year,< 10,Water and soap,Sometimes,Without washing,Not clean,Trimmed,0,2
+≥ 45,One and/or more than 1 year,< 10,Water and soap,Sometimes,Without washing,Not clean,Trimmed,0,1
+25–34,One and/or more than 1 year,< 10,Water and soap,Sometimes,Without washing,Not clean,Trimmed,0,1
+≥ 45,Less than 1 year,< 10,Without soap,Sometimes,Without washing,Not clean,Trimmed,1,1
+18–24,Less than 1 year,< 10,Without soap,Sometimes,Without washing,Not clean,Trimmed,4,0
+25–34,Less than 1 year,< 10,Without soap,Sometimes,Without washing,Not clean,Trimmed,1,0
+≥ 45,One and/or more than 1 year,< 10,Without soap,Sometimes,Without washing,Not clean,Trimmed,1,0
+25–34,Less than 1 year,≥ 10,Without soap,Sometimes,Without washing,Not clean,Trimmed,0,2
+35–44,Less than 1 year,≥ 10,Without soap,Sometimes,Without washing,Not clean,Trimmed,0,1
+≥ 45,One and/or more than 1 year,< 10,Water and soap,Always,After washing,Clean,Untrimmed,0,2
+18–24,One and/or more than 1 year,< 10,Water and soap,Always,After washing,Clean,Untrimmed,0,2
+25–34,One and/or more than 1 year,< 10,Water and soap,Always,After washing,Clean,Untrimmed,1,0
+35–44,One and/or more than 1 year,< 10,Water and soap,Always,After washing,Clean,Untrimmed,0,1
+25–34,Less than 1 year,≥ 10,Water and soap,Always,After washing,Clean,Untrimmed,0,9
+35–44,Less than 1 year,≥ 10,Water and soap,Always,After washing,Clean,Untrimmed,0,4
+≥ 45,One and/or more than 1 year,≥ 10,Water and soap,Always,After washing,Clean,Untrimmed,1,0
+35–44,One and/or more than 1 year,≥ 10,Water and soap,Always,After washing,Clean,Untrimmed,1,3
+≥ 45,One and/or more than 1 year,< 10,Without soap,Always,After washing,Clean,Untrimmed,1,1
+35–44,One and/or more than 1 year,< 10,Without soap,Always,After washing,Clean,Untrimmed,1,0
+25–34,Less than 1 year,≥ 10,Without soap,Always,After washing,Clean,Untrimmed,1,3
+35–44,Less than 1 year,≥ 10,Without soap,Always,After washing,Clean,Untrimmed,1,3
+≥ 45,One and/or more than 1 year,≥ 10,Without soap,Always,After washing,Clean,Untrimmed,0,1
+25–34,One and/or more than 1 year,≥ 10,Without soap,Always,After washing,Clean,Untrimmed,2,1
+35–44,One and/or more than 1 year,≥ 10,Without soap,Always,After washing,Clean,Untrimmed,2,1
+≥ 45,Less than 1 year,≥ 10,Water and soap,Sometimes,After washing,Clean,Untrimmed,0,1
+18–24,Less than 1 year,≥ 10,Water and soap,Sometimes,After washing,Clean,Untrimmed,0,2
+25–34,Less than 1 year,≥ 10,Water and soap,Sometimes,After washing,Clean,Untrimmed,0,1
+35–44,Less than 1 year,≥ 10,Water and soap,Sometimes,After washing,Clean,Untrimmed,2,1
+≥ 45,One and/or more than 1 year,≥ 10,Water and soap,Sometimes,After washing,Clean,Untrimmed,0,1
+25–34,One and/or more than 1 year,≥ 10,Water and soap,Sometimes,After washing,Clean,Untrimmed,3,0
+25–34,Less than 1 year,< 10,Without soap,Sometimes,After washing,Clean,Untrimmed,0,4
+≥ 45,One and/or more than 1 year,< 10,Without soap,Sometimes,After washing,Clean,Untrimmed,0,1
+18–24,One and/or more than 1 year,< 10,Without soap,Sometimes,After washing,Clean,Untrimmed,1,0
+25–34,One and/or more than 1 year,< 10,Without soap,Sometimes,After washing,Clean,Untrimmed,0,2
+≥ 45,Less than 1 year,≥ 10,Without soap,Sometimes,After washing,Clean,Untrimmed,2,1
+25–34,Less than 1 year,≥ 10,Without soap,Sometimes,After washing,Clean,Untrimmed,1,2
+35–44,Less than 1 year,≥ 10,Without soap,Sometimes,After washing,Clean,Untrimmed,0,1
+≥ 45,One and/or more than 1 year,≥ 10,Without soap,Sometimes,After washing,Clean,Untrimmed,1,1
+35–44,One and/or more than 1 year,≥ 10,Without soap,Sometimes,After washing,Clean,Untrimmed,0,3
+18–24,One and/or more than 1 year,< 10,Water and soap,Always,Without washing,Clean,Untrimmed,0,2
+25–34,Less than 1 year,≥ 10,Water and soap,Always,Without washing,Clean,Untrimmed,0,1
+≥ 45,One and/or more than 1 year,≥ 10,Water and soap,Always,Without washing,Clean,Untrimmed,1,1
+25–34,One and/or more than 1 year,≥ 10,Water and soap,Always,Without washing,Clean,Untrimmed,1,0
+35–44,One and/or more than 1 year,≥ 10,Water and soap,Always,Without washing,Clean,Untrimmed,1,1
+18–24,One and/or more than 1 year,< 10,Without soap,Always,Without washing,Clean,Untrimmed,3,0
+25–34,One and/or more than 1 year,< 10,Without soap,Always,Without washing,Clean,Untrimmed,1,1
+25–34,Less than 1 year,≥ 10,Without soap,Always,Without washing,Clean,Untrimmed,0,1
+≥ 45,One and/or more than 1 year,≥ 10,Without soap,Always,Without washing,Clean,Untrimmed,1,1
+25–34,One and/or more than 1 year,≥ 10,Without soap,Always,Without washing,Clean,Untrimmed,0,1
+35–44,One and/or more than 1 year,≥ 10,Without soap,Always,Without washing,Clean,Untrimmed,0,1
+18–24,Less than 1 year,< 10,Water and soap,Sometimes,Without washing,Clean,Untrimmed,0,1
+25–34,Less than 1 year,< 10,Water and soap,Sometimes,Without washing,Clean,Untrimmed,0,2
+35–44,Less than 1 year,< 10,Water and soap,Sometimes,Without washing,Clean,Untrimmed,0,3
+≥ 45,One and/or more than 1 year,< 10,Water and soap,Sometimes,Without washing,Clean,Untrimmed,0,4
+18–24,One and/or more than 1 year,< 10,Water and soap,Sometimes,Without washing,Clean,Untrimmed,2,2
+25–34,One and/or more than 1 year,< 10,Water and soap,Sometimes,Without washing,Clean,Untrimmed,0,1
+25–34,Less than 1 year,≥ 10,Water and soap,Sometimes,Without washing,Clean,Untrimmed,1,1
+18–24,One and/or more than 1 year,≥ 10,Water and soap,Sometimes,Without washing,Clean,Untrimmed,0,1
+≥ 45,Less than 1 year,< 10,Without soap,Sometimes,Without washing,Clean,Untrimmed,0,1
+18–24,Less than 1 year,< 10,Without soap,Sometimes,Without washing,Clean,Untrimmed,0,4
+25–34,Less than 1 year,< 10,Without soap,Sometimes,Without washing,Clean,Untrimmed,1,1
+18–24,One and/or more than 1 year,< 10,Without soap,Sometimes,Without washing,Clean,Untrimmed,1,1
+25–34,One and/or more than 1 year,< 10,Without soap,Sometimes,Without washing,Clean,Untrimmed,5,1
+18–24,Less than 1 year,≥ 10,Without soap,Sometimes,Without washing,Clean,Untrimmed,0,1
+25–34,Less than 1 year,≥ 10,Without soap,Sometimes,Without washing,Clean,Untrimmed,0,1
+35–44,Less than 1 year,≥ 10,Without soap,Sometimes,Without washing,Clean,Untrimmed,0,1
+35–44,One and/or more than 1 year,≥ 10,Without soap,Sometimes,Without washing,Clean,Untrimmed,0,1
+25–34,Less than 1 year,< 10,Water and soap,Always,After washing,Not clean,Untrimmed,0,1
+35–44,Less than 1 year,< 10,Water and soap,Always,After washing,Not clean,Untrimmed,0,3
+≥ 45,One and/or more than 1 year,< 10,Water and soap,Always,After washing,Not clean,Untrimmed,0,2
+18–24,One and/or more than 1 year,< 10,Water and soap,Always,After washing,Not clean,Untrimmed,4,2
+25–34,Less than 1 year,≥ 10,Water and soap,Always,After washing,Not clean,Untrimmed,0,1
+35–44,Less than 1 year,≥ 10,Water and soap,Always,After washing,Not clean,Untrimmed,0,3
+≥ 45,One and/or more than 1 year,≥ 10,Water and soap,Always,After washing,Not clean,Untrimmed,1,0
+25–34,One and/or more than 1 year,≥ 10,Water and soap,Always,After washing,Not clean,Untrimmed,2,0
+25–34,Less than 1 year,< 10,Without soap,Always,After washing,Not clean,Untrimmed,0,1
+18–24,One and/or more than 1 year,< 10,Without soap,Always,After washing,Not clean,Untrimmed,0,4
+25–34,One and/or more than 1 year,< 10,Without soap,Always,After washing,Not clean,Untrimmed,1,0
+≥ 45,Less than 1 year,≥ 10,Without soap,Always,After washing,Not clean,Untrimmed,1,2
+18–24,Less than 1 year,≥ 10,Without soap,Always,After washing,Not clean,Untrimmed,0,1
+25–34,Less than 1 year,≥ 10,Without soap,Always,After washing,Not clean,Untrimmed,2,0
+35–44,Less than 1 year,≥ 10,Without soap,Always,After washing,Not clean,Untrimmed,3,0
+≥ 45,One and/or more than 1 year,≥ 10,Without soap,Always,After washing,Not clean,Untrimmed,3,1
+18–24,One and/or more than 1 year,≥ 10,Without soap,Always,After washing,Not clean,Untrimmed,0,1
+25–34,One and/or more than 1 year,≥ 10,Without soap,Always,After washing,Not clean,Untrimmed,1,0
+≥ 45,Less than 1 year,< 10,Water and soap,Sometimes,After washing,Not clean,Untrimmed,0,2
+18–24,Less than 1 year,< 10,Water and soap,Sometimes,After washing,Not clean,Untrimmed,0,1
+25–34,Less than 1 year,< 10,Water and soap,Sometimes,After washing,Not clean,Untrimmed,1,0
+18–24,One and/or more than 1 year,< 10,Water and soap,Sometimes,After washing,Not clean,Untrimmed,1,0
+25–34,One and/or more than 1 year,< 10,Water and soap,Sometimes,After washing,Not clean,Untrimmed,4,1
+≥ 45,Less than 1 year,≥ 10,Water and soap,Sometimes,After washing,Not clean,Untrimmed,2,0
+18–24,Less than 1 year,≥ 10,Water and soap,Sometimes,After washing,Not clean,Untrimmed,0,1
+25–34,Less than 1 year,≥ 10,Water and soap,Sometimes,After washing,Not clean,Untrimmed,1,2
+35–44,Less than 1 year,≥ 10,Water and soap,Sometimes,After washing,Not clean,Untrimmed,4,0
+25–34,One and/or more than 1 year,≥ 10,Water and soap,Sometimes,After washing,Not clean,Untrimmed,1,0
+18–24,Less than 1 year,< 10,Without soap,Sometimes,After washing,Not clean,Untrimmed,0,1
+25–34,Less than 1 year,< 10,Without soap,Sometimes,After washing,Not clean,Untrimmed,0,2
+18–24,One and/or more than 1 year,< 10,Without soap,Sometimes,After washing,Not clean,Untrimmed,3,1
+25–34,One and/or more than 1 year,< 10,Without soap,Sometimes,After washing,Not clean,Untrimmed,3,0
+≥ 45,Less than 1 year,≥ 10,Without soap,Sometimes,After washing,Not clean,Untrimmed,1,0
+25–34,Less than 1 year,≥ 10,Without soap,Sometimes,After washing,Not clean,Untrimmed,2,0
+35–44,Less than 1 year,≥ 10,Without soap,Sometimes,After washing,Not clean,Untrimmed,5,3
+18–24,One and/or more than 1 year,≥ 10,Without soap,Sometimes,After washing,Not clean,Untrimmed,1,1
+35–44,Less than 1 year,< 10,Water and soap,Always,Without washing,Not clean,Untrimmed,0,1
+25–34,One and/or more than 1 year,< 10,Water and soap,Always,Without washing,Not clean,Untrimmed,2,1
+≥ 45,Less than 1 year,≥ 10,Water and soap,Always,Without washing,Not clean,Untrimmed,0,1
+18–24,Less than 1 year,≥ 10,Water and soap,Always,Without washing,Not clean,Untrimmed,0,3
+25–34,Less than 1 year,≥ 10,Water and soap,Always,Without washing,Not clean,Untrimmed,1,0
+35–44,Less than 1 year,≥ 10,Water and soap,Always,Without washing,Not clean,Untrimmed,1,0
+25–34,One and/or more than 1 year,≥ 10,Water and soap,Always,Without washing,Not clean,Untrimmed,0,1
+35–44,One and/or more than 1 year,≥ 10,Water and soap,Always,Without washing,Not clean,Untrimmed,1,0
+18–24,Less than 1 year,< 10,Without soap,Always,Without washing,Not clean,Untrimmed,0,3
+25–34,Less than 1 year,< 10,Without soap,Always,Without washing,Not clean,Untrimmed,0,2
+35–44,Less than 1 year,< 10,Without soap,Always,Without washing,Not clean,Untrimmed,1,0
+25–34,One and/or more than 1 year,< 10,Without soap,Always,Without washing,Not clean,Untrimmed,1,8
+18–24,Less than 1 year,≥ 10,Without soap,Always,Without washing,Not clean,Untrimmed,1,0
+25–34,Less than 1 year,≥ 10,Without soap,Always,Without washing,Not clean,Untrimmed,1,1
+35–44,One and/or more than 1 year,≥ 10,Without soap,Always,Without washing,Not clean,Untrimmed,0,1
+18–24,Less than 1 year,< 10,Water and soap,Sometimes,Without washing,Not clean,Untrimmed,1,1
+25–34,Less than 1 year,< 10,Water and soap,Sometimes,Without washing,Not clean,Untrimmed,6,1
+≥ 45,One and/or more than 1 year,< 10,Water and soap,Sometimes,Without washing,Not clean,Untrimmed,0,1
+18–24,One and/or more than 1 year,< 10,Water and soap,Sometimes,Without washing,Not clean,Untrimmed,0,1
+25–34,One and/or more than 1 year,< 10,Water and soap,Sometimes,Without washing,Not clean,Untrimmed,3,1
+≥ 45,Less than 1 year,≥ 10,Water and soap,Sometimes,Without washing,Not clean,Untrimmed,0,1
+35–44,Less than 1 year,≥ 10,Water and soap,Sometimes,Without washing,Not clean,Untrimmed,0,1
+≥ 45,Less than 1 year,< 10,Without soap,Sometimes,Without washing,Not clean,Untrimmed,2,0
+18–24,Less than 1 year,< 10,Without soap,Sometimes,Without washing,Not clean,Untrimmed,0,1
+25–34,Less than 1 year,< 10,Without soap,Sometimes,Without washing,Not clean,Untrimmed,0,1
+18–24,One and/or more than 1 year,< 10,Without soap,Sometimes,Without washing,Not clean,Untrimmed,16,3
+25–34,One and/or more than 1 year,< 10,Without soap,Sometimes,Without washing,Not clean,Untrimmed,5,0
+25–34,Less than 1 year,≥ 10,Without soap,Sometimes,Without washing,Not clean,Untrimmed,0,1
+35–44,Less than 1 year,≥ 10,Without soap,Sometimes,Without washing,Not clean,Untrimmed,0,2
+35–44,One and/or more than 1 year,≥ 10,Without soap,Sometimes,Without washing,Not clean,Untrimmed,0,1

@@ -1,0 +1,14 @@
+model,variable,level,reference,aor,al,au,min_se,printed_min_or,printed_max_or,printed,wider_min_or,wider_max_or,wider
+Table4,age,25–34,15–24,1.82,0.78,5.22,0.451182420262,2.010379317442,1.825,wald_symmetry,1.987963782366,1.84,wald_symmetry
+Table4,age,> = 35,15–24,2.53,0.93,6.86,0.4551256007103,2.525,2.533530145864,open,2.51,2.55,open
+Table4,child_DDS,High (≥4),Low(<4),0.37,0.22,0.61,0.2248314950401,0.365,0.3719879030291,open,0.3515,0.3814839446163,open
+Table4,education,Able to read and write,Unable to read and write,1.06,0.40,2.81,0.4399671896246,1.055,1.065,open,1.04,1.08,open
+Table4,education,Primary education,Unable to read and write,0.59,0.41,1.95,0.359341264211,0.8875387315492,0.595,wald_symmetry,0.8675828490698,0.61,wald_symmetry
+Table4,education,Secondary education,Unable to read and write,0.46,0.27,1.18,0.3289644245091,0.5580098565438,0.465,wald_symmetry,0.5454722724392,0.48,wald_symmetry
+Table4,education,College and above,Unable to read and write,0.26,0.12,0.54,0.3510086523106,0.255,0.2610076627228,open,0.247,0.2656313234541,open
+Table4,child_sex,Female,Male,0.63,0.44,1.14,0.2214283922444,0.7026556767009,0.635,wald_symmetry,0.6858571279793,0.65,wald_symmetry
+Table4,food_security,Food secured,Food insecure,1.96,1.13,3.39,0.2422337006679,1.955,1.962988792632,open,1.94,1.98,open
+Table4,wealth,Poor,Poorest,0.48,0.32,1.95,0.4191848075696,0.782735587539,0.485,wald_symmetry,0.765976500945,0.5,wald_symmetry
+Table4,wealth,Middle,Poorest,1.03,0.60,3.12,0.3679017803796,1.361405523714,1.035,wald_symmetry,1.340895223349,1.05,wald_symmetry
+Table4,wealth,Rich,Poorest,1.01,0.65,3.56,0.3461546505664,1.514257243668,1.015,wald_symmetry,1.493385415758,1.03,wald_symmetry
+Table4,wealth,Richest,Poorest,2.72,2.01,5.63,0.3390236303877,3.896653727458,2.725,wald_symmetry,3.867501704559,2.74,wald_symmetry

@@ -1,0 +1,8 @@
+model,variable,cases,controls,n
+isolation,residence,34,48,82
+isolation,barriers,34,48,82
+isolation,interest,34,48,82
+loneliness,frailty,30,52,82
+loneliness,boredom,30,52,82
+loneliness,livability,30,52,82
+loneliness,knowledge,30,52,82

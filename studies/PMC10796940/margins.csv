@@ -1,0 +1,8 @@
+model,variable,cases,controls,n
+depression,education,220,200,420
+depression,work,220,200,420
+depression,chat,220,200,420
+depression,psych_family,220,200,420
+depression,recent_cd4,220,200,420
+depression,months_art,220,200,420
+depression,ncd,220,200,420

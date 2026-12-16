@@ -1,0 +1,7 @@
+372837285 tables, 350363328 positive, 22473957 with a zero
+printed odds 31 with OR ties: 0
+printed joint 1 with OR ties: 0
+wider odds 36418 with OR ties: 22
+wider joint 543 with OR ties: 0
+printed smallest CI boundary gap among OR matches: 0.00002451751404082418800103366217494104036024702559
+wider smallest CI boundary gap among OR matches: 1.1725367809065193168178370652917075185493539E-7

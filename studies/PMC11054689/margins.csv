@@ -1,0 +1,8 @@
+model,variable,cases,controls,n
+Table5,gender,375,96,471
+Table5,location,375,96,471
+Table5,activity,375,96,471
+Table5,food_source,375,96,471
+Table5,ads,375,96,471
+Table5,likes,375,96,471
+Table5,appetite,375,96,471

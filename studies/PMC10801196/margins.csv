@@ -1,0 +1,10 @@
+model,variable,cases,controls,n
+relapse,age,112,206,318
+relapse,education,112,206,318
+relapse,diarrhea,112,206,318
+relapse,vaccine,112,206,318
+relapse,interval,112,206,318
+relapse,muac,112,206,318
+relapse,whz,112,206,318
+relapse,weeks,112,206,318
+relapse,wealth,206,112,318

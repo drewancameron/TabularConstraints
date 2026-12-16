@@ -1,0 +1,17 @@
+model,variable,level,reference,cases,controls,cor,cl,cu,aor,al,au
+work,age,23_30,0,132,19,3.64,1.52,8.72,1.37,0.23,8.05
+work,age,31_35,0,35,8,2.29,0.80,6.61,2.22,0.49,10.14
+work,age,ge36,1,21,11,,,,,,
+work,experience,lt1,0,67,9,4.14,1.13,15.11,5.53,0.59,51.74
+work,experience,1_5,0,88,12,4.07,1.17,14.20,3.89,0.50,30.37
+work,experience,6_10,0,24,12,1.11,0.31,4.05,1.12,0.21,5.99
+work,experience,gt10,1,9,5,,,,,,
+work,position,staff,0,149,22,2.78,1.33,5.79,1.70,0.65,4.43
+work,position,manager,1,39,16,,,,,,
+work,workdays,5,1,14,10,,,,,,
+work,workdays,6,0,123,20,4.39,1.72,11.23,5.78,1.96,17.06
+work,workdays,7,0,51,8,4.55,1.51,13.71,8.38,1.99,35.27
+work,staffing,1_2,0,111,15,2.34,0.81,6.78,2.03,0.56,7.35
+work,staffing,3_4,0,48,9,1.68,0.53,5.38,1.15,0.30,4.41
+work,staffing,5_6,0,10,8,0.40,0.11,1.46,0.741,0.15,3.67
+work,staffing,gt6,1,19,6,,,,,,

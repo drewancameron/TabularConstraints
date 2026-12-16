@@ -1,0 +1,15 @@
+pmcid,model,assignment,printed,wider,decisive_evidence,conditional_result
+PMC11518758,isolation,primary,incompatible,compatible,Exhaustive count-table enumeration,158 wider matches from one pool
+PMC11518758,loneliness,secondary,incompatible,incompatible,Boredom log-Wald symmetry fails,Separate from isolation
+PMC11574394,ebf,primary,incompatible,incompatible,Room crude mismatch and adjusted score contradiction,27 and 99 room event counts allow 24 of 24 components
+PMC11349100,adequate,primary,incompatible,compatible,Verified count tables,All 48 specified overlaps
+PMC10801196,relapse,primary,incompatible,incompatible,Wealth outcome totals reversed versus other blocks,Wealth reversal permits 102 of 102 components using counts with inconsistent duplicate percentages set aside
+PMC11368320,underweight,primary,incompatible,incompatible,Morbidity totals and group sizes conflict,No socioeconomic split passes both endpoints and estimate in either orientation
+PMC11524500,S1M4,primary,incompatible,compatible,Exhaustive enumeration and individual sandwich refits,2003 wider allocations with 8 possible overlap pairs
+PMC11430934,work,primary,incompatible,unresolved,Crude rounding excludes printing but wider joint search inconclusive,All 11 adjusted points achieved without requiring adjusted endpoints
+PMC11075266,prenatal,primary,incompatible,incompatible,Multiple count and log-Wald conflicts,Three hypothetical count changes and two free components permit other 82
+PMC10920864,initial,primary,incompatible,incompatible,Ordinary logistic enumeration and paired information bound,Persists under one missing liver case with or without dropping its control
+PMC10805850,poor_selfcare,primary,incompatible,incompatible,26 versus 226 participants,Table 4 counts permit 72 of 72 components
+PMC11499910,disability,primary,incompatible,incompatible,Divorce adjusted log-Wald symmetry fails,59 of 60 with upper endpoint free
+PMC11552219,orthostatic,primary,incompatible,incompatible,Conflicting treatment counts and adjusted score signs,All 44 missingness margins fail even after relaxing treatment overlap constraints
+PMC11260697,delay,primary,incompatible,incompatible,Education crude upper limit fails,59 of 60 with upper endpoint free

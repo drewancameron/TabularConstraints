@@ -1,0 +1,8 @@
+variable,contrast,level_yes,level_no,reference_yes,reference_no,cor,cor_lower,cor_upper,aor,aor_lower,aor_upper
+Sex,Female vs male,55,136,116,105,2.73,1.81,4.12,2.43,1.57,3.75
+Comorbid psychosis,Yes vs no,106,183,65,58,1.93,1.26,2.97,1.89,1.19,2.99
+Comorbid anxiety,Yes vs no,57,115,114,126,1.83,1.22,2.74,1.55,0.99,2.41
+Comorbid medical illness,Yes vs no,72,137,99,104,1.81,1.22,2.69,1.67,1.09,2.55
+Family history of mental illness,Yes vs no,115,192,56,49,1.91,1.22,2.99,2.27,1.38,3.74
+History of admission,Yes vs no,68,125,103,116,1.63,1.01,3.00,1.52,0.76,2.87
+Current cigarette smoking,Yes vs no,69,130,104,109,1.79,1.02,3.10,1.64,0.87,3.09

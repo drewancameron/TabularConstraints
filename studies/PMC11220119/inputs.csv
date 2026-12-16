@@ -1,0 +1,23 @@
+model,variable,level,reference,cases,controls,cor,cl,cu,aor,al,au
+T2,sex,Female,1,93,5218,,,,,,
+T2,sex,Male,0,1624,23809,3.83,3.10,4.73,2.12,1.69,2.66
+T2,marital,Single,1,930,11236,,,,,,
+T2,marital,Married,0,457,12437,0.44,0.40,0.50,0.67,0.58,0.76
+T2,marital,Divorced/separated,0,330,5354,0.75,0.65,0.85,0.99,0.86,1.14
+T2,education,Primary school/illiteracy,1,208,6716,,,,,,
+T2,education,Junior high school,0,597,9917,1.94,1.66,2.28,1.37,1.16,1.62
+T2,education,High school and junior college,0,388,5542,2.26,1.90,2.69,1.23,1.02,1.49
+T2,education,College,0,524,6852,2.47,2.10,2.91,1.13,0.94,1.37
+T2,route,Heterosexual,1,557,16074,,,,,,
+T2,route,Homosexual,0,1151,12590,2.64,2.38,2.93,1.80,1.60,2.04
+T2,route,Others,0,9,363,0.72,0.37,1.39,0.76,0.39,1.49
+T2,residence,Local,1,1402,24221,,,,,,
+T2,residence,Other city of Zhejiang,0,123,2247,0.95,0.78,1.14,0.90,0.75,1.10
+T2,residence,Other province,0,192,2559,1.30,1.11,1.52,1.29,1.11,1.51
+T2,history,No,1,1009,20709,,,,,,
+T2,history,Yes,0,549,5205,2.17,1.94,2.41,1.95,1.75,2.18
+T2,history,Unknown,0,159,3113,1.05,0.88,1.24,1.17,0.98,1.39
+T2,institution,CDC,0,230,3917,1.64,0.99,2.70,2.01,1.21,3.33
+T2,institution,Municipal hospital,0,532,7289,2.04,1.25,3.33,2.16,1.31,3.55
+T2,institution,County hospital,0,938,17347,1.51,0.93,2.46,1.93,1.18,3.16
+T2,institution,Community health service center,1,17,474,,,,,,

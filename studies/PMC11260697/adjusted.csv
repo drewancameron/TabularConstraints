@@ -1,0 +1,11 @@
+model,variable,level,reference,aor,al,au,min_se,printed_min_or,printed_max_or,printed,wider_min_or,wider_max_or,wider
+delay,age,ge35,y15_24,2.23,1.26,3.95,0.2518014965546,2.225078650295,2.235,open,2.21,2.25,open
+delay,age,y25_34,y15_24,1.02,0.64,1.62,0.2137462282919,1.015,1.023779761472,open,1,1.04,open
+delay,education,secondary_plus,none,2.72,1.55,4.74,0.2402122639031,2.715,2.716334846811,open,2.7,2.733715420449,open
+delay,education,primary,none,0.99,0.52,1.89,0.2966512354797,0.9852791482621,0.995,open,0.97,1.01,open
+delay,condom,no,yes,1.63,1.05,2.55,0.2064581329715,1.630805015935,1.635,open,1.614280025274,1.65,open
+delay,travel,ge60,lt60,4.30,1.70,10.89,0.4486059749832,4.295355049353,4.305,open,4.28,4.32,open
+delay,approach,neutral,caring,2.04,0.97,4.29,0.3699348056479,2.035,2.045,open,2.02,2.06,open
+delay,approach,unfriendly,caring,1.14,0.76,1.72,0.1953906804469,1.137903774491,1.145,open,1.121605991425,1.16,open
+delay,cbhi,member,nonmember,1.18,0.75,1.86,0.1852292093735,1.175574327722,1.185,open,1.16,1.2,open
+delay,distance,ge10,lt10,1.23,0.61,2.48,0.3008172689739,1.225,1.235,open,1.21,1.25,open

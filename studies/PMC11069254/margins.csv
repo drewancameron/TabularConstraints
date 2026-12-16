@@ -1,0 +1,8 @@
+model,variable,cases,controls,n
+antenatal,age,361,99,460
+antenatal,residence,361,99,460
+antenatal,income,361,99,460
+antenatal,employment,361,99,460
+antenatal,husband,361,99,460
+antenatal,sex_last_week,361,99,460
+antenatal,trauma_last_month,361,99,460

@@ -1,0 +1,25 @@
+model,variable,cases,controls,n
+ida,Age (months),151,213,364
+ida,Sex,151,213,364
+ida,Gestation age (at birth),151,213,364
+ida,Birth weight (kg),151,213,364
+ida,Maternal age (years),151,213,364
+ida,Maternal level of education,151,213,364
+ida,Maternal occupation,151,213,364
+ida,Stunted,151,213,364
+ida,Wasted,151,213,364
+ida,HIV status,151,213,364
+ida,Pneumonia,151,213,364
+ida,Current fever,151,213,364
+ida,History of fever in last 2 weeks,151,213,364
+ida,Current diarrhoea episode,151,213,364
+ida,Diarrhoea history in last 2 weeks,151,213,364
+ida,Deworming in last 3 months,151,213,364
+ida,Exclusive breastfeeding,151,213,364
+ida,Dietary diversity,151,213,364
+ida,Acceptable meal frequency,151,213,364
+ida,Meat,151,213,364
+ida,Fish,151,213,364
+ida,Vegetables,151,213,364
+ida,Chicken,151,213,364
+ida,Fruits,151,213,364

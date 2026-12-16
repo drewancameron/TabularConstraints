@@ -1,0 +1,33 @@
+table,xml_row,variable,level,quantity,published,model_cells,counts_equal,published_pct,denominator,calculated_pct,rounding_match
+2,0,sex,Male,N,210,210,True,58.3,360,58.333333333333336,True
+2,1,sex,Female,N,150,150,True,41.7,360,41.666666666666664,True
+3,0,workplace,Tertiary hospital,N,212,212,True,58.9,360,58.888888888888886,True
+3,1,workplace,Primary hospital,N,148,148,True,41.1,360,41.111111111111114,True
+2,12,children,Yes,N,176,176,True,48.9,360,48.888888888888886,True
+2,13,children,No,N,184,184,True,51.1,360,51.111111111111114,True
+3,15,night,Yes,N,65,65,True,18.1,360,18.055555555555557,True
+3,16,night,No,N,295,295,True,81.9,360,81.94444444444444,True
+4,2,satisfaction,Good,N,234,234,True,65,360,65.0,True
+4,3,satisfaction,Poor,N,126,126,True,35,360,35.0,True
+3,21,abuse,Yes,N,145,145,True,40.3,360,40.27777777777778,True
+3,22,abuse,No,N,215,215,True,59.7,360,59.72222222222222,True
+3,23,difficulty,High,N,214,214,True,59.4,360,59.44444444444444,True
+3,24,difficulty,Low,N,146,146,True,40.8,360,40.55555555555556,False
+4,0,resources,Satisfactory,N,71,71,True,19.7,360,19.72222222222222,True
+4,1,resources,Unsatisfactory,N,289,289,True,80.3,360,80.27777777777777,True
+4,4,superiors,Satisfactory,N,250,250,True,69.4,360,69.44444444444444,True
+4,5,superiors,Unsatisfactory,N,110,110,True,30.6,360,30.555555555555557,True
+4,6,physicians,Satisfactory,N,287,287,True,79.7,360,79.72222222222223,True
+4,7,physicians,Unsatisfactory,N,73,73,True,20.3,360,20.27777777777778,True
+4,10,promotion,Yes,N,262,262,True,72.8,360,72.77777777777777,True
+4,11,promotion,No,N,98,98,True,27.2,360,27.22222222222222,True
+4,16,development,Yes,N,187,187,True,51.9,360,51.94444444444444,True
+4,17,development,No,N,173,173,True,48.1,360,48.05555555555556,True
+5,4,alcohol,Yes,N,27,27,True,7.5,360,7.5,True
+5,5,alcohol,No,N,333,333,True,92.5,360,92.5,True
+5,10,support,Good,N,198,198,True,55,360,55.0,True
+5,11,support,Poor,N,162,162,True,45,360,45.0,True
+5,12,anxiety,Yes,N,185,185,True,51.4,360,51.388888888888886,True
+5,13,anxiety,No,N,175,175,True,48.6,360,48.611111111111114,True
+5,14,depression,Yes,N,188,188,True,52.2,360,52.22222222222222,True
+5,15,depression,No,N,172,172,True,47.8,360,47.77777777777778,True

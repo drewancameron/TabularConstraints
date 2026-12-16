@@ -1,0 +1,14 @@
+block,category,n
+type,CCB_ACEi_HCT,22
+type,CCB_ACEi,52
+type,CCB_HCT,19
+type,HCT_ACEi,30
+type,ACEi_alone,43
+type,CCB_alone,53
+type,HCT_alone,18
+type,BB_alone,2
+type,ARB_alone,2
+drugs,1,95
+drugs,2,115
+drugs,3,29
+drugs,4,1

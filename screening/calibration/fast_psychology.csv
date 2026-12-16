@@ -1,0 +1,26 @@
+pmcid,decision,locator,reason
+PMC10836403,forward,"Table 2, Age 60–64 row",Depressive symptoms Yes 64 (43.5%) and No 83 (56.5%) are actual outcome-by-level counts; regression Table 4 is named but estimates not extracted.
+PMC11653951,forward,"Table 3, Physical violence—Depression (Wave 2)","Regression gives crude OR 0.92 (0.66, 1.29), n=2,570; adjusted OR 0.97 (0.68, 1.39), n=2,564. Table 1 has outcome-stratified counts by participant characteristics."
+PMC11074469,forward,"Table 5, Age 21–29 row","WRB yes 121 and no 213; COR 0.649 (0.306, 1.376), AOR 0.706 (0.257, 1.940). Actual outcome-by-category cells."
+PMC11616239,forward,"Table 4, Age <45 row",Depression Yes 15 and No 34; COR and AOR both 1 reference. Table reports outcome-by-category counts.
+PMC11261082,forward,"Table 3, Support from partner—Yes row",Suspected PPD yes 58 (33.0%) and no 343 (91.2%); Table 4 logistic regression reports AORs with 95% CIs.
+PMC10956842,forward,"Table 3, Sex rows","Anxiety Yes/No counts: male 144/137, female 35/56; AOR male 1.99 (1.01–3.93)."
+PMC11816397,forward,"Table 4, Complication during pregnancy—Yes row","Antenatal depression Yes 17 (26.56%) and No 47 (73.44%); AOR 2.77 (1.30, 5.92)."
+PMC11699322,forward,"Table 2, Age group 30–45 row","Depressed 88 (91.7%) and normal 8 (8.3%); Table 3 gives AOR 4.216 [1.868, 9.515]."
+PMC11581861,forward,"Table 1, Age <65 years row","Cohort totals (rural 3014, urban 508) are predictor totals, while Table 2 has crude OR 1.89 (1.48, 2.41) and adjusted OR 1.57 (1.03, 2.39); outcome margins reported in abstract as percentages only."
+PMC11069254,unsure,Tables 1–4,"Depression prevalence counts are reported, and regression is stated, but excerpted tables do not show a specific predictor row with linked outcome counts and OR/CI."
+PMC11333847,forward,"Table 1, mukbang section; Table 2","Table 1 is stratified by GAD-7 status and Table 2 reports logistic aORs; extracted row cells are absent, so specific counts cannot be cited."
+PMC11290270,forward,"Table 1, Depression status columns","Table 1 presents cohort characteristics separately for depressed/non-depressed participants; the depression totals are 1,095 and 11,621. Table 5 gives ORs and CIs."
+PMC11270624,forward,"Table 2, Depression—Yes row",Anxiety yes/no counts with depression Yes are 178/77 and with depression No 70/299; AOR 9.24 (6.27–13.64).
+PMC11579094,unsure,"Table 2, Age <25 row","Weighted percentages and unweighted frequencies are explicitly distinguished; table is stratified by outcome, but the extracted row lacks visible values and regression row."
+PMC11601096,unsure,"Table 2, population characteristics by PPD status","Outcome totals are visible (45,073 PPD; 384,766 non-PPD), but the relevant regression is a discrete-time logistic time-to-event analysis; packet does not establish a compatible binary comparison."
+PMC10796940,forward,"Table 5, Level of education—No formal education row",Depression Yes 50 (56.8%) and No 38 (43.2%); AOR 1.45 (0.59–3.54). Actual outcome-by-category counts.
+PMC11615537,unsure,"Table 3, Logistic regression","Outcome-specific model Ns are 327 distress, 315 anxiety, and 289 depression; regression table has no visible predictor row estimates in packet, and no outcome-by-category count row."
+PMC11662486,exclude,"Table 4, Age row","Models predict membership in latent profile burnout subgroups (multinomial profile comparisons), not a binary outcome logistic regression in scope."
+PMC11004489,unsure,"Table 2, anxiety symptoms; Table 3","Outcome rates are percentages (26.9% overall; category detection rates), but extracted outcome-by-category cells and Table 3 OR entries are not visible."
+PMC11541856,forward,"Table 1, outcome columns; Table 5","Actual outcome totals are nondepression 11,621 and depression 1,095; Table 5 reports OR 0.82 (0.75, 0.90) per SD increase in vitamin B6."
+PMC11739915,unsure,"Table 1, age and sex rows","Outcome groups are given (GDS≥5 n=107; GDS≤4 n=89), but predictor rows show continuous age or sex counts and no outcome-by-category count; Table 2 has OR/CI but the presented estimates are not linked to counts."
+PMC11587430,forward,"Table 2, Headache—Yes row","Binary outcome counts: headache yes 181 (69.9%) at T1, 191 (73.7%) at T2; Table 3 logistic regression reports ORs but no CIs in excerpt."
+PMC11829261,forward,"Table 1, depressed vs not depressed columns",Outcome-stratified characteristics are presented; total n=872 and depression prevalence 18.23%; OR 1.98 (1.06–3.69) for relationship unhappiness.
+PMC11015667,forward,"Table 1, Non-PSD / PSD columns","Outcome group counts 869 non-PSD and 202 PSD (n=1,071); Table 2 adjusted OR 0.62 (0.52, 0.74) per 10-point LE8 increment."
+PMC11551119,exclude,Figure 5; Tables 1–2,The paper reports continuous outcomes and figure-based risk analyses of job strain/sedentary behavior; no tabulated binary-outcome logistic regression with linked count row is visible in compact packet.

@@ -1,0 +1,7 @@
+model,variable,cases,controls,n
+Table4,age,96,565,661
+Table4,child_DDS,96,565,661
+Table4,education,96,565,661
+Table4,child_sex,96,565,661
+Table4,food_security,96,565,661
+Table4,wealth,96,565,661

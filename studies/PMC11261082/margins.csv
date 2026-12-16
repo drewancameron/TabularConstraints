@@ -1,0 +1,22 @@
+model,variable,cases,controls,n
+postpartum,Age group (years),176,376,552
+postpartum,Marital status,176,376,552
+postpartum,Education,176,376,552
+postpartum,Type of family,176,376,552
+postpartum,Monthly household income (MMK),176,376,552
+postpartum,Income for household living,176,376,552
+postpartum,Planned pregnancy,176,376,552
+postpartum,ANC visits during the last pregnancy,176,376,552
+postpartum,Complications during the last pregnancy,176,376,552
+postpartum,Mode of delivery,176,376,552
+postpartum,Birth assistant,176,376,552
+postpartum,Gestational age,176,376,552
+postpartum,Birth weight of the last baby,176,376,552
+postpartum,Sex of the last baby,176,376,552
+postpartum,Complications of the last baby,176,376,552
+postpartum,Support from partner,176,376,552
+postpartum,Support from parents,176,376,552
+postpartum,Support from parents-in-law,176,376,552
+postpartum,Support from friends,176,376,552
+postpartum,Depressive symptoms before the last pregnancy,176,376,552
+postpartum,Depressive symptoms during the last pregnancy,176,376,552

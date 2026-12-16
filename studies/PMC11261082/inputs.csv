@@ -1,0 +1,43 @@
+model,variable,level,reference,cases,controls,cor,cl,cu,aor,al,au
+postpartum,Age group (years),≤28,1,86,228,,,,,,
+postpartum,Age group (years),>28,0,90,148,1.61,1.12,2.31,1.03,0.56,1.90
+postpartum,Marital status,Married,1,157,368,,,,,,
+postpartum,Marital status,Othersb,0,19,8,5.58,2.39,12.98,1.34,0.37,4.87
+postpartum,Education,High school or lower,0,115,212,1.46,1.01,2.11,1.48,0.77,2.81
+postpartum,Education,Diploma/bachelor or higher,1,61,164,,,,,,
+postpartum,Type of family,Nuclear family,0,67,177,1.45,1.00,2.09,2.04,1.10,3.77
+postpartum,Type of family,Extended family,1,109,199,,,,,,
+postpartum,Monthly household income (MMK),"≤700,000",0,142,259,1.89,1.22,2.91,1.33,0.61,2.87
+postpartum,Monthly household income (MMK),">700,000",1,34,117,,,,,,
+postpartum,Income for household living,Enough,1,92,298,,,,,,
+postpartum,Income for household living,Not enough,0,84,78,3.49,2.37,5.17,2.15,1.09,4.25
+postpartum,Planned pregnancy,Yes,1,58,274,,,,,,
+postpartum,Planned pregnancy,No,0,118,102,5.47,3.71,8.06,2.76,1.47,5.16
+postpartum,ANC visits during the last pregnancy,<8 visits,0,134,152,4.70,3.14,7.04,3.29,1.74,6.23
+postpartum,ANC visits during the last pregnancy,≥8 visits,1,42,224,,,,,,
+postpartum,Complications during the last pregnancy,No,1,100,286,,,,,,
+postpartum,Complications during the last pregnancy,Yes,0,76,90,2.42,1.65,3.54,1.42,0.73,2.76
+postpartum,Mode of delivery,Vaginal delivery,1,125,296,,,,,,
+postpartum,Mode of delivery,Caesarean section,0,51,80,1.51,1.00,2.27,1.39,0.68,2.83
+postpartum,Birth assistant,Doctor/nurse/midwife,1,166,372,,,,,,
+postpartum,Birth assistant,Traditional birth attendant,0,10,4,5.60,1.73,18.12,2.50,0.20,31.27
+postpartum,Gestational age,≤36 weeks,0,46,32,3.80,2.32,6.24,2.47,0.54,11.29
+postpartum,Gestational age,≥37 weeks,1,130,344,,,,,,
+postpartum,Birth weight of the last baby,"<2,500g",0,47,22,5.86,3.40,10.11,5.69,1.17,27.71
+postpartum,Birth weight of the last baby,"≥2,500g",1,129,354,,,,,,
+postpartum,Sex of the last baby,Same as desire,1,61,218,,,,,,
+postpartum,Sex of the last baby,Different from desired,0,115,158,2.60,1.79,3.77,1.64,0.90,2.99
+postpartum,Complications of the last baby,No,1,84,289,,,,,,
+postpartum,Complications of the last baby,Yes,0,92,87,3.64,2.49,5.32,2.12,1.09,4.14
+postpartum,Support from partner,Yes,1,58,343,,,,,,
+postpartum,Support from partner,No,0,118,33,9.90,5.45,17.97,11.28,5.62,22.63
+postpartum,Support from parents,Yes,1,56,279,,,,,,
+postpartum,Support from parents,No,0,120,97,6.16,4.16,9.13,3.83,2.08,7.04
+postpartum,Support from parents-in-law,Yes,1,33,229,,,,,,
+postpartum,Support from parents-in-law,No,0,143,147,6.75,4.39,10.29,2.00,1.06,3.76
+postpartum,Support from friends,Yes,1,62,235,,,,,,
+postpartum,Support from friends,No,0,114,141,3.07,2.11,4.45,1.74,0.95,3.18
+postpartum,Depressive symptoms before the last pregnancy,No,1,127,348,,,,,,
+postpartum,Depressive symptoms before the last pregnancy,Yes,0,49,28,4.80,2.89,7.96,1.53,0.64,3.65
+postpartum,Depressive symptoms during the last pregnancy,No,1,106,337,,,,,,
+postpartum,Depressive symptoms during the last pregnancy,Yes,0,70,39,5.71,3.65,8.94,3.08,1.52,6.26

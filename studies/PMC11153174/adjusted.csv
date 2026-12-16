@@ -1,0 +1,15 @@
+model,variable,level,reference,aor,al,au,min_se,printed_min_or,printed_max_or,printed,wider_min_or,wider_max_or,wider
+Table3,education,Able to read and write,Unable to read and write,1.71,0.98,2.99,0.2468809895995,1.705982121829,1.715,open,1.69,1.73,open
+Table3,education,Primary education and above,Unable to read and write,4.0,2.10,7.67,0.2703840050426,4.007265276969,4.019437149652,open,3.988984833263,4.03767259693,open
+Table3,husband_education,Able to read and write,Unable to read and write,1.07,0.63,1.79,0.2262715174852,1.065,1.067625870799,open,1.05,1.084665847162,open
+Table3,husband_education,Primary education,Unable to read and write,0.92,0.48,1.74,0.270841820423,0.915,0.9199592382274,open,0.9,0.9380831519647,open
+Table3,husband_education,Secondary education and above,Unable to read and write,2.26,0.63,8.10,0.5457791898785,2.255,2.265,open,2.24,2.28,open
+Table3,income,1000-2000 ETB,<1000 ETB,4.46,2.53,7.87,0.253550916002,4.45635781777,4.465,open,4.44,4.48,open
+Table3,income,>2000 ETB,<1000 ETB,6.05,3.16,11.6,0.3013352781183,6.045,6.055,open,6.03,6.07,open
+Table3,visits,One times,No,2.1,1.003,4.33,0.3112484627884,2.082261390892,2.085706714761,open,2.058331848852,2.109514162076,open
+Table3,visits,Two-three times,No,2.45,1.15,5.24,0.3310214573136,2.448280008496,2.455,open,2.43,2.47,open
+Table3,visits,Four and above times,No,1.94,0.79,4.75,0.3771447932405,1.935,1.944280072418,open,1.92,1.96,open
+Table3,morbidity,Yes,No,0.28,0.14,0.56,0.3192150783372,0.275,0.285,open,0.2679925372095,0.2919931506046,open
+Table3,nutrition_info,Yes,No,2.15,1.32,3.51,0.2003200106339,2.146875636827,2.155,open,2.130023474049,2.17,open
+Table3,autonomy,High,Low,2.82,1.73,4.59,0.2140718812651,2.815,2.823530591299,open,2.8,2.84,open
+Table3,food_insecurity,No,Yes,2.63,1.6,4.34,0.2156319967315,2.625,2.635,open,2.61,2.65,open

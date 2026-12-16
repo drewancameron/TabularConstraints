@@ -1,0 +1,523 @@
+Age group (years),Marital status,Education,Type of family,Monthly household income (MMK),Income for household living,Planned pregnancy,ANC visits during the last pregnancy,Complications during the last pregnancy,Mode of delivery,Birth assistant,Gestational age,Birth weight of the last baby,Sex of the last baby,Complications of the last baby,Support from partner,Support from parents,Support from parents-in-law,Support from friends,Depressive symptoms before the last pregnancy,Depressive symptoms during the last pregnancy,cases,controls
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,No,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,Yes,No,No,0,3
+≤28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Not enough,No,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,Yes,No,No,0,1
+>28,Married,High school or lower,Extended family,">700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,Yes,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,Yes,No,No,0,3
+≤28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,Yes,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,Yes,No,No,0,1
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,Yes,No,No,0,2
+≤28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Not enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Not enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,Yes,No,No,0,1
+>28,Married,High school or lower,Nuclear family,"≤700,000",Enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,Yes,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Not enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,Yes,No,No,0,1
+>28,Married,High school or lower,Extended family,"≤700,000",Not enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,Yes,No,No,0,1
+>28,Married,High school or lower,Nuclear family,">700,000",Not enough,No,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,Yes,No,No,0,1
+>28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,Yes,No,No,0,1
+≤28,Married,High school or lower,Extended family,">700,000",Not enough,Yes,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,Yes,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Extended family,">700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,Yes,No,No,0,2
+≤28,Married,High school or lower,Extended family,">700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,Yes,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,Yes,No,No,0,1
+>28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,Yes,No,No,0,2
+≤28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,Yes,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,Yes,No,No,0,2
+>28,Married,Diploma/bachelor or higher,Nuclear family,">700,000",Not enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,Yes,No,No,0,1
+>28,Married,High school or lower,Nuclear family,">700,000",Enough,Yes,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,Yes,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,Yes,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,Yes,No,No,0,1
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,Yes,No,No,1,0
+>28,Married,Diploma/bachelor or higher,Extended family,">700,000",Enough,Yes,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,">700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Same as desire,No,Yes,Yes,Yes,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Same as desire,No,Yes,Yes,Yes,Yes,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Same as desire,No,Yes,Yes,Yes,Yes,No,No,0,2
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Same as desire,No,Yes,Yes,Yes,Yes,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Not enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Same as desire,No,Yes,Yes,Yes,Yes,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Same as desire,No,Yes,Yes,Yes,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Nuclear family,">700,000",Not enough,Yes,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Same as desire,No,Yes,Yes,Yes,Yes,No,No,0,1
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Same as desire,No,Yes,Yes,Yes,Yes,No,No,1,0
+>28,Married,Diploma/bachelor or higher,Nuclear family,">700,000",Enough,Yes,≥8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Same as desire,No,Yes,Yes,Yes,Yes,No,No,0,1
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Not enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,Yes,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Not enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,Yes,No,No,0,1
+≤28,Married,High school or lower,Extended family,">700,000",Enough,No,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,Yes,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Extended family,">700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,Yes,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,Yes,No,No,0,2
+>28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,Yes,No,No,0,4
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,Yes,No,No,0,2
+≤28,Married,High school or lower,Extended family,">700,000",Not enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,Yes,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Not enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,Yes,No,No,0,1
+≤28,Married,High school or lower,Extended family,"≤700,000",Not enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,Yes,No,No,0,1
+>28,Married,High school or lower,Extended family,">700,000",Enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,Yes,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,Yes,No,No,0,1
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,Yes,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,Yes,No,No,0,1
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,Yes,No,No,0,2
+>28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,Yes,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Extended family,">700,000",Enough,No,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Not enough,Yes,<8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,No,<8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,Yes,No,No,0,1
+>28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,Yes,No,No,0,3
+>28,Married,High school or lower,Nuclear family,">700,000",Not enough,Yes,≥8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,Yes,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,">700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,Yes,No,No,0,2
+>28,Married,Diploma/bachelor or higher,Extended family,">700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,Yes,No,No,0,1
+>28,Married,High school or lower,Extended family,">700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,Yes,No,No,1,0
+>28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,Yes,No,No,0,1
+>28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,Yes,No,No,0,1
+>28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Different from desired,No,Yes,Yes,Yes,Yes,No,No,0,1
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,Yes,Yes,Yes,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,">700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,Yes,Yes,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,Yes,Yes,Yes,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,Yes,Yes,Yes,No,No,0,1
+>28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,Yes,Yes,Yes,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,Yes,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,Yes,Yes,Yes,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Enough,No,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,Yes,Yes,Yes,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,">700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Same as desire,Yes,Yes,Yes,Yes,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Same as desire,Yes,Yes,Yes,Yes,Yes,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,">700,000",Enough,No,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,Yes,Yes,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,">700,000",Enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,Yes,Yes,Yes,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Extended family,">700,000",Enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,Yes,Yes,Yes,No,No,1,0
+>28,Married,Diploma/bachelor or higher,Nuclear family,">700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,No,Yes,Yes,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Nuclear family,">700,000",Not enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,No,Yes,Yes,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,No,Yes,Yes,Yes,No,No,0,1
+>28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,No,Yes,Yes,Yes,No,No,0,1
+>28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,<8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,No,Yes,Yes,Yes,No,No,0,1
+>28,Othersb,High school or lower,Extended family,"≤700,000",Enough,No,<8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Different from desired,No,No,Yes,Yes,Yes,No,No,1,0
+>28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,No,Yes,Yes,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,No,Yes,Yes,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,No,Yes,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,">700,000",Not enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,No,Yes,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,">700,000",Enough,No,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,No,Yes,Yes,No,No,0,2
+≤28,Married,Diploma/bachelor or higher,Nuclear family,">700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,No,Yes,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,No,Yes,Yes,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Not enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,No,Yes,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,No,Yes,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,">700,000",Enough,Yes,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,No,Yes,Yes,No,No,0,1
+≤28,Married,High school or lower,Extended family,">700,000",Enough,Yes,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,No,Yes,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,Yes,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,No,Yes,Yes,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Enough,No,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,No,Yes,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Nuclear family,">700,000",Enough,Yes,<8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,No,Yes,Yes,No,No,0,1
+>28,Married,High school or lower,Nuclear family,">700,000",Not enough,Yes,<8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,No,Yes,Yes,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,">700,000",Enough,Yes,≥8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,No,Yes,Yes,No,No,0,1
+≤28,Married,High school or lower,Extended family,"≤700,000",Not enough,No,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,No,Yes,Yes,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,No,Yes,Yes,No,No,1,0
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,No,Yes,Yes,No,No,0,2
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,No,Yes,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,">700,000",Enough,Yes,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,No,Yes,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,">700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,No,Yes,Yes,No,No,0,1
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,No,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,No,Yes,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,">700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,No,Yes,Yes,No,No,1,0
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Not enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,No,Yes,Yes,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Enough,No,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,No,Yes,Yes,No,No,0,1
+>28,Married,High school or lower,Extended family,"≤700,000",Enough,No,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,No,Yes,Yes,No,No,0,1
+>28,Married,High school or lower,Nuclear family,">700,000",Enough,Yes,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,No,Yes,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,">700,000",Enough,Yes,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,No,Yes,Yes,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,No,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,No,Yes,Yes,No,No,1,0
+>28,Married,Diploma/bachelor or higher,Nuclear family,">700,000",Enough,Yes,<8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,No,Yes,Yes,No,No,1,0
+>28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,No,No,Yes,Yes,No,No,0,1
+≤28,Married,High school or lower,Extended family,"≤700,000",Not enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,No,No,Yes,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Nuclear family,">700,000",Not enough,Yes,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,No,No,Yes,Yes,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Extended family,">700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,No,No,Yes,Yes,No,No,1,0
+≤28,Married,High school or lower,Extended family,"≤700,000",Not enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,No,No,Yes,Yes,No,No,1,0
+>28,Married,High school or lower,Nuclear family,">700,000",Not enough,No,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,No,No,Yes,Yes,No,No,0,1
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,No,Yes,No,No,0,1
+>28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,No,Yes,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Not enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,No,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,">700,000",Enough,No,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,No,Yes,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Extended family,">700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,No,Yes,No,No,0,1
+≤28,Married,High school or lower,Extended family,">700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,No,Yes,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,No,Yes,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,No,Yes,No,No,0,2
+>28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,No,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,No,Yes,No,No,0,1
+≤28,Married,High school or lower,Extended family,">700,000",Not enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,No,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,">700,000",Enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,No,Yes,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,No,Yes,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,">700,000",Not enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,No,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Nuclear family,">700,000",Enough,No,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,No,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,">700,000",Enough,No,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,No,Yes,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,No,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,No,Yes,No,No,0,1
+≤28,Married,High school or lower,Extended family,">700,000",Enough,No,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,No,Yes,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Enough,No,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,No,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Not enough,No,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,No,Yes,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Same as desire,No,Yes,Yes,No,Yes,No,No,0,1
+>28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Same as desire,No,Yes,Yes,No,Yes,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Same as desire,No,Yes,Yes,No,Yes,No,No,1,0
+>28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Same as desire,No,Yes,Yes,No,Yes,No,No,0,1
+≤28,Married,High school or lower,Extended family,">700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,No,Yes,No,No,0,2
+>28,Married,High school or lower,Extended family,">700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,No,Yes,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,No,Yes,No,No,0,1
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,No,Yes,No,No,0,1
+>28,Married,High school or lower,Nuclear family,">700,000",Not enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,No,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Not enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,No,Yes,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,No,Yes,No,No,0,1
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,No,Yes,No,No,1,0
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Not enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,No,Yes,No,No,0,1
+>28,Married,High school or lower,Extended family,">700,000",Enough,Yes,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,No,Yes,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,Yes,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,No,Yes,No,No,0,1
+≤28,Married,High school or lower,Extended family,">700,000",Enough,Yes,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,No,Yes,No,No,0,1
+>28,Married,High school or lower,Extended family,">700,000",Not enough,No,<8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,No,Yes,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Extended family,">700,000",Enough,Yes,≥8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,No,Yes,No,No,0,1
+>28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,No,Yes,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,Yes,≥8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,No,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,">700,000",Enough,No,<8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,No,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,Yes,No,Yes,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,Yes,No,Yes,No,No,0,1
+>28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,Yes,No,Yes,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,">700,000",Not enough,Yes,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,Yes,No,Yes,No,No,0,1
+>28,Married,High school or lower,Nuclear family,"≤700,000",Enough,No,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,Yes,No,Yes,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,Yes,No,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,">700,000",Not enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,Yes,No,Yes,No,No,0,1
+>28,Married,High school or lower,Extended family,"≤700,000",Not enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,Yes,No,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,">700,000",Enough,Yes,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,Yes,No,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,Yes,No,Yes,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,Yes,No,Yes,No,No,0,1
+>28,Married,High school or lower,Extended family,"≤700,000",Not enough,No,<8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,Yes,No,Yes,No,No,1,0
+>28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,No,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,No,Yes,No,Yes,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Not enough,Yes,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,No,Yes,No,Yes,No,No,0,1
+>28,Married,High school or lower,Extended family,"≤700,000",Enough,No,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Same as desire,No,No,Yes,No,Yes,No,No,0,1
+>28,Married,High school or lower,Nuclear family,"≤700,000",Enough,No,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,No,Yes,No,Yes,No,No,1,0
+>28,Married,High school or lower,Extended family,"≤700,000",Enough,No,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,No,Yes,No,Yes,No,No,1,0
+>28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Not enough,No,<8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,No,Yes,No,Yes,No,No,1,0
+≤28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Not enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,No,Yes,No,Yes,No,No,1,0
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,No,No,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Nuclear family,">700,000",Not enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,No,No,Yes,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Nuclear family,">700,000",Enough,Yes,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,No,No,Yes,No,No,0,1
+>28,Married,High school or lower,Extended family,"≤700,000",Not enough,Yes,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,No,No,Yes,No,No,1,0
+>28,Married,Diploma/bachelor or higher,Extended family,">700,000",Enough,Yes,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,No,No,Yes,No,No,0,1
+>28,Married,High school or lower,Nuclear family,"≤700,000",Enough,No,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,No,No,Yes,No,No,0,1
+≤28,Othersb,High school or lower,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,No,No,Yes,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,No,No,Yes,No,No,0,1
+>28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,No,No,Yes,No,No,0,1
+>28,Married,High school or lower,Nuclear family,">700,000",Not enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,No,No,Yes,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,No,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,No,No,Yes,No,No,1,0
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,No,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,No,No,Yes,No,No,1,0
+>28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Not enough,No,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,No,No,Yes,No,No,1,0
+≤28,Married,High school or lower,Extended family,"≤700,000",Not enough,Yes,<8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,No,No,Yes,No,No,1,0
+≤28,Married,High school or lower,Extended family,"≤700,000",Not enough,No,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,No,No,No,Yes,No,No,1,0
+>28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,No,No,No,Yes,No,No,0,1
+>28,Married,High school or lower,Nuclear family,"≤700,000",Enough,No,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,No,No,No,Yes,No,No,1,0
+≤28,Othersb,High school or lower,Nuclear family,"≤700,000",Enough,No,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,No,No,No,Yes,No,No,1,0
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Not enough,No,<8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,No,No,No,Yes,No,No,1,0
+≤28,Married,High school or lower,Extended family,">700,000",Not enough,No,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Different from desired,No,No,No,No,Yes,No,No,1,0
+≤28,Married,High school or lower,Extended family,"≤700,000",Not enough,No,≥8 visits,No,Vaginal delivery,Traditional birth attendant,≤36 weeks,"<2,500g",Different from desired,No,No,No,No,Yes,No,No,1,0
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,<8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,No,No,No,Yes,No,No,1,0
+>28,Othersb,Diploma/bachelor or higher,Extended family,"≤700,000",Not enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Same as desire,Yes,No,No,No,Yes,No,No,1,0
+>28,Othersb,High school or lower,Nuclear family,"≤700,000",Enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"<2,500g",Same as desire,Yes,No,No,No,Yes,No,No,1,0
+>28,Married,High school or lower,Nuclear family,"≤700,000",Enough,No,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,No,No,No,Yes,No,No,1,0
+>28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Not enough,No,<8 visits,Yes,Caesarean section,Traditional birth attendant,≤36 weeks,"≥2,500g",Different from desired,Yes,No,No,No,Yes,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Not enough,No,≥8 visits,No,Vaginal delivery,Traditional birth attendant,≤36 weeks,"<2,500g",Different from desired,Yes,No,No,No,Yes,No,No,1,0
+≤28,Married,High school or lower,Extended family,">700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Traditional birth attendant,≤36 weeks,"<2,500g",Different from desired,Yes,No,No,No,Yes,No,No,1,0
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,No,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Not enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,No,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,">700,000",Enough,No,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,No,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Enough,No,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,No,No,No,0,2
+>28,Married,High school or lower,Nuclear family,"≤700,000",Enough,No,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,No,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,No,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,No,No,No,0,1
+≤28,Married,High school or lower,Extended family,">700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,No,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,No,No,No,0,3
+≤28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,No,No,No,0,1
+≤28,Married,High school or lower,Extended family,"≤700,000",Not enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,No,No,No,0,1
+>28,Married,High school or lower,Extended family,"≤700,000",Enough,No,<8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,No,No,No,1,0
+>28,Married,High school or lower,Nuclear family,"≤700,000",Enough,No,≥8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,No,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Traditional birth attendant,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,No,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,No,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,No,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,No,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Nuclear family,">700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Same as desire,No,Yes,Yes,Yes,No,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,">700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Same as desire,No,Yes,Yes,Yes,No,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Not enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Same as desire,No,Yes,Yes,Yes,No,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,">700,000",Enough,Yes,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Same as desire,No,Yes,Yes,Yes,No,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Same as desire,No,Yes,Yes,Yes,No,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,No,No,No,0,1
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,No,No,No,0,2
+>28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,No,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,">700,000",Not enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,No,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Extended family,">700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,No,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,No,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,No,No,No,0,1
+>28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,No,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Nuclear family,">700,000",Not enough,Yes,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,No,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,Yes,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,No,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,Yes,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,No,No,No,0,1
+≤28,Married,High school or lower,Extended family,"≤700,000",Not enough,No,<8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,No,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Extended family,">700,000",Enough,Yes,<8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,No,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Different from desired,No,Yes,Yes,Yes,No,No,No,0,1
+≤28,Married,High school or lower,Extended family,">700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,Yes,Yes,No,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,">700,000",Enough,No,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,Yes,Yes,No,No,No,0,1
+>28,Married,High school or lower,Extended family,"≤700,000",Enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,Yes,Yes,No,No,No,0,1
+>28,Married,High school or lower,Nuclear family,"≤700,000",Not enough,No,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,Yes,Yes,No,No,No,0,1
+≤28,Married,High school or lower,Extended family,">700,000",Not enough,No,<8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,Yes,Yes,No,No,No,1,0
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,Yes,Yes,No,No,No,0,1
+>28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,Yes,Yes,No,No,No,0,1
+>28,Othersb,High school or lower,Extended family,">700,000",Not enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,Yes,Yes,No,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,Yes,Yes,No,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,">700,000",Enough,No,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,Yes,Yes,No,No,No,0,1
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,No,<8 visits,No,Vaginal delivery,Traditional birth attendant,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,Yes,Yes,No,No,No,0,1
+>28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,No,Yes,Yes,No,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Not enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,No,Yes,Yes,No,No,No,0,1
+≤28,Othersb,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,Yes,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,No,Yes,Yes,No,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,No,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,No,Yes,Yes,No,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,No,<8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,No,Yes,Yes,No,No,No,1,0
+>28,Married,Diploma/bachelor or higher,Nuclear family,">700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,No,Yes,Yes,No,No,No,0,1
+>28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,No,Yes,Yes,No,No,No,1,0
+≤28,Married,Diploma/bachelor or higher,Extended family,">700,000",Not enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,No,Yes,No,No,No,0,1
+>28,Married,High school or lower,Nuclear family,">700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,No,Yes,No,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Not enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,No,Yes,No,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,">700,000",Enough,Yes,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,No,Yes,No,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,">700,000",Enough,Yes,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,No,Yes,No,No,No,0,2
+>28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Not enough,Yes,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,No,Yes,No,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Not enough,Yes,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,No,Yes,No,No,No,0,1
+>28,Married,High school or lower,Extended family,">700,000",Enough,No,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,No,Yes,No,No,No,0,1
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,No,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,No,Yes,No,No,No,0,1
+>28,Married,High school or lower,Extended family,">700,000",Enough,Yes,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,No,Yes,No,No,No,0,1
+>28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,No,Yes,No,No,No,0,1
+>28,Married,High school or lower,Nuclear family,">700,000",Enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,No,Yes,No,No,No,0,1
+>28,Married,High school or lower,Extended family,">700,000",Enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,No,Yes,No,No,No,0,1
+>28,Married,High school or lower,Nuclear family,"≤700,000",Not enough,Yes,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,No,No,Yes,No,No,No,1,0
+≤28,Married,Diploma/bachelor or higher,Extended family,">700,000",Not enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"<2,500g",Different from desired,No,No,No,Yes,No,No,No,1,0
+>28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,No,No,Yes,No,No,No,1,0
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Not enough,No,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,No,No,Yes,No,No,No,1,0
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Not enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Different from desired,Yes,No,No,Yes,No,No,No,1,0
+>28,Married,High school or lower,Extended family,">700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,No,No,No,No,0,1
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,No,No,No,No,0,1
+>28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,No,No,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Enough,No,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,No,No,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,">700,000",Enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,No,No,No,No,0,2
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,No,No,No,No,0,2
+>28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,Yes,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,No,No,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Not enough,Yes,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,No,No,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,No,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,No,No,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,No,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,No,No,No,No,0,1
+≤28,Married,High school or lower,Extended family,">700,000",Not enough,Yes,<8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,No,No,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,No,<8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,No,No,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Extended family,">700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,No,No,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,No,No,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,No,No,No,No,0,2
+≤28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,No,No,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,">700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,No,No,No,No,0,1
+≤28,Married,High school or lower,Extended family,">700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,No,No,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,">700,000",Enough,Yes,<8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,No,No,No,No,0,1
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,≥8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,No,No,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,Yes,No,No,No,No,0,1
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,Yes,No,No,No,No,0,1
+>28,Married,High school or lower,Extended family,">700,000",Enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,Yes,No,No,No,No,0,1
+≤28,Married,High school or lower,Extended family,">700,000",Enough,Yes,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,Yes,No,No,No,No,0,1
+≤28,Married,High school or lower,Extended family,"≤700,000",Not enough,Yes,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,Yes,No,No,No,No,0,1
+≤28,Married,High school or lower,Extended family,">700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,Yes,No,No,No,No,0,1
+≤28,Married,High school or lower,Extended family,">700,000",Not enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,Yes,No,No,No,No,0,1
+>28,Othersb,High school or lower,Extended family,"≤700,000",Not enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,Yes,No,No,No,No,1,0
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,Yes,No,No,No,No,1,0
+>28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,No,Yes,No,No,No,No,0,1
+>28,Othersb,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,No,Yes,No,No,No,No,1,0
+>28,Married,High school or lower,Nuclear family,"≤700,000",Enough,No,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,No,Yes,No,No,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Not enough,No,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,No,Yes,No,No,No,No,1,0
+>28,Married,Diploma/bachelor or higher,Nuclear family,">700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,No,Yes,No,No,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Not enough,No,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,No,Yes,No,No,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,">700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,No,Yes,No,No,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,No,Yes,No,No,No,No,1,0
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Not enough,No,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"<2,500g",Different from desired,Yes,No,Yes,No,No,No,No,1,0
+≤28,Married,High school or lower,Nuclear family,">700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,No,No,No,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,No,No,No,No,No,0,1
+>28,Married,High school or lower,Extended family,"≤700,000",Not enough,No,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,No,No,No,No,No,0,1
+≤28,Married,High school or lower,Extended family,">700,000",Enough,Yes,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,No,No,No,No,No,1,0
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,No,No,No,No,No,0,1
+≤28,Married,High school or lower,Extended family,"≤700,000",Not enough,Yes,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,No,No,No,No,No,0,1
+≤28,Married,High school or lower,Extended family,">700,000",Not enough,Yes,<8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,No,No,No,No,No,0,1
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,No,No,No,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,No,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,No,No,No,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,No,No,No,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,No,<8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,No,No,No,No,No,0,1
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,No,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Different from desired,No,Yes,No,No,No,No,No,0,1
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,≥8 visits,Yes,Vaginal delivery,Traditional birth attendant,≤36 weeks,"≥2,500g",Different from desired,No,Yes,No,No,No,No,No,1,0
+>28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,No,No,No,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Not enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,No,No,No,No,No,1,0
+>28,Married,High school or lower,Extended family,"≤700,000",Enough,No,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,No,No,No,No,No,1,0
+>28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,<8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,No,No,No,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Not enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,No,No,No,No,No,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Not enough,Yes,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,No,No,No,No,No,1,0
+>28,Married,High school or lower,Extended family,"≤700,000",Not enough,No,<8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≤36 weeks,"<2,500g",Different from desired,Yes,Yes,No,No,No,No,No,1,0
+≤28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Not enough,No,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,No,No,No,No,No,No,1,0
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Not enough,No,<8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,No,No,No,No,No,No,1,0
+≤28,Othersb,High school or lower,Extended family,"≤700,000",Enough,No,<8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,No,No,No,No,No,No,1,0
+≤28,Othersb,Diploma/bachelor or higher,Extended family,"≤700,000",Not enough,No,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Same as desire,No,No,No,No,No,No,No,1,0
+>28,Married,High school or lower,Extended family,"≤700,000",Not enough,No,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"<2,500g",Same as desire,No,No,No,No,No,No,No,1,0
+>28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,No,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"<2,500g",Same as desire,No,No,No,No,No,No,No,1,0
+≤28,Othersb,High school or lower,Nuclear family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,No,No,No,No,No,No,1,0
+≤28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,No,No,No,No,No,No,1,0
+>28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,No,No,No,No,No,No,1,0
+>28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Not enough,No,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Different from desired,No,No,No,No,No,No,No,1,0
+>28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Not enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"<2,500g",Different from desired,No,No,No,No,No,No,No,1,0
+≤28,Othersb,High school or lower,Extended family,"≤700,000",Not enough,Yes,≥8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≤36 weeks,"<2,500g",Different from desired,No,No,No,No,No,No,No,1,0
+>28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,<8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≤36 weeks,"<2,500g",Different from desired,No,No,No,No,No,No,No,1,0
+≤28,Married,Diploma/bachelor or higher,Extended family,">700,000",Enough,Yes,<8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,No,No,No,No,No,No,0,1
+>28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,No,<8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Same as desire,Yes,No,No,No,No,No,No,1,0
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,No,<8 visits,No,Vaginal delivery,Traditional birth attendant,≤36 weeks,"≥2,500g",Same as desire,Yes,No,No,No,No,No,No,1,0
+≤28,Married,Diploma/bachelor or higher,Extended family,">700,000",Not enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Same as desire,Yes,No,No,No,No,No,No,1,0
+>28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,No,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,No,No,No,No,No,No,1,0
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,<8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,No,No,No,No,No,No,1,0
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,No,<8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,No,No,No,No,No,No,1,0
+>28,Othersb,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,No,<8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,No,No,No,No,No,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Not enough,No,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Different from desired,Yes,No,No,No,No,No,No,1,0
+>28,Othersb,High school or lower,Nuclear family,"≤700,000",Enough,No,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Different from desired,Yes,No,No,No,No,No,No,1,0
+>28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"<2,500g",Different from desired,Yes,No,No,No,No,No,No,1,0
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,Yes,Yes,No,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Not enough,No,<8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,Yes,Yes,No,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,Yes,Yes,Yes,Yes,No,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Enough,No,<8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,Yes,Yes,Yes,Yes,No,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Not enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,Yes,Yes,Yes,Yes,No,0,1
+>28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,No,Yes,Yes,Yes,No,0,1
+>28,Married,High school or lower,Nuclear family,"≤700,000",Not enough,No,<8 visits,No,Caesarean section,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Different from desired,Yes,No,No,Yes,Yes,Yes,No,1,0
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,No,Yes,Yes,No,0,1
+>28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,Yes,No,Yes,Yes,No,0,1
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,Yes,No,Yes,Yes,No,0,1
+>28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,No,Yes,No,Yes,Yes,No,1,0
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,No,Yes,No,Yes,Yes,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,">700,000",Not enough,No,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,No,Yes,No,Yes,Yes,No,1,0
+≤28,Othersb,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,No,Yes,No,Yes,Yes,No,1,0
+>28,Married,Diploma/bachelor or higher,Nuclear family,">700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,No,No,Yes,Yes,No,0,1
+≤28,Married,Diploma/bachelor or higher,Nuclear family,">700,000",Enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,No,No,Yes,Yes,No,1,0
+>28,Married,High school or lower,Extended family,"≤700,000",Enough,No,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,No,No,Yes,Yes,No,0,1
+≤28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,No,No,Yes,Yes,No,0,1
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,No,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Different from desired,Yes,Yes,No,No,Yes,Yes,No,0,1
+>28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,No,No,No,Yes,Yes,No,1,0
+>28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,<8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,No,No,No,Yes,Yes,No,1,0
+>28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,No,<8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Different from desired,Yes,No,No,No,Yes,Yes,No,1,0
+>28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Not enough,Yes,<8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Same as desire,No,Yes,Yes,Yes,No,Yes,No,0,1
+>28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,No,Yes,No,0,1
+>28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Not enough,Yes,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Different from desired,No,No,Yes,Yes,No,Yes,No,1,0
+>28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,No,Yes,No,Yes,No,0,1
+≤28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Same as desire,No,Yes,No,Yes,No,Yes,No,0,1
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,No,Yes,No,Yes,No,1,0
+>28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,Yes,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,No,Yes,No,Yes,No,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,Yes,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,No,No,Yes,No,0,1
+≤28,Married,Diploma/bachelor or higher,Nuclear family,">700,000",Not enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Same as desire,No,Yes,Yes,No,No,Yes,No,1,0
+>28,Othersb,Diploma/bachelor or higher,Nuclear family,">700,000",Not enough,Yes,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Same as desire,No,Yes,Yes,No,No,Yes,No,1,0
+>28,Othersb,High school or lower,Extended family,"≤700,000",Enough,No,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Different from desired,Yes,Yes,Yes,No,No,Yes,No,0,1
+>28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,No,Yes,No,No,Yes,No,1,0
+>28,Married,High school or lower,Nuclear family,"≤700,000",Not enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"<2,500g",Same as desire,Yes,No,Yes,No,No,Yes,No,1,0
+≤28,Othersb,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,No,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,No,Yes,No,No,Yes,No,0,1
+>28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Not enough,No,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Different from desired,Yes,No,Yes,No,No,Yes,No,1,0
+>28,Married,High school or lower,Nuclear family,"≤700,000",Not enough,No,<8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Different from desired,No,Yes,No,No,No,Yes,No,1,0
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,No,<8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,No,No,No,Yes,No,1,0
+>28,Married,High school or lower,Nuclear family,"≤700,000",Enough,No,<8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,No,No,No,No,Yes,No,1,0
+>28,Married,High school or lower,Nuclear family,"≤700,000",Not enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Same as desire,No,No,No,No,No,Yes,No,1,0
+>28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,Yes,<8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Same as desire,No,No,No,No,No,Yes,No,1,0
+>28,Married,Diploma/bachelor or higher,Extended family,">700,000",Not enough,No,<8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,No,No,No,No,Yes,No,1,0
+>28,Married,High school or lower,Nuclear family,"≤700,000",Not enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Different from desired,No,No,No,No,No,Yes,No,1,0
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Not enough,No,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,No,No,No,No,Yes,No,1,0
+>28,Married,High school or lower,Extended family,"≤700,000",Not enough,Yes,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"<2,500g",Same as desire,Yes,No,No,No,No,Yes,No,1,0
+≤28,Married,Diploma/bachelor or higher,Nuclear family,">700,000",Not enough,Yes,<8 visits,No,Vaginal delivery,Traditional birth attendant,≤36 weeks,"<2,500g",Same as desire,Yes,No,No,No,No,Yes,No,1,0
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Not enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,No,No,No,No,Yes,No,1,0
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,<8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Different from desired,Yes,No,No,No,No,Yes,No,1,0
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Enough,No,<8 visits,No,Vaginal delivery,Traditional birth attendant,≤36 weeks,"≥2,500g",Different from desired,Yes,No,No,No,No,Yes,No,1,0
+≤28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Not enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,Yes,No,Yes,0,1
+>28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,<8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,Yes,No,Yes,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Traditional birth attendant,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,Yes,No,Yes,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,Yes,No,Yes,0,1
+≤28,Married,High school or lower,Nuclear family,">700,000",Not enough,No,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,Yes,No,Yes,0,1
+>28,Married,High school or lower,Extended family,"≤700,000",Not enough,No,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,Yes,Yes,Yes,No,Yes,0,1
+≤28,Othersb,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,No,Yes,Yes,No,Yes,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,No,Yes,Yes,No,Yes,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,No,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,No,Yes,Yes,No,Yes,0,1
+>28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,No,Yes,Yes,No,Yes,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,No,Yes,Yes,No,Yes,0,1
+>28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,No,Yes,Yes,No,Yes,0,1
+>28,Married,High school or lower,Nuclear family,"≤700,000",Not enough,Yes,<8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,No,No,Yes,Yes,No,Yes,1,0
+>28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Not enough,No,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,No,Yes,No,Yes,0,1
+≤28,Othersb,Diploma/bachelor or higher,Nuclear family,"≤700,000",Not enough,Yes,<8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,No,Yes,No,Yes,0,1
+≤28,Married,High school or lower,Extended family,"≤700,000",Not enough,No,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,No,Yes,No,Yes,0,1
+>28,Married,High school or lower,Extended family,"≤700,000",Not enough,No,<8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,No,Yes,No,Yes,1,0
+≤28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,No,Yes,No,Yes,No,Yes,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,No,Yes,No,Yes,No,Yes,0,1
+>28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,No,Yes,No,Yes,No,Yes,1,0
+≤28,Married,High school or lower,Extended family,"≤700,000",Not enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Different from desired,Yes,No,Yes,No,Yes,No,Yes,1,0
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,No,No,Yes,No,Yes,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Not enough,Yes,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,No,No,Yes,No,Yes,0,1
+>28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,Yes,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,No,No,Yes,No,Yes,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Not enough,No,<8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,No,No,Yes,No,Yes,1,0
+>28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,No,No,No,Yes,No,Yes,1,0
+>28,Othersb,High school or lower,Extended family,"≤700,000",Enough,Yes,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,No,No,No,Yes,No,Yes,1,0
+>28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,No,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"<2,500g",Same as desire,No,No,No,No,Yes,No,Yes,1,0
+>28,Married,High school or lower,Nuclear family,"≤700,000",Not enough,No,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,No,No,No,Yes,No,Yes,1,0
+≤28,Married,High school or lower,Extended family,"≤700,000",Not enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Different from desired,No,No,No,No,Yes,No,Yes,1,0
+>28,Married,Diploma/bachelor or higher,Extended family,">700,000",Not enough,No,≥8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Different from desired,No,No,No,No,Yes,No,Yes,1,0
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,No,No,No,Yes,No,Yes,1,0
+>28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Not enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Same as desire,Yes,No,No,No,Yes,No,Yes,1,0
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,No,No,No,Yes,No,Yes,1,0
+>28,Married,High school or lower,Extended family,">700,000",Not enough,No,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,No,No,No,Yes,No,Yes,1,0
+>28,Married,High school or lower,Extended family,">700,000",Not enough,No,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,No,No,Yes,0,1
+≤28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,No,No,Yes,0,1
+≤28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,No,≥8 visits,No,Vaginal delivery,Traditional birth attendant,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,No,No,Yes,1,0
+>28,Married,Diploma/bachelor or higher,Nuclear family,">700,000",Enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,No,No,Yes,0,1
+≤28,Othersb,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,No,Yes,Yes,No,No,Yes,1,0
+≤28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,No,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,No,Yes,Yes,No,No,Yes,1,0
+>28,Married,Diploma/bachelor or higher,Extended family,">700,000",Enough,Yes,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,No,Yes,No,No,Yes,0,1
+≤28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,No,<8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Different from desired,No,Yes,No,Yes,No,No,Yes,1,0
+>28,Married,High school or lower,Nuclear family,">700,000",Not enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,No,Yes,No,No,Yes,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Not enough,No,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,No,No,Yes,No,No,Yes,1,0
+>28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Not enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,No,No,No,Yes,0,1
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,No,No,No,Yes,0,1
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,Yes,No,No,No,Yes,0,1
+>28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,No,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,Yes,No,No,No,Yes,0,1
+>28,Married,High school or lower,Nuclear family,"≤700,000",Not enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,Yes,No,No,No,Yes,1,0
+≤28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,Yes,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,Yes,No,No,No,Yes,1,0
+>28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,Yes,<8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,Yes,No,No,No,Yes,1,0
+>28,Married,High school or lower,Extended family,"≤700,000",Not enough,Yes,<8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≤36 weeks,"<2,500g",Same as desire,No,No,Yes,No,No,No,Yes,1,0
+≤28,Married,High school or lower,Nuclear family,">700,000",Not enough,No,<8 visits,No,Vaginal delivery,Traditional birth attendant,≤36 weeks,"<2,500g",Same as desire,No,No,Yes,No,No,No,Yes,1,0
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Not enough,No,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,No,Yes,No,No,No,Yes,1,0
+>28,Married,High school or lower,Extended family,">700,000",Enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"<2,500g",Different from desired,No,No,Yes,No,No,No,Yes,1,0
+>28,Married,Diploma/bachelor or higher,Nuclear family,">700,000",Enough,Yes,<8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,No,Yes,No,No,No,Yes,0,1
+≤28,Married,High school or lower,Extended family,"≤700,000",Not enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,No,Yes,No,No,No,Yes,1,0
+>28,Married,High school or lower,Extended family,"≤700,000",Not enough,No,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,No,Yes,No,No,No,Yes,1,0
+≤28,Married,High school or lower,Extended family,"≤700,000",Not enough,No,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Different from desired,Yes,No,Yes,No,No,No,Yes,1,0
+>28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,No,No,No,No,Yes,0,1
+>28,Married,High school or lower,Nuclear family,"≤700,000",Enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,No,No,No,No,Yes,1,0
+≤28,Married,Diploma/bachelor or higher,Extended family,">700,000",Enough,No,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,No,No,No,No,Yes,1,0
+≤28,Married,High school or lower,Nuclear family,">700,000",Enough,No,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,No,No,No,No,Yes,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Not enough,No,<8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,No,No,No,No,Yes,1,0
+>28,Married,High school or lower,Nuclear family,">700,000",Not enough,Yes,<8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,No,No,No,No,Yes,1,0
+≤28,Married,High school or lower,Extended family,"≤700,000",Not enough,Yes,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,No,No,No,No,Yes,1,0
+≤28,Married,High school or lower,Extended family,"≤700,000",Not enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,No,No,No,No,Yes,1,0
+>28,Married,High school or lower,Extended family,"≤700,000",Enough,No,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,No,No,No,No,Yes,1,0
+≤28,Othersb,High school or lower,Extended family,"≤700,000",Enough,No,<8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,No,No,No,No,Yes,1,0
+>28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,No,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Different from desired,Yes,Yes,No,No,No,No,Yes,0,1
+>28,Married,High school or lower,Extended family,"≤700,000",Not enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,No,No,No,No,No,Yes,1,0
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,No,No,No,No,No,Yes,1,0
+>28,Married,Diploma/bachelor or higher,Extended family,">700,000",Enough,No,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Same as desire,No,No,No,No,No,No,Yes,1,0
+≤28,Othersb,High school or lower,Extended family,">700,000",Enough,No,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"<2,500g",Same as desire,No,No,No,No,No,No,Yes,1,0
+≤28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,No,No,No,No,No,Yes,1,0
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,No,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,No,No,No,No,No,Yes,1,0
+>28,Othersb,Diploma/bachelor or higher,Extended family,">700,000",Not enough,Yes,<8 visits,No,Caesarean section,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Different from desired,No,No,No,No,No,No,Yes,1,0
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,No,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,No,No,No,No,No,Yes,1,0
+≤28,Married,High school or lower,Extended family,">700,000",Not enough,No,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Same as desire,Yes,No,No,No,No,No,Yes,1,0
+≤28,Married,Diploma/bachelor or higher,Extended family,">700,000",Not enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Same as desire,Yes,No,No,No,No,No,Yes,1,0
+>28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,No,No,No,No,No,Yes,1,0
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Enough,No,≥8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,Yes,Yes,Yes,Yes,Yes,0,1
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,Yes,Yes,Yes,Yes,Yes,Yes,Yes,0,1
+≤28,Othersb,High school or lower,Extended family,">700,000",Not enough,No,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,No,Yes,No,Yes,Yes,Yes,1,0
+>28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Not enough,No,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Same as desire,Yes,No,Yes,No,Yes,Yes,Yes,1,0
+≤28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Enough,No,≥8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,No,No,Yes,Yes,Yes,0,1
+>28,Married,High school or lower,Extended family,">700,000",Enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,No,No,Yes,Yes,Yes,1,0
+>28,Married,High school or lower,Extended family,">700,000",Not enough,No,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"<2,500g",Different from desired,No,Yes,No,No,Yes,Yes,Yes,1,0
+>28,Married,Diploma/bachelor or higher,Nuclear family,">700,000",Enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Different from desired,Yes,No,No,No,Yes,Yes,Yes,0,1
+≤28,Married,High school or lower,Extended family,">700,000",Not enough,No,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Same as desire,No,Yes,Yes,Yes,No,Yes,Yes,0,1
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Enough,No,<8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Different from desired,Yes,No,Yes,Yes,No,Yes,Yes,1,0
+>28,Married,High school or lower,Extended family,"≤700,000",Not enough,No,≥8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,No,No,Yes,No,Yes,Yes,1,0
+≤28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Not enough,Yes,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,No,No,Yes,No,Yes,Yes,1,0
+>28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,No,No,Yes,No,Yes,Yes,1,0
+>28,Married,High school or lower,Nuclear family,"≤700,000",Not enough,Yes,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Different from desired,No,Yes,Yes,No,No,Yes,Yes,0,1
+>28,Married,High school or lower,Nuclear family,">700,000",Not enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,Yes,No,No,Yes,Yes,1,0
+≤28,Married,Diploma/bachelor or higher,Nuclear family,"≤700,000",Not enough,No,<8 visits,Yes,Vaginal delivery,Traditional birth attendant,≤36 weeks,"<2,500g",Different from desired,Yes,Yes,Yes,No,No,Yes,Yes,1,0
+>28,Married,High school or lower,Extended family,"≤700,000",Enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,No,Yes,No,No,Yes,Yes,1,0
+>28,Married,High school or lower,Extended family,"≤700,000",Enough,No,<8 visits,No,Caesarean section,Doctor/nurse/midwife,≤36 weeks,"≥2,500g",Different from desired,No,No,Yes,No,No,Yes,Yes,1,0
+>28,Married,High school or lower,Extended family,"≤700,000",Enough,Yes,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≤36 weeks,"<2,500g",Different from desired,No,No,Yes,No,No,Yes,Yes,1,0
+>28,Married,High school or lower,Nuclear family,"≤700,000",Enough,No,≥8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Same as desire,Yes,No,Yes,No,No,Yes,Yes,1,0
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Not enough,No,<8 visits,No,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,No,No,No,Yes,Yes,1,0
+≤28,Married,Diploma/bachelor or higher,Extended family,">700,000",Enough,No,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,No,Yes,No,No,No,Yes,Yes,1,0
+>28,Married,Diploma/bachelor or higher,Extended family,"≤700,000",Not enough,Yes,<8 visits,Yes,Vaginal delivery,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Different from desired,No,Yes,No,No,No,Yes,Yes,1,0
+>28,Married,High school or lower,Extended family,"≤700,000",Not enough,Yes,<8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Different from desired,No,Yes,No,No,No,Yes,Yes,1,0
+≤28,Married,High school or lower,Extended family,"≤700,000",Enough,No,<8 visits,No,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,No,No,No,Yes,Yes,1,0
+≤28,Married,High school or lower,Nuclear family,"≤700,000",Enough,No,≥8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"≥2,500g",Different from desired,Yes,Yes,No,No,No,Yes,Yes,1,0
+>28,Married,High school or lower,Nuclear family,">700,000",Not enough,No,<8 visits,Yes,Caesarean section,Doctor/nurse/midwife,≥37 weeks,"<2,500g",Different from desired,Yes,Yes,No,No,No,Yes,Yes,1,0

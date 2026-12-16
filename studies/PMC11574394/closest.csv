@@ -1,0 +1,14 @@
+policy,flexible,breaks,room,cases,controls
+no,no,no,no,1,17
+no,no,yes,no,0,1
+no,no,yes,yes,0,2
+no,yes,no,no,0,1
+no,yes,no,yes,0,1
+no,yes,yes,no,8,13
+no,yes,yes,yes,1,1
+yes,no,no,no,7,7
+yes,no,no,yes,1,1
+yes,no,yes,no,1,16
+yes,yes,no,no,10,21
+yes,yes,yes,no,72,96
+yes,yes,yes,yes,25,24

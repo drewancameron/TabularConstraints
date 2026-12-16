@@ -1,0 +1,16 @@
+model,variable,level,reference,aor,al,au,min_se,printed_min_or,printed_max_or,printed,wider_min_or,wider_max_or,wider
+T2,sex,Male,Female,2.12,1.69,2.66,0.1077130305535,2.115106380303,2.125,open,2.1,2.14,open
+T2,marital,Married,Single,0.67,0.58,0.76,0.05859059234269,0.665,0.6689730936293,open,0.65,0.6841052550595,open
+T2,marital,Divorced/separated,Single,0.99,0.86,1.14,0.06619174973946,0.9851015176113,0.995,open,0.97,1.01,open
+T2,education,Junior high school,Primary school/illiteracy,1.37,1.16,1.62,0.08205162572466,1.365769014146,1.375,open,1.350555441291,1.39,open
+T2,education,High school and junior college,Primary school/illiteracy,1.23,1.02,1.49,0.08783137436733,1.227711285278,1.235,open,1.212435565298,1.25,open
+T2,education,College,Primary school/illiteracy,1.13,0.94,1.37,0.08373129760338,1.129723417479,1.135,open,1.11445053726,1.15,open
+T2,route,Homosexual,Heterosexual,1.80,1.60,2.04,0.05296963519723,1.801617328958,1.805,open,1.786504967807,1.82,open
+T2,route,Others,Heterosexual,0.76,0.39,1.49,0.3401815345554,0.7561249896677,0.765,open,0.74,0.7752002428689,open
+T2,residence,Other city of Zhejiang,Local,0.90,0.75,1.10,0.09659022920425,0.9032026350714,0.905,open,0.8879189152169,0.92,open
+T2,residence,Other province,Local,1.29,1.11,1.51,0.07970987535779,1.291848088495,1.295,open,1.274401820463,1.308706507411,open
+T2,history,Yes,No,1.95,1.75,2.18,0.05525382380297,1.948172220313,1.955,open,1.93308044323,1.97,open
+T2,history,Unknown,No,1.17,0.98,1.39,0.08746376492163,1.165,1.172209452274,open,1.15,1.187434208704,open
+T2,institution,CDC,Community health service center,2.01,1.21,3.33,0.2560006983615,2.005,2.012964232171,open,1.99,2.028320675072,open
+T2,institution,Municipal hospital,Community health service center,2.16,1.31,3.55,0.2508986375647,2.155,2.162134362152,open,2.14,2.179013538278,open
+T2,institution,County hospital,Community health service center,1.93,1.18,3.16,0.2491123822485,1.92538957097,1.935,open,1.91,1.95,open

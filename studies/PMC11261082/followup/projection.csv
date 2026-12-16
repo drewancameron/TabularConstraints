@@ -1,0 +1,43 @@
+tolerance,contrast,pairs_N_at_most_552,pairs_N_552,allows_176_376
+0.005,Age group (years),11332,200,True
+0.005,Marital status,8,0,False
+0.005,Education,15419,227,True
+0.005,Type of family,13972,213,True
+0.005,Monthly household income (MMK),11729,92,True
+0.005,Income for household living,0,0,False
+0.005,Planned pregnancy,1940,30,True
+0.005,ANC visits during the last pregnancy,3678,40,True
+0.005,Complications during the last pregnancy,10427,120,False
+0.005,Mode of delivery,25122,199,True
+0.005,Birth assistant,44,4,True
+0.005,Gestational age,2911,16,True
+0.005,Birth weight of the last baby,1249,8,True
+0.005,Sex of the last baby,8341,144,True
+0.005,Complications of the last baby,5199,102,True
+0.005,Support from partner,240,4,False
+0.005,Support from parents,1401,16,True
+0.005,Support from parents-in-law,0,0,False
+0.005,Support from friends,3303,66,True
+0.005,Depressive symptoms before the last pregnancy,2010,15,True
+0.005,Depressive symptoms during the last pregnancy,2503,20,False
+0.02,Age group (years),17029,245,True
+0.02,Marital status,2419,10,True
+0.02,Education,21739,267,True
+0.02,Type of family,21993,269,True
+0.02,Monthly household income (MMK),51637,363,True
+0.02,Income for household living,20215,265,True
+0.02,Planned pregnancy,10075,209,True
+0.02,ANC visits during the last pregnancy,21083,244,True
+0.02,Complications during the last pregnancy,22034,269,True
+0.02,Mode of delivery,42804,337,True
+0.02,Birth assistant,436,8,True
+0.02,Gestational age,47943,300,True
+0.02,Birth weight of the last baby,22244,120,True
+0.02,Sex of the last baby,15954,243,True
+0.02,Complications of the last baby,14006,235,True
+0.02,Support from partner,5367,20,False
+0.02,Support from parents,9627,189,True
+0.02,Support from parents-in-law,5528,68,False
+0.02,Support from friends,13641,231,True
+0.02,Depressive symptoms before the last pregnancy,35236,171,True
+0.02,Depressive symptoms during the last pregnancy,26776,204,True

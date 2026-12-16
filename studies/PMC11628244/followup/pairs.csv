@@ -1,0 +1,10 @@
+band,level,n_pairs,n_reference_splits,min_two_group_n,max_two_group_n
+printed,Underweight,0,0,,
+printed,Normal weight,1916,1417,71,405
+printed,Over weight,4600,3081,70,405
+wider,Underweight,362,280,55,351
+wider,Normal weight,32866,16315,68,405
+wider,Over weight,79253,30389,66,405
+uniform02,Underweight,586,443,46,351
+uniform02,Normal weight,32866,16315,68,405
+uniform02,Over weight,132872,41725,64,405

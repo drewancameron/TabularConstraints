@@ -1,0 +1,8 @@
+model,variable,cases,controls,n
+underweight,religion,41,39,80
+underweight,caste,41,39,80
+underweight,status,41,39,80
+underweight,morbidity,52,28,80
+underweight,cash,41,39,80
+underweight,counselling,41,39,80
+underweight,security,41,39,80

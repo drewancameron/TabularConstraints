@@ -1,0 +1,12 @@
+model,variable,level,reference,aor,al,au,min_se,printed_min_or,printed_max_or,printed,wider_min_or,wider_max_or,wider
+urban,husband_drink,yes,no,3.78,1.24,11.49,0.318945271683,3.775,3.783024583584,open,3.76,3.8,open
+urban,education,cannot_read,college,2.8,0.16,4.81,0.8419667724899,2.75,0.8913332710047,wald_symmetry,2.75,0.9007996447601,wald_symmetry
+urban,education,can_read,college,2.14,1.05,4.67,0.6060044383586,3.427269085508,1.425442496085,wald_symmetry,3.378073835477,1.430016108372,wald_symmetry
+urban,education,primary,college,3.61,0.53,2.42,0.3921088060963,3.605,1.124470644189,wald_symmetry,3.59,1.13142613271,wald_symmetry
+urban,education,secondary,college,1.60,0.24,4.64,0.4161451692768,1.595,1.066782545789,wald_symmetry,1.58,1.083660463429,wald_symmetry
+urban,complication,yes,no,4.92,1.35,17.88,0.3275738519337,4.915,4.922821853368,open,4.9,4.94,open
+urban,fetus_sex,male,unidentified,0.53,0.09,2.8,0.3844833335178,0.525,0.5203364296299,wald_symmetry,0.51,0.5203364296299,open
+urban,fetus_sex,female,unidentified,0.45,0.09,2.01,0.3840897725977,0.445,0.4375214280467,wald_symmetry,0.43,0.4391469002509,open
+urban,planned,yes,no,0.25,0.21,1.05,0.3817924607104,0.4628444663167,0.255,wald_symmetry,0.4533045333989,0.2625,wald_symmetry
+urban,husband_hurt,yes,no,2.35,0.81,6.82,0.4918574706078,2.345,2.355,open,2.33,2.37,open
+urban,ever_depression,yes,no,3.20,1.30,7.85,0.4356868628437,3.195,3.201683151094,open,3.18,3.22,open

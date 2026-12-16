@@ -1,0 +1,17 @@
+model,variable,level,reference,cases,controls,cor,cl,cu,aor,al,au
+anxiety,gender,male,1,76,108,,,,,,
+anxiety,gender,female,0,117,97,,,,1.674,1.090,2.571
+anxiety,religious,yes,1,158,155,,,,,,
+anxiety,religious,no,0,35,50,,,,0.648,0.386,1.090
+anxiety,living,alone,1,62,92,,,,,,
+anxiety,living,roommates,0,88,72,,,,1.498,0.931,2.412
+anxiety,living,family,0,43,41,,,,1.518,0.864,2.666
+anxiety,hungarian,poor,1,152,151,,,,,,
+anxiety,hungarian,medium,0,35,39,,,,0.928,0.541,1.593
+anxiety,hungarian,good,0,6,15,,,,0.584,0.207,1.649
+anxiety,tobacco,no,1,161,181,,,,,,
+anxiety,tobacco,yes,0,32,24,,,,1.687,0.913,3.116
+anxiety,health,good,1,121,155,,,,,,
+anxiety,health,poor,0,72,50,,,,1.736,1.098,2.744
+anxiety,food,secure,1,95,143,,,,,,
+anxiety,food,insecure,0,98,62,,,,2.047,1.327,3.157

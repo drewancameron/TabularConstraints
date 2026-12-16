@@ -1,0 +1,71 @@
+complications,fgm,weight,onset,fluid,second,delivery,cases,controls
+No,No,Low birth weight,Spontaneous,Clear,<90 minutes,SVD,4,14
+No,Yes,Low birth weight,Spontaneous,Clear,<90 minutes,SVD,9,29
+Yes,Yes,Low birth weight,Spontaneous,Clear,<90 minutes,SVD,2,0
+No,No,Normal birth weight,Spontaneous,Clear,<90 minutes,SVD,12,41
+Yes,No,Normal birth weight,Spontaneous,Clear,<90 minutes,SVD,1,2
+No,Yes,Normal birth weight,Spontaneous,Clear,<90 minutes,SVD,48,51
+Yes,Yes,Normal birth weight,Spontaneous,Clear,<90 minutes,SVD,4,1
+No,No,Macrosomia,Spontaneous,Clear,<90 minutes,SVD,2,3
+No,Yes,Macrosomia,Spontaneous,Clear,<90 minutes,SVD,5,2
+Yes,Yes,Macrosomia,Spontaneous,Clear,<90 minutes,SVD,1,0
+No,No,Low birth weight,Induced,Clear,<90 minutes,SVD,2,1
+No,Yes,Low birth weight,Induced,Clear,<90 minutes,SVD,0,4
+No,No,Normal birth weight,Induced,Clear,<90 minutes,SVD,3,1
+Yes,No,Normal birth weight,Induced,Clear,<90 minutes,SVD,2,1
+No,Yes,Normal birth weight,Induced,Clear,<90 minutes,SVD,6,0
+Yes,Yes,Normal birth weight,Induced,Clear,<90 minutes,SVD,3,0
+No,No,Macrosomia,Induced,Clear,<90 minutes,SVD,2,1
+No,Yes,Macrosomia,Induced,Clear,<90 minutes,SVD,1,0
+No,No,Low birth weight,Spontaneous,Meconium stained,<90 minutes,SVD,0,6
+No,Yes,Low birth weight,Spontaneous,Meconium stained,<90 minutes,SVD,1,0
+Yes,Yes,Low birth weight,Spontaneous,Meconium stained,<90 minutes,SVD,1,0
+No,No,Normal birth weight,Spontaneous,Meconium stained,<90 minutes,SVD,6,0
+Yes,No,Normal birth weight,Spontaneous,Meconium stained,<90 minutes,SVD,2,2
+No,Yes,Normal birth weight,Spontaneous,Meconium stained,<90 minutes,SVD,12,5
+Yes,Yes,Normal birth weight,Spontaneous,Meconium stained,<90 minutes,SVD,1,0
+Yes,Yes,Macrosomia,Spontaneous,Meconium stained,<90 minutes,SVD,1,0
+No,No,Low birth weight,Induced,Meconium stained,<90 minutes,SVD,1,0
+No,Yes,Low birth weight,Induced,Meconium stained,<90 minutes,SVD,1,0
+No,No,Normal birth weight,Induced,Meconium stained,<90 minutes,SVD,2,4
+No,Yes,Normal birth weight,Induced,Meconium stained,<90 minutes,SVD,6,2
+Yes,Yes,Normal birth weight,Induced,Meconium stained,<90 minutes,SVD,3,0
+Yes,No,Macrosomia,Induced,Meconium stained,<90 minutes,SVD,1,0
+No,Yes,Macrosomia,Induced,Meconium stained,<90 minutes,SVD,0,1
+Yes,No,Low birth weight,Spontaneous,Clear,≥90 minutes,SVD,1,0
+No,Yes,Low birth weight,Spontaneous,Clear,≥90 minutes,SVD,1,1
+No,No,Normal birth weight,Spontaneous,Clear,≥90 minutes,SVD,0,3
+No,Yes,Normal birth weight,Spontaneous,Clear,≥90 minutes,SVD,11,5
+Yes,Yes,Normal birth weight,Spontaneous,Clear,≥90 minutes,SVD,3,0
+No,No,Macrosomia,Spontaneous,Clear,≥90 minutes,SVD,1,0
+No,Yes,Low birth weight,Induced,Clear,≥90 minutes,SVD,2,0
+No,No,Normal birth weight,Induced,Clear,≥90 minutes,SVD,1,0
+No,Yes,Normal birth weight,Induced,Clear,≥90 minutes,SVD,9,0
+No,Yes,Macrosomia,Induced,Clear,≥90 minutes,SVD,1,0
+No,No,Normal birth weight,Spontaneous,Meconium stained,≥90 minutes,SVD,0,2
+No,Yes,Normal birth weight,Spontaneous,Meconium stained,≥90 minutes,SVD,2,0
+No,Yes,Macrosomia,Spontaneous,Meconium stained,≥90 minutes,SVD,0,1
+No,No,Normal birth weight,Induced,Meconium stained,≥90 minutes,SVD,1,0
+No,Yes,Normal birth weight,Induced,Meconium stained,≥90 minutes,SVD,1,0
+No,No,Low birth weight,Spontaneous,Clear,<90 minutes,Instrumental,0,2
+No,Yes,Low birth weight,Spontaneous,Clear,<90 minutes,Instrumental,1,2
+Yes,Yes,Low birth weight,Spontaneous,Clear,<90 minutes,Instrumental,2,0
+No,No,Normal birth weight,Spontaneous,Clear,<90 minutes,Instrumental,4,6
+No,Yes,Normal birth weight,Spontaneous,Clear,<90 minutes,Instrumental,8,4
+Yes,Yes,Normal birth weight,Spontaneous,Clear,<90 minutes,Instrumental,1,1
+No,No,Macrosomia,Spontaneous,Clear,<90 minutes,Instrumental,1,0
+No,Yes,Macrosomia,Spontaneous,Clear,<90 minutes,Instrumental,1,0
+No,No,Low birth weight,Induced,Clear,<90 minutes,Instrumental,1,0
+No,Yes,Low birth weight,Induced,Clear,<90 minutes,Instrumental,2,0
+No,No,Normal birth weight,Induced,Clear,<90 minutes,Instrumental,0,1
+No,Yes,Normal birth weight,Induced,Clear,<90 minutes,Instrumental,2,1
+No,No,Normal birth weight,Spontaneous,Meconium stained,<90 minutes,Instrumental,1,0
+No,Yes,Normal birth weight,Spontaneous,Meconium stained,<90 minutes,Instrumental,3,0
+No,Yes,Normal birth weight,Induced,Meconium stained,<90 minutes,Instrumental,3,0
+No,Yes,Low birth weight,Spontaneous,Clear,≥90 minutes,Instrumental,3,0
+No,No,Normal birth weight,Spontaneous,Clear,≥90 minutes,Instrumental,1,0
+No,Yes,Macrosomia,Spontaneous,Clear,≥90 minutes,Instrumental,2,0
+No,Yes,Macrosomia,Induced,Clear,≥90 minutes,Instrumental,1,0
+No,Yes,Low birth weight,Spontaneous,Meconium stained,≥90 minutes,Instrumental,2,0
+No,No,Normal birth weight,Spontaneous,Meconium stained,≥90 minutes,Instrumental,1,0
+No,Yes,Normal birth weight,Spontaneous,Meconium stained,≥90 minutes,Instrumental,3,0

@@ -1,0 +1,5 @@
+model,variable,cases,controls,n
+S1M4,severe,132,156,288
+S1M4,nonsevere,132,156,288
+S1M4,prescription,132,156,288
+S1M4,laboratory,132,156,288

@@ -1,0 +1,18 @@
+model,variable,level,source,expected_total,reported_cases_plus_controls,difference
+depression,education,none,Table 1,88,88,0
+depression,education,primary,Table 1,153,153,0
+depression,education,secondary,Table 1,123,123,0
+depression,education,tertiary,Table 1,56,56,0
+depression,work,employed,Table 1,223,223,0
+depression,work,unemployed,Table 1,197,197,0
+depression,chat,yes,Table 2,12,12,0
+depression,chat,no,Table 2,408,408,0
+depression,psych_family,yes,Table 2,25,25,0
+depression,psych_family,no,Table 2,395,395,0
+depression,recent_cd4,lt200,Table 4,67,67,0
+depression,recent_cd4,cd4_200_499,Table 4,194,194,0
+depression,recent_cd4,ge500,Table 4,159,159,0
+depression,months_art,le24,Table 4,76,76,0
+depression,months_art,gt24,Table 4,344,344,0
+depression,ncd,yes,Table 3,117,117,0
+depression,ncd,no,Table 3,303,303,0

@@ -1,0 +1,1350 @@
+sex,marital,education,route,residence,history,institution,cases,controls
+Female,Single,Primary school/illiteracy,Heterosexual,Local,No,Community health service center,0,2
+Male,Single,Primary school/illiteracy,Heterosexual,Local,No,Community health service center,0,9
+Female,Married,Primary school/illiteracy,Heterosexual,Local,No,Community health service center,0,3
+Male,Married,Primary school/illiteracy,Heterosexual,Local,No,Community health service center,0,9
+Male,Divorced/separated,Primary school/illiteracy,Heterosexual,Local,No,Community health service center,0,4
+Female,Single,Junior high school,Heterosexual,Local,No,Community health service center,0,2
+Male,Single,Junior high school,Heterosexual,Local,No,Community health service center,0,1
+Female,Married,Junior high school,Heterosexual,Local,No,Community health service center,0,4
+Male,Married,Junior high school,Heterosexual,Local,No,Community health service center,0,1
+Female,Divorced/separated,Junior high school,Heterosexual,Local,No,Community health service center,0,1
+Male,Divorced/separated,Junior high school,Heterosexual,Local,No,Community health service center,0,9
+Female,Single,High school and junior college,Heterosexual,Local,No,Community health service center,0,2
+Male,Single,High school and junior college,Heterosexual,Local,No,Community health service center,0,12
+Female,Married,High school and junior college,Heterosexual,Local,No,Community health service center,0,4
+Male,Married,High school and junior college,Heterosexual,Local,No,Community health service center,0,12
+Female,Divorced/separated,High school and junior college,Heterosexual,Local,No,Community health service center,0,2
+Male,Divorced/separated,High school and junior college,Heterosexual,Local,No,Community health service center,0,10
+Female,Single,College,Heterosexual,Local,No,Community health service center,0,2
+Male,Single,College,Heterosexual,Local,No,Community health service center,0,13
+Female,Married,College,Heterosexual,Local,No,Community health service center,0,5
+Male,Married,College,Heterosexual,Local,No,Community health service center,0,10
+Female,Divorced/separated,College,Heterosexual,Local,No,Community health service center,0,1
+Male,Divorced/separated,College,Heterosexual,Local,No,Community health service center,0,4
+Female,Single,Primary school/illiteracy,Homosexual,Local,No,Community health service center,0,2
+Male,Single,Primary school/illiteracy,Homosexual,Local,No,Community health service center,0,10
+Female,Married,Primary school/illiteracy,Homosexual,Local,No,Community health service center,0,1
+Male,Married,Primary school/illiteracy,Homosexual,Local,No,Community health service center,0,8
+Female,Divorced/separated,Primary school/illiteracy,Homosexual,Local,No,Community health service center,0,1
+Male,Divorced/separated,Primary school/illiteracy,Homosexual,Local,No,Community health service center,0,5
+Female,Single,Junior high school,Homosexual,Local,No,Community health service center,0,3
+Male,Single,Junior high school,Homosexual,Local,No,Community health service center,1,1
+Female,Married,Junior high school,Homosexual,Local,No,Community health service center,0,1
+Male,Married,Junior high school,Homosexual,Local,No,Community health service center,0,11
+Male,Divorced/separated,Junior high school,Homosexual,Local,No,Community health service center,0,8
+Female,Single,High school and junior college,Homosexual,Local,No,Community health service center,0,2
+Male,Single,High school and junior college,Homosexual,Local,No,Community health service center,0,8
+Male,Married,High school and junior college,Homosexual,Local,No,Community health service center,0,11
+Male,Divorced/separated,High school and junior college,Homosexual,Local,No,Community health service center,1,4
+Female,Single,College,Homosexual,Local,No,Community health service center,0,1
+Male,Single,College,Homosexual,Local,No,Community health service center,1,9
+Female,Married,College,Homosexual,Local,No,Community health service center,0,3
+Male,Divorced/separated,College,Homosexual,Local,No,Community health service center,0,15
+Male,Single,Junior high school,Others,Local,No,Community health service center,0,1
+Male,Single,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,No,Community health service center,0,1
+Female,Married,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,No,Community health service center,0,1
+Male,Married,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,No,Community health service center,0,1
+Male,Divorced/separated,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,No,Community health service center,0,1
+Male,Single,Junior high school,Heterosexual,Other city of Zhejiang,No,Community health service center,0,3
+Male,Married,Junior high school,Heterosexual,Other city of Zhejiang,No,Community health service center,0,2
+Male,Single,High school and junior college,Heterosexual,Other city of Zhejiang,No,Community health service center,0,1
+Female,Divorced/separated,High school and junior college,Heterosexual,Other city of Zhejiang,No,Community health service center,0,1
+Male,Single,College,Heterosexual,Other city of Zhejiang,No,Community health service center,0,2
+Male,Married,College,Heterosexual,Other city of Zhejiang,No,Community health service center,0,1
+Female,Single,Junior high school,Homosexual,Other city of Zhejiang,No,Community health service center,0,1
+Male,Single,Junior high school,Homosexual,Other city of Zhejiang,No,Community health service center,1,2
+Male,Married,Junior high school,Homosexual,Other city of Zhejiang,No,Community health service center,0,1
+Female,Single,High school and junior college,Homosexual,Other city of Zhejiang,No,Community health service center,0,1
+Male,Married,High school and junior college,Homosexual,Other city of Zhejiang,No,Community health service center,0,1
+Male,Married,College,Homosexual,Other city of Zhejiang,No,Community health service center,0,2
+Male,Divorced/separated,College,Homosexual,Other city of Zhejiang,No,Community health service center,0,2
+Male,Single,Primary school/illiteracy,Heterosexual,Other province,No,Community health service center,0,1
+Male,Married,Primary school/illiteracy,Heterosexual,Other province,No,Community health service center,0,5
+Female,Single,Junior high school,Heterosexual,Other province,No,Community health service center,0,1
+Male,Single,Junior high school,Heterosexual,Other province,No,Community health service center,1,3
+Male,Married,Junior high school,Heterosexual,Other province,No,Community health service center,0,1
+Male,Divorced/separated,Junior high school,Heterosexual,Other province,No,Community health service center,0,4
+Male,Single,High school and junior college,Heterosexual,Other province,No,Community health service center,0,1
+Female,Married,High school and junior college,Heterosexual,Other province,No,Community health service center,0,1
+Male,Married,High school and junior college,Heterosexual,Other province,No,Community health service center,0,3
+Male,Single,College,Heterosexual,Other province,No,Community health service center,0,1
+Male,Married,College,Heterosexual,Other province,No,Community health service center,1,1
+Male,Divorced/separated,College,Heterosexual,Other province,No,Community health service center,0,1
+Male,Married,Primary school/illiteracy,Homosexual,Other province,No,Community health service center,0,1
+Male,Divorced/separated,Primary school/illiteracy,Homosexual,Other province,No,Community health service center,0,2
+Male,Single,Junior high school,Homosexual,Other province,No,Community health service center,1,2
+Male,Married,Junior high school,Homosexual,Other province,No,Community health service center,0,3
+Male,Divorced/separated,Junior high school,Homosexual,Other province,No,Community health service center,0,1
+Male,Divorced/separated,High school and junior college,Homosexual,Other province,No,Community health service center,1,0
+Female,Single,College,Homosexual,Other province,No,Community health service center,0,1
+Male,Single,College,Homosexual,Other province,No,Community health service center,0,1
+Male,Married,College,Homosexual,Other province,No,Community health service center,0,2
+Male,Divorced/separated,College,Homosexual,Other province,No,Community health service center,0,1
+Female,Single,Primary school/illiteracy,Heterosexual,Local,Yes,Community health service center,0,1
+Male,Single,Primary school/illiteracy,Heterosexual,Local,Yes,Community health service center,0,3
+Female,Married,Primary school/illiteracy,Heterosexual,Local,Yes,Community health service center,0,1
+Male,Married,Primary school/illiteracy,Heterosexual,Local,Yes,Community health service center,0,2
+Male,Divorced/separated,Primary school/illiteracy,Heterosexual,Local,Yes,Community health service center,0,3
+Female,Single,Junior high school,Heterosexual,Local,Yes,Community health service center,0,1
+Male,Single,Junior high school,Heterosexual,Local,Yes,Community health service center,0,6
+Male,Married,Junior high school,Heterosexual,Local,Yes,Community health service center,0,5
+Female,Divorced/separated,Junior high school,Heterosexual,Local,Yes,Community health service center,0,2
+Male,Divorced/separated,Junior high school,Heterosexual,Local,Yes,Community health service center,0,1
+Male,Single,High school and junior college,Heterosexual,Local,Yes,Community health service center,0,3
+Male,Married,High school and junior college,Heterosexual,Local,Yes,Community health service center,0,2
+Male,Divorced/separated,High school and junior college,Heterosexual,Local,Yes,Community health service center,0,1
+Female,Single,College,Heterosexual,Local,Yes,Community health service center,0,1
+Male,Single,College,Heterosexual,Local,Yes,Community health service center,0,5
+Female,Married,College,Heterosexual,Local,Yes,Community health service center,0,1
+Male,Married,College,Heterosexual,Local,Yes,Community health service center,1,4
+Female,Divorced/separated,College,Heterosexual,Local,Yes,Community health service center,0,1
+Male,Divorced/separated,College,Heterosexual,Local,Yes,Community health service center,0,1
+Male,Single,Primary school/illiteracy,Homosexual,Local,Yes,Community health service center,0,3
+Male,Married,Primary school/illiteracy,Homosexual,Local,Yes,Community health service center,0,4
+Male,Divorced/separated,Primary school/illiteracy,Homosexual,Local,Yes,Community health service center,0,1
+Male,Single,Junior high school,Homosexual,Local,Yes,Community health service center,2,35
+Male,Married,Junior high school,Homosexual,Local,Yes,Community health service center,0,11
+Male,Divorced/separated,Junior high school,Homosexual,Local,Yes,Community health service center,0,1
+Female,Single,High school and junior college,Homosexual,Local,Yes,Community health service center,0,1
+Male,Single,High school and junior college,Homosexual,Local,Yes,Community health service center,2,0
+Female,Married,High school and junior college,Homosexual,Local,Yes,Community health service center,0,1
+Male,Married,High school and junior college,Homosexual,Local,Yes,Community health service center,0,4
+Female,Divorced/separated,High school and junior college,Homosexual,Local,Yes,Community health service center,0,1
+Male,Single,College,Homosexual,Local,Yes,Community health service center,0,2
+Male,Married,College,Homosexual,Local,Yes,Community health service center,0,3
+Female,Divorced/separated,College,Homosexual,Local,Yes,Community health service center,0,1
+Male,Divorced/separated,College,Homosexual,Local,Yes,Community health service center,1,1
+Male,Single,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,Yes,Community health service center,0,1
+Male,Single,Junior high school,Heterosexual,Other city of Zhejiang,Yes,Community health service center,0,1
+Male,Single,College,Heterosexual,Other city of Zhejiang,Yes,Community health service center,0,1
+Male,Single,Junior high school,Homosexual,Other city of Zhejiang,Yes,Community health service center,2,0
+Male,Divorced/separated,Junior high school,Homosexual,Other city of Zhejiang,Yes,Community health service center,0,2
+Female,Married,High school and junior college,Homosexual,Other city of Zhejiang,Yes,Community health service center,0,1
+Female,Married,Primary school/illiteracy,Heterosexual,Other province,Yes,Community health service center,0,1
+Male,Married,High school and junior college,Heterosexual,Other province,Yes,Community health service center,0,1
+Male,Single,College,Heterosexual,Other province,Yes,Community health service center,0,1
+Male,Divorced/separated,Primary school/illiteracy,Homosexual,Other province,Yes,Community health service center,0,19
+Male,Single,Junior high school,Homosexual,Other province,Yes,Community health service center,1,1
+Male,Married,Junior high school,Homosexual,Other province,Yes,Community health service center,0,1
+Male,Married,High school and junior college,Homosexual,Other province,Yes,Community health service center,0,1
+Male,Single,Junior high school,Others,Other province,Yes,Community health service center,0,1
+Male,Single,Primary school/illiteracy,Heterosexual,Local,Unknown,Community health service center,0,3
+Female,Married,Primary school/illiteracy,Heterosexual,Local,Unknown,Community health service center,0,1
+Male,Married,Primary school/illiteracy,Heterosexual,Local,Unknown,Community health service center,0,4
+Male,Divorced/separated,Primary school/illiteracy,Heterosexual,Local,Unknown,Community health service center,0,1
+Male,Single,Junior high school,Heterosexual,Local,Unknown,Community health service center,0,1
+Male,Married,Junior high school,Heterosexual,Local,Unknown,Community health service center,0,1
+Male,Single,High school and junior college,Heterosexual,Local,Unknown,Community health service center,0,1
+Male,Married,High school and junior college,Heterosexual,Local,Unknown,Community health service center,0,1
+Male,Divorced/separated,High school and junior college,Heterosexual,Local,Unknown,Community health service center,0,1
+Male,Single,Primary school/illiteracy,Homosexual,Local,Unknown,Community health service center,0,1
+Male,Married,Primary school/illiteracy,Homosexual,Local,Unknown,Community health service center,0,2
+Male,Single,Junior high school,Homosexual,Local,Unknown,Community health service center,0,4
+Male,Married,Junior high school,Homosexual,Local,Unknown,Community health service center,0,2
+Female,Divorced/separated,Junior high school,Homosexual,Local,Unknown,Community health service center,0,1
+Male,Divorced/separated,Junior high school,Homosexual,Local,Unknown,Community health service center,0,1
+Female,Married,High school and junior college,Homosexual,Local,Unknown,Community health service center,0,1
+Male,Married,High school and junior college,Homosexual,Local,Unknown,Community health service center,0,4
+Female,Divorced/separated,High school and junior college,Homosexual,Local,Unknown,Community health service center,0,1
+Male,Single,College,Homosexual,Local,Unknown,Community health service center,0,2
+Female,Divorced/separated,College,Homosexual,Local,Unknown,Community health service center,0,2
+Male,Divorced/separated,College,Homosexual,Local,Unknown,Community health service center,0,1
+Male,Single,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,Unknown,Community health service center,0,1
+Male,Married,Junior high school,Heterosexual,Other province,Unknown,Community health service center,0,1
+Male,Married,High school and junior college,Heterosexual,Other province,Unknown,Community health service center,0,1
+Female,Single,Junior high school,Homosexual,Other province,Unknown,Community health service center,0,1
+Male,Single,Junior high school,Homosexual,Other province,Unknown,Community health service center,0,1
+Female,Single,Primary school/illiteracy,Heterosexual,Local,No,CDC,0,33
+Male,Single,Primary school/illiteracy,Heterosexual,Local,No,CDC,3,48
+Female,Married,Primary school/illiteracy,Heterosexual,Local,No,CDC,0,155
+Male,Married,Primary school/illiteracy,Heterosexual,Local,No,CDC,0,88
+Female,Divorced/separated,Primary school/illiteracy,Heterosexual,Local,No,CDC,0,8
+Male,Divorced/separated,Primary school/illiteracy,Heterosexual,Local,No,CDC,1,42
+Female,Single,Junior high school,Heterosexual,Local,No,CDC,1,0
+Male,Single,Junior high school,Heterosexual,Local,No,CDC,12,31
+Female,Married,Junior high school,Heterosexual,Local,No,CDC,0,13
+Male,Married,Junior high school,Heterosexual,Local,No,CDC,3,201
+Female,Divorced/separated,Junior high school,Heterosexual,Local,No,CDC,0,16
+Male,Divorced/separated,Junior high school,Heterosexual,Local,No,CDC,3,175
+Female,Single,High school and junior college,Heterosexual,Local,No,CDC,0,18
+Male,Single,High school and junior college,Heterosexual,Local,No,CDC,2,20
+Female,Married,High school and junior college,Heterosexual,Local,No,CDC,0,38
+Male,Married,High school and junior college,Heterosexual,Local,No,CDC,1,66
+Female,Divorced/separated,High school and junior college,Heterosexual,Local,No,CDC,0,14
+Male,Divorced/separated,High school and junior college,Heterosexual,Local,No,CDC,1,27
+Female,Single,College,Heterosexual,Local,No,CDC,0,19
+Male,Single,College,Heterosexual,Local,No,CDC,6,1
+Female,Married,College,Heterosexual,Local,No,CDC,0,56
+Male,Married,College,Heterosexual,Local,No,CDC,2,70
+Female,Divorced/separated,College,Heterosexual,Local,No,CDC,0,26
+Male,Divorced/separated,College,Heterosexual,Local,No,CDC,1,14
+Female,Single,Primary school/illiteracy,Homosexual,Local,No,CDC,0,10
+Male,Single,Primary school/illiteracy,Homosexual,Local,No,CDC,4,1
+Female,Married,Primary school/illiteracy,Homosexual,Local,No,CDC,1,0
+Male,Married,Primary school/illiteracy,Homosexual,Local,No,CDC,7,0
+Female,Divorced/separated,Primary school/illiteracy,Homosexual,Local,No,CDC,0,1
+Male,Divorced/separated,Primary school/illiteracy,Homosexual,Local,No,CDC,1,13
+Female,Single,Junior high school,Homosexual,Local,No,CDC,1,0
+Male,Single,Junior high school,Homosexual,Local,No,CDC,11,196
+Female,Married,Junior high school,Homosexual,Local,No,CDC,0,8
+Male,Married,Junior high school,Homosexual,Local,No,CDC,8,150
+Male,Divorced/separated,Junior high school,Homosexual,Local,No,CDC,3,85
+Male,Single,High school and junior college,Homosexual,Local,No,CDC,16,146
+Male,Married,High school and junior college,Homosexual,Local,No,CDC,5,62
+Female,Divorced/separated,High school and junior college,Homosexual,Local,No,CDC,0,8
+Male,Divorced/separated,High school and junior college,Homosexual,Local,No,CDC,3,37
+Male,Single,College,Homosexual,Local,No,CDC,7,132
+Female,Married,College,Homosexual,Local,No,CDC,0,10
+Male,Married,College,Homosexual,Local,No,CDC,2,9
+Male,Divorced/separated,College,Homosexual,Local,No,CDC,4,84
+Female,Single,Primary school/illiteracy,Others,Local,No,CDC,0,1
+Male,Single,Primary school/illiteracy,Others,Local,No,CDC,0,2
+Male,Married,Primary school/illiteracy,Others,Local,No,CDC,0,3
+Male,Divorced/separated,Primary school/illiteracy,Others,Local,No,CDC,0,1
+Male,Single,Junior high school,Others,Local,No,CDC,0,1
+Female,Married,Junior high school,Others,Local,No,CDC,0,1
+Male,Married,Junior high school,Others,Local,No,CDC,0,5
+Female,Divorced/separated,Junior high school,Others,Local,No,CDC,0,2
+Male,Divorced/separated,Junior high school,Others,Local,No,CDC,0,3
+Male,Single,High school and junior college,Others,Local,No,CDC,0,2
+Male,Married,High school and junior college,Others,Local,No,CDC,0,2
+Male,Single,College,Others,Local,No,CDC,0,3
+Female,Married,College,Others,Local,No,CDC,0,1
+Male,Married,College,Others,Local,No,CDC,0,2
+Male,Divorced/separated,College,Others,Local,No,CDC,0,1
+Female,Single,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,No,CDC,0,5
+Male,Single,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,No,CDC,0,11
+Female,Married,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,No,CDC,0,4
+Male,Married,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,No,CDC,0,12
+Female,Divorced/separated,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,No,CDC,0,1
+Male,Divorced/separated,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,No,CDC,1,7
+Female,Single,Junior high school,Heterosexual,Other city of Zhejiang,No,CDC,0,1
+Male,Single,Junior high school,Heterosexual,Other city of Zhejiang,No,CDC,1,9
+Female,Married,Junior high school,Heterosexual,Other city of Zhejiang,No,CDC,0,4
+Male,Married,Junior high school,Heterosexual,Other city of Zhejiang,No,CDC,0,21
+Female,Divorced/separated,Junior high school,Heterosexual,Other city of Zhejiang,No,CDC,0,1
+Male,Divorced/separated,Junior high school,Heterosexual,Other city of Zhejiang,No,CDC,0,4
+Male,Single,High school and junior college,Heterosexual,Other city of Zhejiang,No,CDC,1,11
+Female,Married,High school and junior college,Heterosexual,Other city of Zhejiang,No,CDC,0,1
+Male,Married,High school and junior college,Heterosexual,Other city of Zhejiang,No,CDC,0,7
+Female,Divorced/separated,High school and junior college,Heterosexual,Other city of Zhejiang,No,CDC,0,2
+Male,Divorced/separated,High school and junior college,Heterosexual,Other city of Zhejiang,No,CDC,0,5
+Female,Single,College,Heterosexual,Other city of Zhejiang,No,CDC,0,1
+Male,Single,College,Heterosexual,Other city of Zhejiang,No,CDC,0,8
+Female,Married,College,Heterosexual,Other city of Zhejiang,No,CDC,0,3
+Male,Married,College,Heterosexual,Other city of Zhejiang,No,CDC,1,6
+Female,Divorced/separated,College,Heterosexual,Other city of Zhejiang,No,CDC,0,2
+Male,Divorced/separated,College,Heterosexual,Other city of Zhejiang,No,CDC,1,6
+Female,Single,Primary school/illiteracy,Homosexual,Other city of Zhejiang,No,CDC,0,1
+Male,Single,Primary school/illiteracy,Homosexual,Other city of Zhejiang,No,CDC,1,6
+Female,Married,Primary school/illiteracy,Homosexual,Other city of Zhejiang,No,CDC,0,3
+Male,Married,Primary school/illiteracy,Homosexual,Other city of Zhejiang,No,CDC,0,13
+Male,Divorced/separated,Primary school/illiteracy,Homosexual,Other city of Zhejiang,No,CDC,0,5
+Female,Single,Junior high school,Homosexual,Other city of Zhejiang,No,CDC,0,1
+Male,Single,Junior high school,Homosexual,Other city of Zhejiang,No,CDC,1,9
+Female,Married,Junior high school,Homosexual,Other city of Zhejiang,No,CDC,0,1
+Male,Married,Junior high school,Homosexual,Other city of Zhejiang,No,CDC,0,14
+Female,Divorced/separated,Junior high school,Homosexual,Other city of Zhejiang,No,CDC,1,1
+Male,Divorced/separated,Junior high school,Homosexual,Other city of Zhejiang,No,CDC,1,5
+Female,Single,High school and junior college,Homosexual,Other city of Zhejiang,No,CDC,0,2
+Male,Single,High school and junior college,Homosexual,Other city of Zhejiang,No,CDC,1,5
+Female,Married,High school and junior college,Homosexual,Other city of Zhejiang,No,CDC,0,1
+Male,Married,High school and junior college,Homosexual,Other city of Zhejiang,No,CDC,0,5
+Male,Divorced/separated,High school and junior college,Homosexual,Other city of Zhejiang,No,CDC,0,2
+Female,Single,College,Homosexual,Other city of Zhejiang,No,CDC,1,1
+Male,Single,College,Homosexual,Other city of Zhejiang,No,CDC,1,10
+Female,Married,College,Homosexual,Other city of Zhejiang,No,CDC,0,1
+Male,Married,College,Homosexual,Other city of Zhejiang,No,CDC,1,3
+Female,Divorced/separated,College,Homosexual,Other city of Zhejiang,No,CDC,0,2
+Male,Divorced/separated,College,Homosexual,Other city of Zhejiang,No,CDC,0,3
+Male,Married,Primary school/illiteracy,Others,Other city of Zhejiang,No,CDC,0,1
+Male,Single,Junior high school,Others,Other city of Zhejiang,No,CDC,0,2
+Male,Married,Junior high school,Others,Other city of Zhejiang,No,CDC,0,1
+Male,Single,College,Others,Other city of Zhejiang,No,CDC,0,1
+Male,Married,College,Others,Other city of Zhejiang,No,CDC,0,1
+Female,Single,Primary school/illiteracy,Heterosexual,Other province,No,CDC,0,2
+Male,Single,Primary school/illiteracy,Heterosexual,Other province,No,CDC,0,7
+Female,Married,Primary school/illiteracy,Heterosexual,Other province,No,CDC,0,3
+Male,Married,Primary school/illiteracy,Heterosexual,Other province,No,CDC,0,10
+Female,Divorced/separated,Primary school/illiteracy,Heterosexual,Other province,No,CDC,0,3
+Male,Divorced/separated,Primary school/illiteracy,Heterosexual,Other province,No,CDC,0,5
+Female,Single,Junior high school,Heterosexual,Other province,No,CDC,0,3
+Male,Single,Junior high school,Heterosexual,Other province,No,CDC,1,15
+Female,Married,Junior high school,Heterosexual,Other province,No,CDC,0,2
+Male,Married,Junior high school,Heterosexual,Other province,No,CDC,0,2
+Male,Divorced/separated,Junior high school,Heterosexual,Other province,No,CDC,0,4
+Female,Single,High school and junior college,Heterosexual,Other province,No,CDC,0,1
+Male,Single,High school and junior college,Heterosexual,Other province,No,CDC,0,11
+Female,Married,High school and junior college,Heterosexual,Other province,No,CDC,0,2
+Male,Married,High school and junior college,Heterosexual,Other province,No,CDC,0,7
+Male,Divorced/separated,High school and junior college,Heterosexual,Other province,No,CDC,1,8
+Female,Single,College,Heterosexual,Other province,No,CDC,0,1
+Male,Single,College,Heterosexual,Other province,No,CDC,1,1
+Female,Married,College,Heterosexual,Other province,No,CDC,0,4
+Male,Married,College,Heterosexual,Other province,No,CDC,0,8
+Male,Divorced/separated,College,Heterosexual,Other province,No,CDC,1,6
+Female,Single,Primary school/illiteracy,Homosexual,Other province,No,CDC,0,3
+Male,Single,Primary school/illiteracy,Homosexual,Other province,No,CDC,1,9
+Female,Married,Primary school/illiteracy,Homosexual,Other province,No,CDC,0,1
+Male,Married,Primary school/illiteracy,Homosexual,Other province,No,CDC,0,5
+Female,Divorced/separated,Primary school/illiteracy,Homosexual,Other province,No,CDC,0,1
+Male,Divorced/separated,Primary school/illiteracy,Homosexual,Other province,No,CDC,0,3
+Female,Single,Junior high school,Homosexual,Other province,No,CDC,0,2
+Male,Single,Junior high school,Homosexual,Other province,No,CDC,2,13
+Female,Married,Junior high school,Homosexual,Other province,No,CDC,1,2
+Male,Married,Junior high school,Homosexual,Other province,No,CDC,1,29
+Female,Divorced/separated,Junior high school,Homosexual,Other province,No,CDC,0,4
+Male,Divorced/separated,Junior high school,Homosexual,Other province,No,CDC,0,8
+Female,Single,High school and junior college,Homosexual,Other province,No,CDC,0,1
+Male,Single,High school and junior college,Homosexual,Other province,No,CDC,0,9
+Male,Married,High school and junior college,Homosexual,Other province,No,CDC,0,3
+Male,Divorced/separated,High school and junior college,Homosexual,Other province,No,CDC,1,3
+Female,Single,College,Homosexual,Other province,No,CDC,0,3
+Male,Single,College,Homosexual,Other province,No,CDC,3,24
+Female,Married,College,Homosexual,Other province,No,CDC,0,3
+Male,Married,College,Homosexual,Other province,No,CDC,0,6
+Female,Divorced/separated,College,Homosexual,Other province,No,CDC,0,2
+Male,Divorced/separated,College,Homosexual,Other province,No,CDC,0,2
+Female,Single,Junior high school,Others,Other province,No,CDC,0,1
+Male,Single,Junior high school,Others,Other province,No,CDC,0,1
+Female,Single,Primary school/illiteracy,Heterosexual,Local,Yes,CDC,0,9
+Male,Single,Primary school/illiteracy,Heterosexual,Local,Yes,CDC,3,24
+Female,Married,Primary school/illiteracy,Heterosexual,Local,Yes,CDC,0,15
+Male,Married,Primary school/illiteracy,Heterosexual,Local,Yes,CDC,0,24
+Female,Divorced/separated,Primary school/illiteracy,Heterosexual,Local,Yes,CDC,0,4
+Male,Divorced/separated,Primary school/illiteracy,Heterosexual,Local,Yes,CDC,0,13
+Female,Single,Junior high school,Heterosexual,Local,Yes,CDC,0,8
+Male,Single,Junior high school,Heterosexual,Local,Yes,CDC,3,27
+Male,Married,Junior high school,Heterosexual,Local,Yes,CDC,3,182
+Male,Divorced/separated,Junior high school,Heterosexual,Local,Yes,CDC,0,14
+Female,Single,High school and junior college,Heterosexual,Local,Yes,CDC,0,3
+Male,Single,High school and junior college,Heterosexual,Local,Yes,CDC,0,23
+Female,Married,High school and junior college,Heterosexual,Local,Yes,CDC,0,7
+Male,Married,High school and junior college,Heterosexual,Local,Yes,CDC,0,9
+Female,Divorced/separated,High school and junior college,Heterosexual,Local,Yes,CDC,0,3
+Male,Divorced/separated,High school and junior college,Heterosexual,Local,Yes,CDC,2,14
+Female,Single,College,Heterosexual,Local,Yes,CDC,0,9
+Male,Single,College,Heterosexual,Local,Yes,CDC,3,37
+Female,Married,College,Heterosexual,Local,Yes,CDC,0,5
+Male,Married,College,Heterosexual,Local,Yes,CDC,1,13
+Female,Divorced/separated,College,Heterosexual,Local,Yes,CDC,1,3
+Male,Divorced/separated,College,Heterosexual,Local,Yes,CDC,0,12
+Female,Single,Primary school/illiteracy,Homosexual,Local,Yes,CDC,1,1
+Male,Single,Primary school/illiteracy,Homosexual,Local,Yes,CDC,3,19
+Female,Married,Primary school/illiteracy,Homosexual,Local,Yes,CDC,0,2
+Male,Married,Primary school/illiteracy,Homosexual,Local,Yes,CDC,1,32
+Female,Divorced/separated,Primary school/illiteracy,Homosexual,Local,Yes,CDC,0,1
+Male,Divorced/separated,Primary school/illiteracy,Homosexual,Local,Yes,CDC,2,13
+Male,Single,Junior high school,Homosexual,Local,Yes,CDC,5,30
+Female,Married,Junior high school,Homosexual,Local,Yes,CDC,1,0
+Male,Married,Junior high school,Homosexual,Local,Yes,CDC,5,29
+Female,Divorced/separated,Junior high school,Homosexual,Local,Yes,CDC,0,1
+Male,Divorced/separated,Junior high school,Homosexual,Local,Yes,CDC,1,18
+Female,Single,High school and junior college,Homosexual,Local,Yes,CDC,0,1
+Male,Single,High school and junior college,Homosexual,Local,Yes,CDC,0,16
+Female,Married,High school and junior college,Homosexual,Local,Yes,CDC,0,4
+Male,Married,High school and junior college,Homosexual,Local,Yes,CDC,3,13
+Female,Divorced/separated,High school and junior college,Homosexual,Local,Yes,CDC,0,1
+Male,Divorced/separated,High school and junior college,Homosexual,Local,Yes,CDC,3,13
+Female,Single,College,Homosexual,Local,Yes,CDC,0,5
+Male,Single,College,Homosexual,Local,Yes,CDC,6,21
+Female,Married,College,Homosexual,Local,Yes,CDC,1,2
+Male,Married,College,Homosexual,Local,Yes,CDC,4,30
+Female,Divorced/separated,College,Homosexual,Local,Yes,CDC,1,1
+Male,Divorced/separated,College,Homosexual,Local,Yes,CDC,3,12
+Male,Divorced/separated,Primary school/illiteracy,Others,Local,Yes,CDC,0,1
+Male,Divorced/separated,Junior high school,Others,Local,Yes,CDC,0,1
+Male,Single,High school and junior college,Others,Local,Yes,CDC,0,1
+Female,Divorced/separated,High school and junior college,Others,Local,Yes,CDC,0,1
+Male,Married,College,Others,Local,Yes,CDC,0,1
+Male,Single,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,Yes,CDC,0,4
+Male,Married,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,Yes,CDC,0,1
+Male,Divorced/separated,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,Yes,CDC,0,3
+Male,Single,Junior high school,Heterosexual,Other city of Zhejiang,Yes,CDC,0,3
+Female,Married,Junior high school,Heterosexual,Other city of Zhejiang,Yes,CDC,0,1
+Male,Married,Junior high school,Heterosexual,Other city of Zhejiang,Yes,CDC,0,1
+Male,Divorced/separated,Junior high school,Heterosexual,Other city of Zhejiang,Yes,CDC,0,2
+Female,Single,High school and junior college,Heterosexual,Other city of Zhejiang,Yes,CDC,0,2
+Male,Single,High school and junior college,Heterosexual,Other city of Zhejiang,Yes,CDC,0,2
+Female,Married,High school and junior college,Heterosexual,Other city of Zhejiang,Yes,CDC,0,1
+Male,Married,High school and junior college,Heterosexual,Other city of Zhejiang,Yes,CDC,0,3
+Male,Divorced/separated,High school and junior college,Heterosexual,Other city of Zhejiang,Yes,CDC,1,0
+Male,Single,College,Heterosexual,Other city of Zhejiang,Yes,CDC,0,4
+Female,Married,College,Heterosexual,Other city of Zhejiang,Yes,CDC,0,2
+Male,Married,College,Heterosexual,Other city of Zhejiang,Yes,CDC,0,2
+Male,Divorced/separated,College,Heterosexual,Other city of Zhejiang,Yes,CDC,0,2
+Male,Single,Primary school/illiteracy,Homosexual,Other city of Zhejiang,Yes,CDC,0,2
+Female,Married,Primary school/illiteracy,Homosexual,Other city of Zhejiang,Yes,CDC,0,1
+Male,Married,Primary school/illiteracy,Homosexual,Other city of Zhejiang,Yes,CDC,0,2
+Male,Divorced/separated,Primary school/illiteracy,Homosexual,Other city of Zhejiang,Yes,CDC,0,2
+Male,Single,Junior high school,Homosexual,Other city of Zhejiang,Yes,CDC,1,3
+Male,Married,Junior high school,Homosexual,Other city of Zhejiang,Yes,CDC,0,1
+Female,Divorced/separated,Junior high school,Homosexual,Other city of Zhejiang,Yes,CDC,0,1
+Male,Divorced/separated,Junior high school,Homosexual,Other city of Zhejiang,Yes,CDC,0,1
+Female,Single,High school and junior college,Homosexual,Other city of Zhejiang,Yes,CDC,0,1
+Male,Single,High school and junior college,Homosexual,Other city of Zhejiang,Yes,CDC,1,0
+Male,Married,High school and junior college,Homosexual,Other city of Zhejiang,Yes,CDC,0,1
+Male,Divorced/separated,High school and junior college,Homosexual,Other city of Zhejiang,Yes,CDC,1,1
+Male,Single,College,Homosexual,Other city of Zhejiang,Yes,CDC,0,2
+Female,Married,College,Homosexual,Other city of Zhejiang,Yes,CDC,0,1
+Male,Married,College,Homosexual,Other city of Zhejiang,Yes,CDC,0,1
+Male,Divorced/separated,College,Homosexual,Other city of Zhejiang,Yes,CDC,1,1
+Female,Single,Primary school/illiteracy,Heterosexual,Other province,Yes,CDC,0,1
+Male,Single,Primary school/illiteracy,Heterosexual,Other province,Yes,CDC,1,3
+Female,Married,Primary school/illiteracy,Heterosexual,Other province,Yes,CDC,0,1
+Male,Married,Primary school/illiteracy,Heterosexual,Other province,Yes,CDC,0,4
+Female,Single,Junior high school,Heterosexual,Other province,Yes,CDC,0,1
+Male,Single,Junior high school,Heterosexual,Other province,Yes,CDC,0,3
+Male,Married,Junior high school,Heterosexual,Other province,Yes,CDC,0,4
+Male,Divorced/separated,Junior high school,Heterosexual,Other province,Yes,CDC,1,0
+Female,Single,High school and junior college,Heterosexual,Other province,Yes,CDC,0,1
+Male,Married,High school and junior college,Heterosexual,Other province,Yes,CDC,0,2
+Male,Single,College,Heterosexual,Other province,Yes,CDC,2,1
+Female,Married,College,Heterosexual,Other province,Yes,CDC,0,1
+Male,Married,College,Heterosexual,Other province,Yes,CDC,0,3
+Male,Divorced/separated,College,Heterosexual,Other province,Yes,CDC,0,3
+Male,Single,Primary school/illiteracy,Homosexual,Other province,Yes,CDC,1,0
+Male,Divorced/separated,Primary school/illiteracy,Homosexual,Other province,Yes,CDC,0,1
+Male,Single,Junior high school,Homosexual,Other province,Yes,CDC,1,3
+Female,Married,Junior high school,Homosexual,Other province,Yes,CDC,0,1
+Male,Married,Junior high school,Homosexual,Other province,Yes,CDC,0,1
+Male,Divorced/separated,Junior high school,Homosexual,Other province,Yes,CDC,0,2
+Female,Single,High school and junior college,Homosexual,Other province,Yes,CDC,0,1
+Female,Married,High school and junior college,Homosexual,Other province,Yes,CDC,0,3
+Male,Married,High school and junior college,Homosexual,Other province,Yes,CDC,1,2
+Female,Divorced/separated,High school and junior college,Homosexual,Other province,Yes,CDC,0,1
+Male,Single,College,Homosexual,Other province,Yes,CDC,2,3
+Female,Married,College,Homosexual,Other province,Yes,CDC,0,1
+Male,Married,College,Homosexual,Other province,Yes,CDC,0,1
+Male,Divorced/separated,College,Homosexual,Other province,Yes,CDC,2,2
+Female,Married,Primary school/illiteracy,Others,Other province,Yes,CDC,1,0
+Female,Single,Primary school/illiteracy,Heterosexual,Local,Unknown,CDC,0,3
+Male,Single,Primary school/illiteracy,Heterosexual,Local,Unknown,CDC,0,13
+Female,Married,Primary school/illiteracy,Heterosexual,Local,Unknown,CDC,0,3
+Male,Married,Primary school/illiteracy,Heterosexual,Local,Unknown,CDC,2,17
+Female,Divorced/separated,Primary school/illiteracy,Heterosexual,Local,Unknown,CDC,0,2
+Male,Divorced/separated,Primary school/illiteracy,Heterosexual,Local,Unknown,CDC,0,10
+Female,Single,Junior high school,Heterosexual,Local,Unknown,CDC,0,11
+Male,Single,Junior high school,Heterosexual,Local,Unknown,CDC,2,28
+Female,Married,Junior high school,Heterosexual,Local,Unknown,CDC,0,6
+Male,Married,Junior high school,Heterosexual,Local,Unknown,CDC,0,21
+Female,Divorced/separated,Junior high school,Heterosexual,Local,Unknown,CDC,0,4
+Male,Divorced/separated,Junior high school,Heterosexual,Local,Unknown,CDC,0,11
+Female,Single,High school and junior college,Heterosexual,Local,Unknown,CDC,0,4
+Male,Single,High school and junior college,Heterosexual,Local,Unknown,CDC,2,13
+Female,Married,High school and junior college,Heterosexual,Local,Unknown,CDC,0,2
+Male,Married,High school and junior college,Heterosexual,Local,Unknown,CDC,1,20
+Male,Divorced/separated,High school and junior college,Heterosexual,Local,Unknown,CDC,2,8
+Female,Single,College,Heterosexual,Local,Unknown,CDC,0,4
+Male,Single,College,Heterosexual,Local,Unknown,CDC,3,18
+Female,Married,College,Heterosexual,Local,Unknown,CDC,0,2
+Male,Married,College,Heterosexual,Local,Unknown,CDC,0,21
+Male,Divorced/separated,College,Heterosexual,Local,Unknown,CDC,0,4
+Female,Single,Primary school/illiteracy,Homosexual,Local,Unknown,CDC,0,4
+Male,Single,Primary school/illiteracy,Homosexual,Local,Unknown,CDC,0,12
+Female,Married,Primary school/illiteracy,Homosexual,Local,Unknown,CDC,0,2
+Male,Married,Primary school/illiteracy,Homosexual,Local,Unknown,CDC,1,13
+Male,Divorced/separated,Primary school/illiteracy,Homosexual,Local,Unknown,CDC,0,4
+Female,Single,Junior high school,Homosexual,Local,Unknown,CDC,0,3
+Male,Single,Junior high school,Homosexual,Local,Unknown,CDC,1,15
+Female,Married,Junior high school,Homosexual,Local,Unknown,CDC,0,5
+Male,Married,Junior high school,Homosexual,Local,Unknown,CDC,0,17
+Male,Divorced/separated,Junior high school,Homosexual,Local,Unknown,CDC,1,3
+Female,Single,High school and junior college,Homosexual,Local,Unknown,CDC,0,2
+Male,Single,High school and junior college,Homosexual,Local,Unknown,CDC,0,11
+Female,Married,High school and junior college,Homosexual,Local,Unknown,CDC,0,2
+Male,Married,High school and junior college,Homosexual,Local,Unknown,CDC,0,13
+Male,Divorced/separated,High school and junior college,Homosexual,Local,Unknown,CDC,1,8
+Female,Single,College,Homosexual,Local,Unknown,CDC,1,0
+Male,Single,College,Homosexual,Local,Unknown,CDC,1,14
+Female,Married,College,Homosexual,Local,Unknown,CDC,0,1
+Male,Married,College,Homosexual,Local,Unknown,CDC,0,11
+Female,Divorced/separated,College,Homosexual,Local,Unknown,CDC,0,2
+Male,Divorced/separated,College,Homosexual,Local,Unknown,CDC,1,7
+Male,Single,Primary school/illiteracy,Others,Local,Unknown,CDC,0,1
+Male,Married,Junior high school,Others,Local,Unknown,CDC,1,0
+Male,Single,High school and junior college,Others,Local,Unknown,CDC,0,2
+Female,Married,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,Unknown,CDC,0,1
+Male,Married,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,Unknown,CDC,0,3
+Male,Single,Junior high school,Heterosexual,Other city of Zhejiang,Unknown,CDC,0,2
+Male,Divorced/separated,Junior high school,Heterosexual,Other city of Zhejiang,Unknown,CDC,0,1
+Male,Single,High school and junior college,Heterosexual,Other city of Zhejiang,Unknown,CDC,0,1
+Male,Married,High school and junior college,Heterosexual,Other city of Zhejiang,Unknown,CDC,0,2
+Male,Single,College,Heterosexual,Other city of Zhejiang,Unknown,CDC,0,2
+Male,Married,College,Heterosexual,Other city of Zhejiang,Unknown,CDC,0,2
+Male,Divorced/separated,College,Heterosexual,Other city of Zhejiang,Unknown,CDC,0,1
+Male,Single,Primary school/illiteracy,Homosexual,Other city of Zhejiang,Unknown,CDC,0,1
+Male,Divorced/separated,Primary school/illiteracy,Homosexual,Other city of Zhejiang,Unknown,CDC,0,3
+Female,Single,Junior high school,Homosexual,Other city of Zhejiang,Unknown,CDC,0,3
+Male,Single,Junior high school,Homosexual,Other city of Zhejiang,Unknown,CDC,0,3
+Female,Married,Junior high school,Homosexual,Other city of Zhejiang,Unknown,CDC,0,3
+Male,Married,Junior high school,Homosexual,Other city of Zhejiang,Unknown,CDC,0,2
+Male,Married,High school and junior college,Homosexual,Other city of Zhejiang,Unknown,CDC,0,2
+Male,Divorced/separated,High school and junior college,Homosexual,Other city of Zhejiang,Unknown,CDC,0,1
+Male,Single,College,Homosexual,Other city of Zhejiang,Unknown,CDC,1,2
+Male,Single,Primary school/illiteracy,Heterosexual,Other province,Unknown,CDC,0,3
+Female,Married,Primary school/illiteracy,Heterosexual,Other province,Unknown,CDC,0,1
+Male,Married,Primary school/illiteracy,Heterosexual,Other province,Unknown,CDC,0,1
+Male,Divorced/separated,Primary school/illiteracy,Heterosexual,Other province,Unknown,CDC,0,2
+Male,Single,Junior high school,Heterosexual,Other province,Unknown,CDC,1,2
+Male,Married,Junior high school,Heterosexual,Other province,Unknown,CDC,0,5
+Male,Divorced/separated,Junior high school,Heterosexual,Other province,Unknown,CDC,0,1
+Male,Single,High school and junior college,Heterosexual,Other province,Unknown,CDC,0,1
+Male,Married,High school and junior college,Heterosexual,Other province,Unknown,CDC,0,1
+Male,Divorced/separated,High school and junior college,Heterosexual,Other province,Unknown,CDC,0,2
+Male,Married,College,Heterosexual,Other province,Unknown,CDC,0,2
+Female,Single,Primary school/illiteracy,Homosexual,Other province,Unknown,CDC,0,1
+Male,Married,Primary school/illiteracy,Homosexual,Other province,Unknown,CDC,0,1
+Male,Divorced/separated,Primary school/illiteracy,Homosexual,Other province,Unknown,CDC,0,1
+Male,Single,Junior high school,Homosexual,Other province,Unknown,CDC,0,2
+Female,Married,Junior high school,Homosexual,Other province,Unknown,CDC,0,2
+Male,Married,Junior high school,Homosexual,Other province,Unknown,CDC,0,3
+Male,Divorced/separated,Junior high school,Homosexual,Other province,Unknown,CDC,0,1
+Female,Single,High school and junior college,Homosexual,Other province,Unknown,CDC,0,1
+Male,Married,High school and junior college,Homosexual,Other province,Unknown,CDC,0,1
+Male,Divorced/separated,High school and junior college,Homosexual,Other province,Unknown,CDC,0,1
+Male,Divorced/separated,College,Homosexual,Other province,Unknown,CDC,0,2
+Female,Single,Primary school/illiteracy,Heterosexual,Local,No,Municipal hospital,4,0
+Male,Single,Primary school/illiteracy,Heterosexual,Local,No,Municipal hospital,3,10
+Female,Married,Primary school/illiteracy,Heterosexual,Local,No,Municipal hospital,0,177
+Male,Married,Primary school/illiteracy,Heterosexual,Local,No,Municipal hospital,9,0
+Female,Divorced/separated,Primary school/illiteracy,Heterosexual,Local,No,Municipal hospital,0,43
+Male,Divorced/separated,Primary school/illiteracy,Heterosexual,Local,No,Municipal hospital,2,68
+Male,Single,Junior high school,Heterosexual,Local,No,Municipal hospital,13,44
+Male,Married,Junior high school,Heterosexual,Local,No,Municipal hospital,11,721
+Female,Divorced/separated,Junior high school,Heterosexual,Local,No,Municipal hospital,2,0
+Male,Divorced/separated,Junior high school,Heterosexual,Local,No,Municipal hospital,4,0
+Female,Single,High school and junior college,Heterosexual,Local,No,Municipal hospital,1,0
+Male,Single,High school and junior college,Heterosexual,Local,No,Municipal hospital,9,106
+Female,Married,High school and junior college,Heterosexual,Local,No,Municipal hospital,0,90
+Male,Married,High school and junior college,Heterosexual,Local,No,Municipal hospital,3,171
+Female,Divorced/separated,High school and junior college,Heterosexual,Local,No,Municipal hospital,0,6
+Male,Divorced/separated,High school and junior college,Heterosexual,Local,No,Municipal hospital,2,79
+Female,Single,College,Heterosexual,Local,No,Municipal hospital,1,0
+Male,Single,College,Heterosexual,Local,No,Municipal hospital,11,47
+Female,Married,College,Heterosexual,Local,No,Municipal hospital,1,77
+Male,Married,College,Heterosexual,Local,No,Municipal hospital,0,3
+Female,Divorced/separated,College,Heterosexual,Local,No,Municipal hospital,1,13
+Male,Divorced/separated,College,Heterosexual,Local,No,Municipal hospital,3,79
+Female,Married,Primary school/illiteracy,Homosexual,Local,No,Municipal hospital,3,2
+Male,Married,Primary school/illiteracy,Homosexual,Local,No,Municipal hospital,3,0
+Male,Divorced/separated,Primary school/illiteracy,Homosexual,Local,No,Municipal hospital,2,13
+Male,Single,Junior high school,Homosexual,Local,No,Municipal hospital,52,28
+Male,Married,Junior high school,Homosexual,Local,No,Municipal hospital,10,56
+Male,Divorced/separated,Junior high school,Homosexual,Local,No,Municipal hospital,10,147
+Female,Single,High school and junior college,Homosexual,Local,No,Municipal hospital,1,0
+Male,Single,High school and junior college,Homosexual,Local,No,Municipal hospital,26,479
+Female,Married,High school and junior college,Homosexual,Local,No,Municipal hospital,1,0
+Male,Married,High school and junior college,Homosexual,Local,No,Municipal hospital,6,148
+Male,Divorced/separated,High school and junior college,Homosexual,Local,No,Municipal hospital,11,43
+Male,Single,College,Homosexual,Local,No,Municipal hospital,78,1352
+Female,Married,College,Homosexual,Local,No,Municipal hospital,1,1
+Male,Married,College,Homosexual,Local,No,Municipal hospital,2,0
+Female,Divorced/separated,College,Homosexual,Local,No,Municipal hospital,1,0
+Male,Divorced/separated,College,Homosexual,Local,No,Municipal hospital,11,81
+Female,Single,Primary school/illiteracy,Others,Local,No,Municipal hospital,0,3
+Male,Married,Primary school/illiteracy,Others,Local,No,Municipal hospital,0,2
+Female,Divorced/separated,Primary school/illiteracy,Others,Local,No,Municipal hospital,0,1
+Male,Divorced/separated,Primary school/illiteracy,Others,Local,No,Municipal hospital,0,3
+Female,Single,Junior high school,Others,Local,No,Municipal hospital,0,11
+Female,Married,Junior high school,Others,Local,No,Municipal hospital,0,1
+Male,Married,Junior high school,Others,Local,No,Municipal hospital,0,5
+Female,Divorced/separated,Junior high school,Others,Local,No,Municipal hospital,0,1
+Male,Divorced/separated,Junior high school,Others,Local,No,Municipal hospital,0,1
+Female,Single,High school and junior college,Others,Local,No,Municipal hospital,1,2
+Male,Single,High school and junior college,Others,Local,No,Municipal hospital,1,2
+Female,Married,High school and junior college,Others,Local,No,Municipal hospital,0,3
+Male,Married,High school and junior college,Others,Local,No,Municipal hospital,0,3
+Male,Divorced/separated,High school and junior college,Others,Local,No,Municipal hospital,0,1
+Female,Single,College,Others,Local,No,Municipal hospital,0,1
+Male,Single,College,Others,Local,No,Municipal hospital,1,5
+Male,Married,College,Others,Local,No,Municipal hospital,0,6
+Female,Divorced/separated,College,Others,Local,No,Municipal hospital,0,1
+Male,Divorced/separated,College,Others,Local,No,Municipal hospital,0,1
+Female,Single,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,No,Municipal hospital,0,6
+Male,Single,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,No,Municipal hospital,0,14
+Female,Married,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,No,Municipal hospital,0,6
+Male,Married,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,No,Municipal hospital,0,13
+Female,Divorced/separated,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,No,Municipal hospital,0,1
+Male,Divorced/separated,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,No,Municipal hospital,1,5
+Female,Single,Junior high school,Heterosexual,Other city of Zhejiang,No,Municipal hospital,0,7
+Male,Single,Junior high school,Heterosexual,Other city of Zhejiang,No,Municipal hospital,0,21
+Female,Married,Junior high school,Heterosexual,Other city of Zhejiang,No,Municipal hospital,0,10
+Male,Married,Junior high school,Heterosexual,Other city of Zhejiang,No,Municipal hospital,0,4
+Female,Divorced/separated,Junior high school,Heterosexual,Other city of Zhejiang,No,Municipal hospital,0,1
+Male,Divorced/separated,Junior high school,Heterosexual,Other city of Zhejiang,No,Municipal hospital,1,15
+Female,Single,High school and junior college,Heterosexual,Other city of Zhejiang,No,Municipal hospital,0,1
+Male,Single,High school and junior college,Heterosexual,Other city of Zhejiang,No,Municipal hospital,2,17
+Female,Married,High school and junior college,Heterosexual,Other city of Zhejiang,No,Municipal hospital,0,5
+Male,Married,High school and junior college,Heterosexual,Other city of Zhejiang,No,Municipal hospital,0,16
+Female,Divorced/separated,High school and junior college,Heterosexual,Other city of Zhejiang,No,Municipal hospital,0,2
+Male,Divorced/separated,High school and junior college,Heterosexual,Other city of Zhejiang,No,Municipal hospital,0,3
+Female,Single,College,Heterosexual,Other city of Zhejiang,No,Municipal hospital,0,6
+Male,Single,College,Heterosexual,Other city of Zhejiang,No,Municipal hospital,2,15
+Female,Married,College,Heterosexual,Other city of Zhejiang,No,Municipal hospital,0,4
+Male,Married,College,Heterosexual,Other city of Zhejiang,No,Municipal hospital,0,14
+Female,Divorced/separated,College,Heterosexual,Other city of Zhejiang,No,Municipal hospital,0,2
+Male,Divorced/separated,College,Heterosexual,Other city of Zhejiang,No,Municipal hospital,0,9
+Male,Single,Primary school/illiteracy,Homosexual,Other city of Zhejiang,No,Municipal hospital,2,12
+Female,Married,Primary school/illiteracy,Homosexual,Other city of Zhejiang,No,Municipal hospital,0,1
+Male,Married,Primary school/illiteracy,Homosexual,Other city of Zhejiang,No,Municipal hospital,0,21
+Female,Divorced/separated,Primary school/illiteracy,Homosexual,Other city of Zhejiang,No,Municipal hospital,0,1
+Male,Divorced/separated,Primary school/illiteracy,Homosexual,Other city of Zhejiang,No,Municipal hospital,0,3
+Female,Single,Junior high school,Homosexual,Other city of Zhejiang,No,Municipal hospital,0,4
+Male,Single,Junior high school,Homosexual,Other city of Zhejiang,No,Municipal hospital,3,17
+Female,Married,Junior high school,Homosexual,Other city of Zhejiang,No,Municipal hospital,0,4
+Male,Married,Junior high school,Homosexual,Other city of Zhejiang,No,Municipal hospital,0,46
+Female,Divorced/separated,Junior high school,Homosexual,Other city of Zhejiang,No,Municipal hospital,0,2
+Male,Divorced/separated,Junior high school,Homosexual,Other city of Zhejiang,No,Municipal hospital,0,6
+Female,Single,High school and junior college,Homosexual,Other city of Zhejiang,No,Municipal hospital,0,1
+Male,Single,High school and junior college,Homosexual,Other city of Zhejiang,No,Municipal hospital,1,12
+Female,Married,High school and junior college,Homosexual,Other city of Zhejiang,No,Municipal hospital,0,4
+Male,Married,High school and junior college,Homosexual,Other city of Zhejiang,No,Municipal hospital,0,7
+Male,Divorced/separated,High school and junior college,Homosexual,Other city of Zhejiang,No,Municipal hospital,1,6
+Female,Single,College,Homosexual,Other city of Zhejiang,No,Municipal hospital,0,3
+Male,Single,College,Homosexual,Other city of Zhejiang,No,Municipal hospital,1,10
+Female,Married,College,Homosexual,Other city of Zhejiang,No,Municipal hospital,0,3
+Male,Married,College,Homosexual,Other city of Zhejiang,No,Municipal hospital,0,18
+Male,Divorced/separated,College,Homosexual,Other city of Zhejiang,No,Municipal hospital,1,6
+Male,Divorced/separated,Primary school/illiteracy,Others,Other city of Zhejiang,No,Municipal hospital,0,1
+Female,Single,Junior high school,Others,Other city of Zhejiang,No,Municipal hospital,0,1
+Male,Married,Junior high school,Others,Other city of Zhejiang,No,Municipal hospital,0,1
+Male,Single,High school and junior college,Others,Other city of Zhejiang,No,Municipal hospital,0,1
+Male,Married,College,Others,Other city of Zhejiang,No,Municipal hospital,0,1
+Female,Single,Primary school/illiteracy,Heterosexual,Other province,No,Municipal hospital,1,2
+Male,Single,Primary school/illiteracy,Heterosexual,Other province,No,Municipal hospital,1,24
+Female,Married,Primary school/illiteracy,Heterosexual,Other province,No,Municipal hospital,0,3
+Male,Married,Primary school/illiteracy,Heterosexual,Other province,No,Municipal hospital,0,17
+Female,Divorced/separated,Primary school/illiteracy,Heterosexual,Other province,No,Municipal hospital,0,1
+Male,Divorced/separated,Primary school/illiteracy,Heterosexual,Other province,No,Municipal hospital,0,10
+Female,Single,Junior high school,Heterosexual,Other province,No,Municipal hospital,0,7
+Male,Single,Junior high school,Heterosexual,Other province,No,Municipal hospital,1,19
+Female,Married,Junior high school,Heterosexual,Other province,No,Municipal hospital,0,7
+Male,Married,Junior high school,Heterosexual,Other province,No,Municipal hospital,1,22
+Female,Divorced/separated,Junior high school,Heterosexual,Other province,No,Municipal hospital,0,2
+Male,Divorced/separated,Junior high school,Heterosexual,Other province,No,Municipal hospital,1,19
+Female,Single,High school and junior college,Heterosexual,Other province,No,Municipal hospital,0,5
+Male,Single,High school and junior college,Heterosexual,Other province,No,Municipal hospital,1,16
+Female,Married,High school and junior college,Heterosexual,Other province,No,Municipal hospital,0,4
+Male,Married,High school and junior college,Heterosexual,Other province,No,Municipal hospital,2,22
+Female,Divorced/separated,High school and junior college,Heterosexual,Other province,No,Municipal hospital,0,1
+Male,Divorced/separated,High school and junior college,Heterosexual,Other province,No,Municipal hospital,0,8
+Female,Single,College,Heterosexual,Other province,No,Municipal hospital,0,6
+Male,Single,College,Heterosexual,Other province,No,Municipal hospital,1,19
+Female,Married,College,Heterosexual,Other province,No,Municipal hospital,0,6
+Male,Married,College,Heterosexual,Other province,No,Municipal hospital,1,25
+Female,Divorced/separated,College,Heterosexual,Other province,No,Municipal hospital,0,3
+Male,Divorced/separated,College,Heterosexual,Other province,No,Municipal hospital,1,7
+Female,Single,Primary school/illiteracy,Homosexual,Other province,No,Municipal hospital,0,3
+Male,Single,Primary school/illiteracy,Homosexual,Other province,No,Municipal hospital,2,3
+Female,Married,Primary school/illiteracy,Homosexual,Other province,No,Municipal hospital,0,5
+Male,Married,Primary school/illiteracy,Homosexual,Other province,No,Municipal hospital,2,0
+Female,Divorced/separated,Primary school/illiteracy,Homosexual,Other province,No,Municipal hospital,0,3
+Male,Divorced/separated,Primary school/illiteracy,Homosexual,Other province,No,Municipal hospital,0,9
+Male,Single,Junior high school,Homosexual,Other province,No,Municipal hospital,5,27
+Female,Married,Junior high school,Homosexual,Other province,No,Municipal hospital,0,4
+Male,Married,Junior high school,Homosexual,Other province,No,Municipal hospital,1,24
+Male,Divorced/separated,Junior high school,Homosexual,Other province,No,Municipal hospital,4,21
+Female,Single,High school and junior college,Homosexual,Other province,No,Municipal hospital,0,2
+Male,Single,High school and junior college,Homosexual,Other province,No,Municipal hospital,4,6
+Female,Married,High school and junior college,Homosexual,Other province,No,Municipal hospital,0,4
+Male,Married,High school and junior college,Homosexual,Other province,No,Municipal hospital,0,27
+Female,Divorced/separated,High school and junior college,Homosexual,Other province,No,Municipal hospital,0,3
+Male,Divorced/separated,High school and junior college,Homosexual,Other province,No,Municipal hospital,2,14
+Male,Single,College,Homosexual,Other province,No,Municipal hospital,4,56
+Female,Married,College,Homosexual,Other province,No,Municipal hospital,0,5
+Male,Married,College,Homosexual,Other province,No,Municipal hospital,2,17
+Female,Divorced/separated,College,Homosexual,Other province,No,Municipal hospital,0,6
+Male,Divorced/separated,College,Homosexual,Other province,No,Municipal hospital,1,5
+Male,Single,Primary school/illiteracy,Others,Other province,No,Municipal hospital,0,1
+Female,Married,Primary school/illiteracy,Others,Other province,No,Municipal hospital,0,1
+Female,Divorced/separated,Primary school/illiteracy,Others,Other province,No,Municipal hospital,0,1
+Male,Single,Junior high school,Others,Other province,No,Municipal hospital,0,1
+Male,Married,Junior high school,Others,Other province,No,Municipal hospital,0,2
+Male,Divorced/separated,Junior high school,Others,Other province,No,Municipal hospital,0,1
+Male,Single,High school and junior college,Others,Other province,No,Municipal hospital,0,1
+Female,Divorced/separated,College,Others,Other province,No,Municipal hospital,1,0
+Female,Single,Primary school/illiteracy,Heterosexual,Local,Yes,Municipal hospital,0,9
+Male,Single,Primary school/illiteracy,Heterosexual,Local,Yes,Municipal hospital,3,0
+Female,Married,Primary school/illiteracy,Heterosexual,Local,Yes,Municipal hospital,0,6
+Male,Married,Primary school/illiteracy,Heterosexual,Local,Yes,Municipal hospital,3,46
+Female,Divorced/separated,Primary school/illiteracy,Heterosexual,Local,Yes,Municipal hospital,0,7
+Male,Divorced/separated,Primary school/illiteracy,Heterosexual,Local,Yes,Municipal hospital,1,0
+Male,Single,Junior high school,Heterosexual,Local,Yes,Municipal hospital,8,11
+Male,Married,Junior high school,Heterosexual,Local,Yes,Municipal hospital,5,0
+Female,Divorced/separated,Junior high school,Heterosexual,Local,Yes,Municipal hospital,0,6
+Male,Divorced/separated,Junior high school,Heterosexual,Local,Yes,Municipal hospital,2,29
+Female,Single,High school and junior college,Heterosexual,Local,Yes,Municipal hospital,1,9
+Male,Single,High school and junior college,Heterosexual,Local,Yes,Municipal hospital,4,0
+Female,Married,High school and junior college,Heterosexual,Local,Yes,Municipal hospital,0,13
+Male,Married,High school and junior college,Heterosexual,Local,Yes,Municipal hospital,0,18
+Female,Divorced/separated,High school and junior college,Heterosexual,Local,Yes,Municipal hospital,0,5
+Male,Divorced/separated,High school and junior college,Heterosexual,Local,Yes,Municipal hospital,3,21
+Female,Single,College,Heterosexual,Local,Yes,Municipal hospital,0,14
+Male,Single,College,Heterosexual,Local,Yes,Municipal hospital,8,0
+Female,Married,College,Heterosexual,Local,Yes,Municipal hospital,0,8
+Male,Married,College,Heterosexual,Local,Yes,Municipal hospital,3,0
+Female,Divorced/separated,College,Heterosexual,Local,Yes,Municipal hospital,0,4
+Male,Divorced/separated,College,Heterosexual,Local,Yes,Municipal hospital,1,18
+Male,Single,Primary school/illiteracy,Homosexual,Local,Yes,Municipal hospital,0,11
+Female,Married,Primary school/illiteracy,Homosexual,Local,Yes,Municipal hospital,0,5
+Male,Married,Primary school/illiteracy,Homosexual,Local,Yes,Municipal hospital,5,0
+Female,Divorced/separated,Primary school/illiteracy,Homosexual,Local,Yes,Municipal hospital,0,2
+Male,Divorced/separated,Primary school/illiteracy,Homosexual,Local,Yes,Municipal hospital,2,11
+Male,Single,Junior high school,Homosexual,Local,Yes,Municipal hospital,2,7
+Female,Married,Junior high school,Homosexual,Local,Yes,Municipal hospital,1,0
+Male,Married,Junior high school,Homosexual,Local,Yes,Municipal hospital,9,156
+Male,Divorced/separated,Junior high school,Homosexual,Local,Yes,Municipal hospital,5,35
+Female,Single,High school and junior college,Homosexual,Local,Yes,Municipal hospital,0,5
+Male,Single,High school and junior college,Homosexual,Local,Yes,Municipal hospital,14,105
+Female,Married,High school and junior college,Homosexual,Local,Yes,Municipal hospital,0,3
+Male,Married,High school and junior college,Homosexual,Local,Yes,Municipal hospital,4,54
+Female,Divorced/separated,High school and junior college,Homosexual,Local,Yes,Municipal hospital,1,2
+Male,Divorced/separated,High school and junior college,Homosexual,Local,Yes,Municipal hospital,4,9
+Male,Single,College,Homosexual,Local,Yes,Municipal hospital,0,488
+Female,Married,College,Homosexual,Local,Yes,Municipal hospital,0,7
+Male,Married,College,Homosexual,Local,Yes,Municipal hospital,8,0
+Female,Divorced/separated,College,Homosexual,Local,Yes,Municipal hospital,0,4
+Male,Divorced/separated,College,Homosexual,Local,Yes,Municipal hospital,5,22
+Female,Single,Primary school/illiteracy,Others,Local,Yes,Municipal hospital,0,3
+Male,Married,Primary school/illiteracy,Others,Local,Yes,Municipal hospital,0,1
+Male,Single,Junior high school,Others,Local,Yes,Municipal hospital,0,2
+Male,Married,Junior high school,Others,Local,Yes,Municipal hospital,0,1
+Female,Single,High school and junior college,Others,Local,Yes,Municipal hospital,0,1
+Male,Single,High school and junior college,Others,Local,Yes,Municipal hospital,0,1
+Male,Married,High school and junior college,Others,Local,Yes,Municipal hospital,0,1
+Male,Divorced/separated,High school and junior college,Others,Local,Yes,Municipal hospital,0,2
+Female,Single,College,Others,Local,Yes,Municipal hospital,0,1
+Male,Single,College,Others,Local,Yes,Municipal hospital,0,1
+Male,Married,College,Others,Local,Yes,Municipal hospital,0,2
+Male,Divorced/separated,College,Others,Local,Yes,Municipal hospital,0,1
+Female,Single,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,Yes,Municipal hospital,0,3
+Male,Single,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,Yes,Municipal hospital,0,3
+Female,Married,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,Yes,Municipal hospital,0,2
+Male,Married,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,Yes,Municipal hospital,0,4
+Male,Divorced/separated,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,Yes,Municipal hospital,0,2
+Female,Single,Junior high school,Heterosexual,Other city of Zhejiang,Yes,Municipal hospital,0,1
+Male,Single,Junior high school,Heterosexual,Other city of Zhejiang,Yes,Municipal hospital,1,4
+Female,Married,Junior high school,Heterosexual,Other city of Zhejiang,Yes,Municipal hospital,0,1
+Male,Married,Junior high school,Heterosexual,Other city of Zhejiang,Yes,Municipal hospital,0,2
+Female,Divorced/separated,Junior high school,Heterosexual,Other city of Zhejiang,Yes,Municipal hospital,0,1
+Male,Divorced/separated,Junior high school,Heterosexual,Other city of Zhejiang,Yes,Municipal hospital,0,5
+Male,Single,High school and junior college,Heterosexual,Other city of Zhejiang,Yes,Municipal hospital,1,3
+Male,Married,High school and junior college,Heterosexual,Other city of Zhejiang,Yes,Municipal hospital,1,5
+Male,Divorced/separated,High school and junior college,Heterosexual,Other city of Zhejiang,Yes,Municipal hospital,0,2
+Male,Single,College,Heterosexual,Other city of Zhejiang,Yes,Municipal hospital,0,2
+Female,Married,College,Heterosexual,Other city of Zhejiang,Yes,Municipal hospital,0,1
+Male,Married,College,Heterosexual,Other city of Zhejiang,Yes,Municipal hospital,0,7
+Female,Single,Primary school/illiteracy,Homosexual,Other city of Zhejiang,Yes,Municipal hospital,0,1
+Male,Single,Primary school/illiteracy,Homosexual,Other city of Zhejiang,Yes,Municipal hospital,0,5
+Female,Married,Primary school/illiteracy,Homosexual,Other city of Zhejiang,Yes,Municipal hospital,0,1
+Male,Married,Primary school/illiteracy,Homosexual,Other city of Zhejiang,Yes,Municipal hospital,0,4
+Male,Divorced/separated,Primary school/illiteracy,Homosexual,Other city of Zhejiang,Yes,Municipal hospital,0,1
+Male,Single,Junior high school,Homosexual,Other city of Zhejiang,Yes,Municipal hospital,1,4
+Male,Married,Junior high school,Homosexual,Other city of Zhejiang,Yes,Municipal hospital,1,7
+Male,Divorced/separated,Junior high school,Homosexual,Other city of Zhejiang,Yes,Municipal hospital,1,1
+Female,Single,High school and junior college,Homosexual,Other city of Zhejiang,Yes,Municipal hospital,0,2
+Male,Single,High school and junior college,Homosexual,Other city of Zhejiang,Yes,Municipal hospital,0,2
+Female,Married,High school and junior college,Homosexual,Other city of Zhejiang,Yes,Municipal hospital,0,2
+Male,Married,High school and junior college,Homosexual,Other city of Zhejiang,Yes,Municipal hospital,0,3
+Male,Divorced/separated,High school and junior college,Homosexual,Other city of Zhejiang,Yes,Municipal hospital,0,3
+Female,Single,College,Homosexual,Other city of Zhejiang,Yes,Municipal hospital,0,2
+Male,Single,College,Homosexual,Other city of Zhejiang,Yes,Municipal hospital,2,75
+Female,Married,College,Homosexual,Other city of Zhejiang,Yes,Municipal hospital,0,3
+Male,Married,College,Homosexual,Other city of Zhejiang,Yes,Municipal hospital,0,3
+Female,Divorced/separated,College,Homosexual,Other city of Zhejiang,Yes,Municipal hospital,0,1
+Male,Divorced/separated,College,Homosexual,Other city of Zhejiang,Yes,Municipal hospital,1,2
+Male,Single,Primary school/illiteracy,Others,Other city of Zhejiang,Yes,Municipal hospital,0,1
+Female,Divorced/separated,High school and junior college,Others,Other city of Zhejiang,Yes,Municipal hospital,0,1
+Female,Single,Primary school/illiteracy,Heterosexual,Other province,Yes,Municipal hospital,0,1
+Male,Single,Primary school/illiteracy,Heterosexual,Other province,Yes,Municipal hospital,2,3
+Female,Married,Primary school/illiteracy,Heterosexual,Other province,Yes,Municipal hospital,0,9
+Male,Married,Primary school/illiteracy,Heterosexual,Other province,Yes,Municipal hospital,1,0
+Male,Divorced/separated,Primary school/illiteracy,Heterosexual,Other province,Yes,Municipal hospital,0,1
+Male,Single,Junior high school,Heterosexual,Other province,Yes,Municipal hospital,1,6
+Female,Married,Junior high school,Heterosexual,Other province,Yes,Municipal hospital,0,3
+Male,Married,Junior high school,Heterosexual,Other province,Yes,Municipal hospital,0,9
+Female,Divorced/separated,Junior high school,Heterosexual,Other province,Yes,Municipal hospital,0,1
+Female,Single,High school and junior college,Heterosexual,Other province,Yes,Municipal hospital,0,5
+Male,Single,High school and junior college,Heterosexual,Other province,Yes,Municipal hospital,1,8
+Female,Married,High school and junior college,Heterosexual,Other province,Yes,Municipal hospital,0,1
+Male,Married,High school and junior college,Heterosexual,Other province,Yes,Municipal hospital,0,5
+Female,Divorced/separated,High school and junior college,Heterosexual,Other province,Yes,Municipal hospital,0,2
+Female,Single,College,Heterosexual,Other province,Yes,Municipal hospital,1,0
+Male,Single,College,Heterosexual,Other province,Yes,Municipal hospital,1,5
+Female,Married,College,Heterosexual,Other province,Yes,Municipal hospital,0,1
+Male,Married,College,Heterosexual,Other province,Yes,Municipal hospital,0,8
+Male,Single,Primary school/illiteracy,Homosexual,Other province,Yes,Municipal hospital,0,4
+Male,Married,Primary school/illiteracy,Homosexual,Other province,Yes,Municipal hospital,0,3
+Male,Divorced/separated,Primary school/illiteracy,Homosexual,Other province,Yes,Municipal hospital,1,2
+Male,Single,Junior high school,Homosexual,Other province,Yes,Municipal hospital,2,12
+Female,Married,Junior high school,Homosexual,Other province,Yes,Municipal hospital,0,1
+Male,Married,Junior high school,Homosexual,Other province,Yes,Municipal hospital,2,7
+Female,Divorced/separated,Junior high school,Homosexual,Other province,Yes,Municipal hospital,0,1
+Male,Divorced/separated,Junior high school,Homosexual,Other province,Yes,Municipal hospital,0,2
+Female,Single,High school and junior college,Homosexual,Other province,Yes,Municipal hospital,0,1
+Male,Single,High school and junior college,Homosexual,Other province,Yes,Municipal hospital,0,1
+Female,Married,High school and junior college,Homosexual,Other province,Yes,Municipal hospital,0,1
+Male,Married,High school and junior college,Homosexual,Other province,Yes,Municipal hospital,1,5
+Male,Divorced/separated,High school and junior college,Homosexual,Other province,Yes,Municipal hospital,3,1
+Female,Single,College,Homosexual,Other province,Yes,Municipal hospital,1,1
+Male,Single,College,Homosexual,Other province,Yes,Municipal hospital,2,3
+Female,Married,College,Homosexual,Other province,Yes,Municipal hospital,0,1
+Female,Divorced/separated,College,Homosexual,Other province,Yes,Municipal hospital,0,1
+Male,Divorced/separated,College,Homosexual,Other province,Yes,Municipal hospital,0,3
+Male,Divorced/separated,Primary school/illiteracy,Others,Other province,Yes,Municipal hospital,0,1
+Male,Single,Junior high school,Others,Other province,Yes,Municipal hospital,0,1
+Female,Single,Primary school/illiteracy,Heterosexual,Local,Unknown,Municipal hospital,0,4
+Male,Single,Primary school/illiteracy,Heterosexual,Local,Unknown,Municipal hospital,2,35
+Female,Married,Primary school/illiteracy,Heterosexual,Local,Unknown,Municipal hospital,0,13
+Male,Married,Primary school/illiteracy,Heterosexual,Local,Unknown,Municipal hospital,0,28
+Female,Divorced/separated,Primary school/illiteracy,Heterosexual,Local,Unknown,Municipal hospital,0,3
+Male,Divorced/separated,Primary school/illiteracy,Heterosexual,Local,Unknown,Municipal hospital,2,17
+Female,Single,Junior high school,Heterosexual,Local,Unknown,Municipal hospital,2,10
+Male,Single,Junior high school,Heterosexual,Local,Unknown,Municipal hospital,0,38
+Female,Married,Junior high school,Heterosexual,Local,Unknown,Municipal hospital,0,10
+Male,Married,Junior high school,Heterosexual,Local,Unknown,Municipal hospital,1,24
+Female,Divorced/separated,Junior high school,Heterosexual,Local,Unknown,Municipal hospital,0,6
+Male,Divorced/separated,Junior high school,Heterosexual,Local,Unknown,Municipal hospital,2,18
+Female,Single,High school and junior college,Heterosexual,Local,Unknown,Municipal hospital,0,5
+Male,Single,High school and junior college,Heterosexual,Local,Unknown,Municipal hospital,2,26
+Female,Married,High school and junior college,Heterosexual,Local,Unknown,Municipal hospital,0,7
+Male,Married,High school and junior college,Heterosexual,Local,Unknown,Municipal hospital,0,15
+Female,Divorced/separated,High school and junior college,Heterosexual,Local,Unknown,Municipal hospital,1,4
+Male,Divorced/separated,High school and junior college,Heterosexual,Local,Unknown,Municipal hospital,0,13
+Female,Single,College,Heterosexual,Local,Unknown,Municipal hospital,0,6
+Male,Single,College,Heterosexual,Local,Unknown,Municipal hospital,0,27
+Female,Married,College,Heterosexual,Local,Unknown,Municipal hospital,0,5
+Male,Married,College,Heterosexual,Local,Unknown,Municipal hospital,0,39
+Male,Divorced/separated,College,Heterosexual,Local,Unknown,Municipal hospital,0,9
+Female,Single,Primary school/illiteracy,Homosexual,Local,Unknown,Municipal hospital,0,6
+Male,Single,Primary school/illiteracy,Homosexual,Local,Unknown,Municipal hospital,0,24
+Female,Married,Primary school/illiteracy,Homosexual,Local,Unknown,Municipal hospital,0,4
+Male,Married,Primary school/illiteracy,Homosexual,Local,Unknown,Municipal hospital,2,22
+Male,Divorced/separated,Primary school/illiteracy,Homosexual,Local,Unknown,Municipal hospital,0,11
+Female,Single,Junior high school,Homosexual,Local,Unknown,Municipal hospital,0,5
+Male,Single,Junior high school,Homosexual,Local,Unknown,Municipal hospital,4,27
+Female,Married,Junior high school,Homosexual,Local,Unknown,Municipal hospital,0,7
+Male,Married,Junior high school,Homosexual,Local,Unknown,Municipal hospital,4,35
+Female,Divorced/separated,Junior high school,Homosexual,Local,Unknown,Municipal hospital,0,3
+Male,Divorced/separated,Junior high school,Homosexual,Local,Unknown,Municipal hospital,1,13
+Female,Single,High school and junior college,Homosexual,Local,Unknown,Municipal hospital,0,4
+Male,Single,High school and junior college,Homosexual,Local,Unknown,Municipal hospital,4,19
+Female,Married,High school and junior college,Homosexual,Local,Unknown,Municipal hospital,0,2
+Male,Married,High school and junior college,Homosexual,Local,Unknown,Municipal hospital,3,21
+Female,Divorced/separated,High school and junior college,Homosexual,Local,Unknown,Municipal hospital,0,1
+Male,Divorced/separated,High school and junior college,Homosexual,Local,Unknown,Municipal hospital,2,9
+Female,Single,College,Homosexual,Local,Unknown,Municipal hospital,0,2
+Male,Single,College,Homosexual,Local,Unknown,Municipal hospital,6,21
+Female,Married,College,Homosexual,Local,Unknown,Municipal hospital,0,6
+Male,Married,College,Homosexual,Local,Unknown,Municipal hospital,0,31
+Female,Divorced/separated,College,Homosexual,Local,Unknown,Municipal hospital,0,4
+Male,Divorced/separated,College,Homosexual,Local,Unknown,Municipal hospital,1,6
+Male,Single,Primary school/illiteracy,Others,Local,Unknown,Municipal hospital,0,1
+Male,Married,Primary school/illiteracy,Others,Local,Unknown,Municipal hospital,0,1
+Male,Single,Junior high school,Others,Local,Unknown,Municipal hospital,0,1
+Female,Married,Junior high school,Others,Local,Unknown,Municipal hospital,0,1
+Male,Married,Junior high school,Others,Local,Unknown,Municipal hospital,0,2
+Male,Married,College,Others,Local,Unknown,Municipal hospital,0,2
+Female,Single,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,Unknown,Municipal hospital,0,1
+Male,Single,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,Unknown,Municipal hospital,0,4
+Male,Married,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,Unknown,Municipal hospital,0,3
+Male,Divorced/separated,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,Unknown,Municipal hospital,0,1
+Male,Single,Junior high school,Heterosexual,Other city of Zhejiang,Unknown,Municipal hospital,0,4
+Female,Married,Junior high school,Heterosexual,Other city of Zhejiang,Unknown,Municipal hospital,0,1
+Male,Married,Junior high school,Heterosexual,Other city of Zhejiang,Unknown,Municipal hospital,0,4
+Male,Single,High school and junior college,Heterosexual,Other city of Zhejiang,Unknown,Municipal hospital,0,2
+Female,Married,High school and junior college,Heterosexual,Other city of Zhejiang,Unknown,Municipal hospital,0,1
+Male,Married,High school and junior college,Heterosexual,Other city of Zhejiang,Unknown,Municipal hospital,0,6
+Male,Divorced/separated,High school and junior college,Heterosexual,Other city of Zhejiang,Unknown,Municipal hospital,0,1
+Male,Single,College,Heterosexual,Other city of Zhejiang,Unknown,Municipal hospital,1,3
+Male,Married,College,Heterosexual,Other city of Zhejiang,Unknown,Municipal hospital,0,2
+Female,Divorced/separated,College,Heterosexual,Other city of Zhejiang,Unknown,Municipal hospital,0,2
+Male,Divorced/separated,College,Heterosexual,Other city of Zhejiang,Unknown,Municipal hospital,0,1
+Female,Single,Primary school/illiteracy,Homosexual,Other city of Zhejiang,Unknown,Municipal hospital,0,1
+Male,Single,Primary school/illiteracy,Homosexual,Other city of Zhejiang,Unknown,Municipal hospital,1,2
+Female,Married,Primary school/illiteracy,Homosexual,Other city of Zhejiang,Unknown,Municipal hospital,0,2
+Male,Married,Primary school/illiteracy,Homosexual,Other city of Zhejiang,Unknown,Municipal hospital,0,2
+Male,Divorced/separated,Primary school/illiteracy,Homosexual,Other city of Zhejiang,Unknown,Municipal hospital,0,1
+Male,Single,Junior high school,Homosexual,Other city of Zhejiang,Unknown,Municipal hospital,0,2
+Male,Married,Junior high school,Homosexual,Other city of Zhejiang,Unknown,Municipal hospital,0,2
+Female,Divorced/separated,Junior high school,Homosexual,Other city of Zhejiang,Unknown,Municipal hospital,0,1
+Male,Divorced/separated,Junior high school,Homosexual,Other city of Zhejiang,Unknown,Municipal hospital,0,2
+Male,Single,High school and junior college,Homosexual,Other city of Zhejiang,Unknown,Municipal hospital,0,3
+Male,Married,High school and junior college,Homosexual,Other city of Zhejiang,Unknown,Municipal hospital,0,2
+Male,Single,College,Homosexual,Other city of Zhejiang,Unknown,Municipal hospital,1,0
+Female,Married,College,Homosexual,Other city of Zhejiang,Unknown,Municipal hospital,0,1
+Male,Divorced/separated,College,Homosexual,Other city of Zhejiang,Unknown,Municipal hospital,0,2
+Female,Single,Primary school/illiteracy,Heterosexual,Other province,Unknown,Municipal hospital,0,1
+Male,Single,Primary school/illiteracy,Heterosexual,Other province,Unknown,Municipal hospital,0,3
+Male,Married,Primary school/illiteracy,Heterosexual,Other province,Unknown,Municipal hospital,0,2
+Female,Divorced/separated,Primary school/illiteracy,Heterosexual,Other province,Unknown,Municipal hospital,0,1
+Male,Divorced/separated,Primary school/illiteracy,Heterosexual,Other province,Unknown,Municipal hospital,0,2
+Female,Single,Junior high school,Heterosexual,Other province,Unknown,Municipal hospital,0,2
+Male,Single,Junior high school,Heterosexual,Other province,Unknown,Municipal hospital,0,7
+Female,Married,Junior high school,Heterosexual,Other province,Unknown,Municipal hospital,0,2
+Male,Married,Junior high school,Heterosexual,Other province,Unknown,Municipal hospital,0,5
+Female,Single,High school and junior college,Heterosexual,Other province,Unknown,Municipal hospital,0,1
+Male,Single,High school and junior college,Heterosexual,Other province,Unknown,Municipal hospital,0,2
+Male,Married,High school and junior college,Heterosexual,Other province,Unknown,Municipal hospital,0,4
+Female,Divorced/separated,High school and junior college,Heterosexual,Other province,Unknown,Municipal hospital,0,1
+Male,Divorced/separated,High school and junior college,Heterosexual,Other province,Unknown,Municipal hospital,0,3
+Female,Single,College,Heterosexual,Other province,Unknown,Municipal hospital,0,1
+Male,Single,College,Heterosexual,Other province,Unknown,Municipal hospital,0,5
+Male,Married,College,Heterosexual,Other province,Unknown,Municipal hospital,0,4
+Female,Divorced/separated,College,Heterosexual,Other province,Unknown,Municipal hospital,0,1
+Male,Divorced/separated,College,Heterosexual,Other province,Unknown,Municipal hospital,1,1
+Female,Single,Primary school/illiteracy,Homosexual,Other province,Unknown,Municipal hospital,0,1
+Male,Single,Primary school/illiteracy,Homosexual,Other province,Unknown,Municipal hospital,1,3
+Male,Married,Primary school/illiteracy,Homosexual,Other province,Unknown,Municipal hospital,0,7
+Male,Divorced/separated,Primary school/illiteracy,Homosexual,Other province,Unknown,Municipal hospital,0,3
+Female,Single,Junior high school,Homosexual,Other province,Unknown,Municipal hospital,0,1
+Male,Single,Junior high school,Homosexual,Other province,Unknown,Municipal hospital,0,4
+Male,Married,Junior high school,Homosexual,Other province,Unknown,Municipal hospital,1,3
+Female,Single,High school and junior college,Homosexual,Other province,Unknown,Municipal hospital,0,1
+Male,Married,High school and junior college,Homosexual,Other province,Unknown,Municipal hospital,0,3
+Female,Single,College,Homosexual,Other province,Unknown,Municipal hospital,0,1
+Male,Single,College,Homosexual,Other province,Unknown,Municipal hospital,2,3
+Female,Married,College,Homosexual,Other province,Unknown,Municipal hospital,0,1
+Male,Married,College,Homosexual,Other province,Unknown,Municipal hospital,0,5
+Female,Single,Junior high school,Others,Other province,Unknown,Municipal hospital,0,1
+Female,Single,Primary school/illiteracy,Heterosexual,Local,No,County hospital,1,33
+Male,Single,Primary school/illiteracy,Heterosexual,Local,No,County hospital,3,145
+Female,Married,Primary school/illiteracy,Heterosexual,Local,No,County hospital,4,1840
+Male,Married,Primary school/illiteracy,Heterosexual,Local,No,County hospital,12,397
+Female,Divorced/separated,Primary school/illiteracy,Heterosexual,Local,No,County hospital,0,5
+Male,Divorced/separated,Primary school/illiteracy,Heterosexual,Local,No,County hospital,15,1120
+Female,Single,Junior high school,Heterosexual,Local,No,County hospital,2,13
+Male,Single,Junior high school,Heterosexual,Local,No,County hospital,8,379
+Female,Married,Junior high school,Heterosexual,Local,No,County hospital,0,50
+Male,Married,Junior high school,Heterosexual,Local,No,County hospital,32,2285
+Male,Divorced/separated,Junior high school,Heterosexual,Local,No,County hospital,15,415
+Female,Single,High school and junior college,Heterosexual,Local,No,County hospital,2,36
+Male,Single,High school and junior college,Heterosexual,Local,No,County hospital,28,17
+Female,Married,High school and junior college,Heterosexual,Local,No,County hospital,5,160
+Male,Married,High school and junior college,Heterosexual,Local,No,County hospital,3,158
+Male,Divorced/separated,High school and junior college,Heterosexual,Local,No,County hospital,10,42
+Female,Single,College,Heterosexual,Local,No,County hospital,0,20
+Male,Single,College,Heterosexual,Local,No,County hospital,0,9
+Female,Married,College,Heterosexual,Local,No,County hospital,0,188
+Male,Married,College,Heterosexual,Local,No,County hospital,4,0
+Female,Divorced/separated,College,Heterosexual,Local,No,County hospital,5,45
+Male,Divorced/separated,College,Heterosexual,Local,No,County hospital,6,0
+Female,Single,Primary school/illiteracy,Homosexual,Local,No,County hospital,3,0
+Male,Single,Primary school/illiteracy,Homosexual,Local,No,County hospital,0,10
+Female,Married,Primary school/illiteracy,Homosexual,Local,No,County hospital,1,0
+Male,Married,Primary school/illiteracy,Homosexual,Local,No,County hospital,9,29
+Male,Divorced/separated,Primary school/illiteracy,Homosexual,Local,No,County hospital,2,19
+Male,Single,Junior high school,Homosexual,Local,No,County hospital,89,640
+Female,Married,Junior high school,Homosexual,Local,No,County hospital,1,0
+Male,Married,Junior high school,Homosexual,Local,No,County hospital,3,63
+Male,Divorced/separated,Junior high school,Homosexual,Local,No,County hospital,10,346
+Male,Single,High school and junior college,Homosexual,Local,No,County hospital,61,1077
+Female,Divorced/separated,High school and junior college,Homosexual,Local,No,County hospital,1,0
+Male,Divorced/separated,High school and junior college,Homosexual,Local,No,County hospital,11,12
+Male,Single,College,Homosexual,Local,No,County hospital,42,1247
+Female,Married,College,Homosexual,Local,No,County hospital,3,0
+Female,Divorced/separated,College,Homosexual,Local,No,County hospital,1,8
+Male,Divorced/separated,College,Homosexual,Local,No,County hospital,19,0
+Female,Single,Primary school/illiteracy,Others,Local,No,County hospital,0,7
+Female,Married,Primary school/illiteracy,Others,Local,No,County hospital,0,18
+Male,Divorced/separated,Primary school/illiteracy,Others,Local,No,County hospital,0,8
+Female,Single,Junior high school,Others,Local,No,County hospital,1,19
+Female,Married,Junior high school,Others,Local,No,County hospital,0,13
+Female,Divorced/separated,Junior high school,Others,Local,No,County hospital,0,1
+Male,Divorced/separated,Junior high school,Others,Local,No,County hospital,0,7
+Female,Single,High school and junior college,Others,Local,No,County hospital,0,8
+Male,Single,High school and junior college,Others,Local,No,County hospital,0,7
+Female,Married,High school and junior college,Others,Local,No,County hospital,1,11
+Female,Divorced/separated,High school and junior college,Others,Local,No,County hospital,0,1
+Male,Divorced/separated,High school and junior college,Others,Local,No,County hospital,0,1
+Female,Single,College,Others,Local,No,County hospital,0,4
+Female,Married,College,Others,Local,No,County hospital,0,12
+Male,Married,College,Others,Local,No,County hospital,0,4
+Female,Divorced/separated,College,Others,Local,No,County hospital,0,19
+Female,Single,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,No,County hospital,0,20
+Male,Single,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,No,County hospital,1,26
+Female,Married,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,No,County hospital,0,11
+Male,Married,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,No,County hospital,2,32
+Female,Divorced/separated,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,No,County hospital,0,5
+Male,Divorced/separated,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,No,County hospital,0,19
+Female,Single,Junior high school,Heterosexual,Other city of Zhejiang,No,County hospital,1,11
+Male,Single,Junior high school,Heterosexual,Other city of Zhejiang,No,County hospital,2,46
+Female,Married,Junior high school,Heterosexual,Other city of Zhejiang,No,County hospital,0,25
+Male,Married,Junior high school,Heterosexual,Other city of Zhejiang,No,County hospital,1,0
+Female,Divorced/separated,Junior high school,Heterosexual,Other city of Zhejiang,No,County hospital,0,11
+Male,Divorced/separated,Junior high school,Heterosexual,Other city of Zhejiang,No,County hospital,3,26
+Female,Single,High school and junior college,Heterosexual,Other city of Zhejiang,No,County hospital,0,6
+Male,Single,High school and junior college,Heterosexual,Other city of Zhejiang,No,County hospital,1,37
+Female,Married,High school and junior college,Heterosexual,Other city of Zhejiang,No,County hospital,0,7
+Male,Married,High school and junior college,Heterosexual,Other city of Zhejiang,No,County hospital,2,36
+Female,Divorced/separated,High school and junior college,Heterosexual,Other city of Zhejiang,No,County hospital,0,3
+Male,Divorced/separated,High school and junior college,Heterosexual,Other city of Zhejiang,No,County hospital,0,15
+Female,Single,College,Heterosexual,Other city of Zhejiang,No,County hospital,0,19
+Male,Single,College,Heterosexual,Other city of Zhejiang,No,County hospital,2,42
+Female,Married,College,Heterosexual,Other city of Zhejiang,No,County hospital,0,6
+Male,Married,College,Heterosexual,Other city of Zhejiang,No,County hospital,2,0
+Female,Divorced/separated,College,Heterosexual,Other city of Zhejiang,No,County hospital,0,3
+Male,Divorced/separated,College,Heterosexual,Other city of Zhejiang,No,County hospital,0,20
+Female,Single,Primary school/illiteracy,Homosexual,Other city of Zhejiang,No,County hospital,0,10
+Male,Single,Primary school/illiteracy,Homosexual,Other city of Zhejiang,No,County hospital,1,31
+Female,Married,Primary school/illiteracy,Homosexual,Other city of Zhejiang,No,County hospital,0,10
+Male,Married,Primary school/illiteracy,Homosexual,Other city of Zhejiang,No,County hospital,0,19
+Female,Divorced/separated,Primary school/illiteracy,Homosexual,Other city of Zhejiang,No,County hospital,0,4
+Male,Divorced/separated,Primary school/illiteracy,Homosexual,Other city of Zhejiang,No,County hospital,0,14
+Female,Single,Junior high school,Homosexual,Other city of Zhejiang,No,County hospital,0,8
+Male,Single,Junior high school,Homosexual,Other city of Zhejiang,No,County hospital,6,98
+Female,Married,Junior high school,Homosexual,Other city of Zhejiang,No,County hospital,0,1
+Male,Married,Junior high school,Homosexual,Other city of Zhejiang,No,County hospital,1,6
+Female,Divorced/separated,Junior high school,Homosexual,Other city of Zhejiang,No,County hospital,0,3
+Male,Divorced/separated,Junior high school,Homosexual,Other city of Zhejiang,No,County hospital,3,20
+Female,Single,High school and junior college,Homosexual,Other city of Zhejiang,No,County hospital,1,0
+Male,Single,High school and junior college,Homosexual,Other city of Zhejiang,No,County hospital,1,33
+Female,Married,High school and junior college,Homosexual,Other city of Zhejiang,No,County hospital,0,4
+Male,Married,High school and junior college,Homosexual,Other city of Zhejiang,No,County hospital,1,32
+Female,Divorced/separated,High school and junior college,Homosexual,Other city of Zhejiang,No,County hospital,0,1
+Male,Divorced/separated,High school and junior college,Homosexual,Other city of Zhejiang,No,County hospital,1,14
+Female,Single,College,Homosexual,Other city of Zhejiang,No,County hospital,1,0
+Male,Single,College,Homosexual,Other city of Zhejiang,No,County hospital,2,61
+Female,Married,College,Homosexual,Other city of Zhejiang,No,County hospital,1,9
+Male,Married,College,Homosexual,Other city of Zhejiang,No,County hospital,2,0
+Female,Divorced/separated,College,Homosexual,Other city of Zhejiang,No,County hospital,0,3
+Male,Divorced/separated,College,Homosexual,Other city of Zhejiang,No,County hospital,1,16
+Male,Single,Primary school/illiteracy,Others,Other city of Zhejiang,No,County hospital,0,1
+Male,Divorced/separated,Primary school/illiteracy,Others,Other city of Zhejiang,No,County hospital,0,1
+Female,Single,Junior high school,Others,Other city of Zhejiang,No,County hospital,0,1
+Male,Single,Junior high school,Others,Other city of Zhejiang,No,County hospital,0,1
+Male,Married,Junior high school,Others,Other city of Zhejiang,No,County hospital,0,1
+Female,Divorced/separated,High school and junior college,Others,Other city of Zhejiang,No,County hospital,0,1
+Male,Divorced/separated,High school and junior college,Others,Other city of Zhejiang,No,County hospital,1,0
+Female,Married,College,Others,Other city of Zhejiang,No,County hospital,0,1
+Male,Married,College,Others,Other city of Zhejiang,No,County hospital,0,1
+Female,Single,Primary school/illiteracy,Heterosexual,Other province,No,County hospital,0,19
+Male,Single,Primary school/illiteracy,Heterosexual,Other province,No,County hospital,2,0
+Female,Married,Primary school/illiteracy,Heterosexual,Other province,No,County hospital,0,7
+Male,Married,Primary school/illiteracy,Heterosexual,Other province,No,County hospital,1,40
+Female,Divorced/separated,Primary school/illiteracy,Heterosexual,Other province,No,County hospital,0,4
+Male,Divorced/separated,Primary school/illiteracy,Heterosexual,Other province,No,County hospital,2,22
+Female,Single,Junior high school,Heterosexual,Other province,No,County hospital,0,14
+Male,Single,Junior high school,Heterosexual,Other province,No,County hospital,6,86
+Female,Married,Junior high school,Heterosexual,Other province,No,County hospital,0,22
+Male,Married,Junior high school,Heterosexual,Other province,No,County hospital,1,0
+Female,Divorced/separated,Junior high school,Heterosexual,Other province,No,County hospital,0,7
+Male,Divorced/separated,Junior high school,Heterosexual,Other province,No,County hospital,0,26
+Female,Single,High school and junior college,Heterosexual,Other province,No,County hospital,0,3
+Male,Single,High school and junior college,Heterosexual,Other province,No,County hospital,2,42
+Female,Married,High school and junior college,Heterosexual,Other province,No,County hospital,0,9
+Male,Married,High school and junior college,Heterosexual,Other province,No,County hospital,2,28
+Female,Divorced/separated,High school and junior college,Heterosexual,Other province,No,County hospital,0,5
+Male,Divorced/separated,High school and junior college,Heterosexual,Other province,No,County hospital,0,9
+Female,Single,College,Heterosexual,Other province,No,County hospital,0,6
+Male,Single,College,Heterosexual,Other province,No,County hospital,0,51
+Female,Married,College,Heterosexual,Other province,No,County hospital,0,12
+Male,Married,College,Heterosexual,Other province,No,County hospital,1,60
+Female,Divorced/separated,College,Heterosexual,Other province,No,County hospital,0,3
+Male,Divorced/separated,College,Heterosexual,Other province,No,County hospital,1,18
+Female,Single,Primary school/illiteracy,Homosexual,Other province,No,County hospital,0,4
+Male,Single,Primary school/illiteracy,Homosexual,Other province,No,County hospital,0,35
+Female,Married,Primary school/illiteracy,Homosexual,Other province,No,County hospital,0,8
+Male,Married,Primary school/illiteracy,Homosexual,Other province,No,County hospital,2,46
+Female,Divorced/separated,Primary school/illiteracy,Homosexual,Other province,No,County hospital,0,5
+Male,Divorced/separated,Primary school/illiteracy,Homosexual,Other province,No,County hospital,1,0
+Female,Single,Junior high school,Homosexual,Other province,No,County hospital,0,1
+Male,Single,Junior high school,Homosexual,Other province,No,County hospital,12,100
+Male,Married,Junior high school,Homosexual,Other province,No,County hospital,6,31
+Female,Divorced/separated,Junior high school,Homosexual,Other province,No,County hospital,1,0
+Male,Divorced/separated,Junior high school,Homosexual,Other province,No,County hospital,2,31
+Female,Single,High school and junior college,Homosexual,Other province,No,County hospital,2,0
+Male,Single,High school and junior college,Homosexual,Other province,No,County hospital,1,31
+Female,Married,High school and junior college,Homosexual,Other province,No,County hospital,0,7
+Male,Married,High school and junior college,Homosexual,Other province,No,County hospital,1,34
+Female,Divorced/separated,High school and junior college,Homosexual,Other province,No,County hospital,0,1
+Male,Divorced/separated,High school and junior college,Homosexual,Other province,No,County hospital,0,10
+Male,Single,College,Homosexual,Other province,No,County hospital,8,47
+Female,Married,College,Homosexual,Other province,No,County hospital,0,9
+Male,Married,College,Homosexual,Other province,No,County hospital,4,47
+Female,Divorced/separated,College,Homosexual,Other province,No,County hospital,0,2
+Male,Divorced/separated,College,Homosexual,Other province,No,County hospital,0,12
+Male,Single,Primary school/illiteracy,Others,Other province,No,County hospital,0,2
+Male,Married,Primary school/illiteracy,Others,Other province,No,County hospital,0,1
+Male,Single,Junior high school,Others,Other province,No,County hospital,0,3
+Female,Married,Junior high school,Others,Other province,No,County hospital,0,1
+Male,Married,Junior high school,Others,Other province,No,County hospital,0,1
+Male,Single,High school and junior college,Others,Other province,No,County hospital,0,1
+Female,Married,High school and junior college,Others,Other province,No,County hospital,0,6
+Male,Married,High school and junior college,Others,Other province,No,County hospital,0,2
+Female,Single,College,Others,Other province,No,County hospital,0,1
+Male,Married,College,Others,Other province,No,County hospital,0,1
+Male,Single,Primary school/illiteracy,Heterosexual,Local,Yes,County hospital,5,0
+Female,Married,Primary school/illiteracy,Heterosexual,Local,Yes,County hospital,0,35
+Male,Married,Primary school/illiteracy,Heterosexual,Local,Yes,County hospital,3,106
+Female,Divorced/separated,Primary school/illiteracy,Heterosexual,Local,Yes,County hospital,0,17
+Male,Divorced/separated,Primary school/illiteracy,Heterosexual,Local,Yes,County hospital,1,90
+Female,Single,Junior high school,Heterosexual,Local,Yes,County hospital,2,0
+Male,Single,Junior high school,Heterosexual,Local,Yes,County hospital,0,34
+Male,Married,Junior high school,Heterosexual,Local,Yes,County hospital,26,432
+Female,Divorced/separated,Junior high school,Heterosexual,Local,Yes,County hospital,0,4
+Male,Divorced/separated,Junior high school,Heterosexual,Local,Yes,County hospital,9,0
+Male,Single,High school and junior college,Heterosexual,Local,Yes,County hospital,0,56
+Female,Married,High school and junior college,Heterosexual,Local,Yes,County hospital,1,29
+Male,Married,High school and junior college,Heterosexual,Local,Yes,County hospital,2,0
+Female,Divorced/separated,High school and junior college,Heterosexual,Local,Yes,County hospital,0,8
+Male,Divorced/separated,High school and junior college,Heterosexual,Local,Yes,County hospital,3,0
+Male,Single,College,Heterosexual,Local,Yes,County hospital,9,30
+Male,Married,College,Heterosexual,Local,Yes,County hospital,7,0
+Female,Divorced/separated,College,Heterosexual,Local,Yes,County hospital,0,10
+Male,Divorced/separated,College,Heterosexual,Local,Yes,County hospital,5,46
+Female,Single,Primary school/illiteracy,Homosexual,Local,Yes,County hospital,1,0
+Male,Married,Primary school/illiteracy,Homosexual,Local,Yes,County hospital,3,36
+Female,Divorced/separated,Primary school/illiteracy,Homosexual,Local,Yes,County hospital,0,7
+Male,Divorced/separated,Primary school/illiteracy,Homosexual,Local,Yes,County hospital,11,33
+Female,Single,Junior high school,Homosexual,Local,Yes,County hospital,1,0
+Male,Single,Junior high school,Homosexual,Local,Yes,County hospital,16,0
+Male,Married,Junior high school,Homosexual,Local,Yes,County hospital,30,187
+Male,Divorced/separated,Junior high school,Homosexual,Local,Yes,County hospital,4,76
+Male,Single,High school and junior college,Homosexual,Local,Yes,County hospital,15,335
+Male,Married,High school and junior college,Homosexual,Local,Yes,County hospital,13,76
+Female,Divorced/separated,High school and junior college,Homosexual,Local,Yes,County hospital,1,0
+Male,Divorced/separated,High school and junior college,Homosexual,Local,Yes,County hospital,3,44
+Male,Single,College,Homosexual,Local,Yes,County hospital,63,381
+Female,Married,College,Homosexual,Local,Yes,County hospital,1,0
+Male,Married,College,Homosexual,Local,Yes,County hospital,50,53
+Female,Divorced/separated,College,Homosexual,Local,Yes,County hospital,0,1
+Male,Divorced/separated,College,Homosexual,Local,Yes,County hospital,0,10
+Male,Single,Primary school/illiteracy,Others,Local,Yes,County hospital,0,2
+Female,Married,Primary school/illiteracy,Others,Local,Yes,County hospital,0,5
+Male,Divorced/separated,Primary school/illiteracy,Others,Local,Yes,County hospital,0,1
+Female,Married,Junior high school,Others,Local,Yes,County hospital,0,1
+Male,Married,Junior high school,Others,Local,Yes,County hospital,0,4
+Female,Divorced/separated,Junior high school,Others,Local,Yes,County hospital,0,1
+Male,Married,High school and junior college,Others,Local,Yes,County hospital,0,5
+Male,Single,College,Others,Local,Yes,County hospital,0,2
+Male,Married,College,Others,Local,Yes,County hospital,0,3
+Male,Divorced/separated,College,Others,Local,Yes,County hospital,0,1
+Female,Single,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,Yes,County hospital,0,4
+Male,Single,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,Yes,County hospital,1,6
+Female,Married,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,Yes,County hospital,0,1
+Male,Married,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,Yes,County hospital,0,12
+Female,Divorced/separated,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,Yes,County hospital,0,1
+Male,Divorced/separated,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,Yes,County hospital,0,1
+Female,Single,Junior high school,Heterosexual,Other city of Zhejiang,Yes,County hospital,0,2
+Male,Single,Junior high school,Heterosexual,Other city of Zhejiang,Yes,County hospital,0,16
+Female,Married,Junior high school,Heterosexual,Other city of Zhejiang,Yes,County hospital,0,4
+Male,Married,Junior high school,Heterosexual,Other city of Zhejiang,Yes,County hospital,1,16
+Female,Divorced/separated,Junior high school,Heterosexual,Other city of Zhejiang,Yes,County hospital,0,2
+Male,Divorced/separated,Junior high school,Heterosexual,Other city of Zhejiang,Yes,County hospital,0,11
+Female,Single,High school and junior college,Heterosexual,Other city of Zhejiang,Yes,County hospital,0,1
+Male,Single,High school and junior college,Heterosexual,Other city of Zhejiang,Yes,County hospital,0,8
+Female,Married,High school and junior college,Heterosexual,Other city of Zhejiang,Yes,County hospital,0,3
+Male,Married,High school and junior college,Heterosexual,Other city of Zhejiang,Yes,County hospital,1,6
+Male,Divorced/separated,High school and junior college,Heterosexual,Other city of Zhejiang,Yes,County hospital,0,2
+Female,Single,College,Heterosexual,Other city of Zhejiang,Yes,County hospital,0,2
+Male,Single,College,Heterosexual,Other city of Zhejiang,Yes,County hospital,2,4
+Female,Married,College,Heterosexual,Other city of Zhejiang,Yes,County hospital,0,2
+Male,Married,College,Heterosexual,Other city of Zhejiang,Yes,County hospital,0,11
+Female,Divorced/separated,College,Heterosexual,Other city of Zhejiang,Yes,County hospital,0,1
+Male,Divorced/separated,College,Heterosexual,Other city of Zhejiang,Yes,County hospital,0,4
+Female,Single,Primary school/illiteracy,Homosexual,Other city of Zhejiang,Yes,County hospital,0,3
+Male,Single,Primary school/illiteracy,Homosexual,Other city of Zhejiang,Yes,County hospital,1,4
+Male,Married,Primary school/illiteracy,Homosexual,Other city of Zhejiang,Yes,County hospital,0,8
+Male,Divorced/separated,Primary school/illiteracy,Homosexual,Other city of Zhejiang,Yes,County hospital,0,4
+Female,Single,Junior high school,Homosexual,Other city of Zhejiang,Yes,County hospital,1,0
+Male,Single,Junior high school,Homosexual,Other city of Zhejiang,Yes,County hospital,3,9
+Female,Married,Junior high school,Homosexual,Other city of Zhejiang,Yes,County hospital,0,3
+Male,Married,Junior high school,Homosexual,Other city of Zhejiang,Yes,County hospital,2,8
+Female,Divorced/separated,Junior high school,Homosexual,Other city of Zhejiang,Yes,County hospital,0,1
+Male,Divorced/separated,Junior high school,Homosexual,Other city of Zhejiang,Yes,County hospital,0,3
+Female,Single,High school and junior college,Homosexual,Other city of Zhejiang,Yes,County hospital,0,2
+Male,Single,High school and junior college,Homosexual,Other city of Zhejiang,Yes,County hospital,1,11
+Male,Married,High school and junior college,Homosexual,Other city of Zhejiang,Yes,County hospital,1,7
+Female,Divorced/separated,High school and junior college,Homosexual,Other city of Zhejiang,Yes,County hospital,0,1
+Male,Divorced/separated,High school and junior college,Homosexual,Other city of Zhejiang,Yes,County hospital,3,3
+Female,Single,College,Homosexual,Other city of Zhejiang,Yes,County hospital,0,1
+Male,Single,College,Homosexual,Other city of Zhejiang,Yes,County hospital,4,36
+Female,Married,College,Homosexual,Other city of Zhejiang,Yes,County hospital,0,1
+Male,Married,College,Homosexual,Other city of Zhejiang,Yes,County hospital,2,35
+Male,Divorced/separated,College,Homosexual,Other city of Zhejiang,Yes,County hospital,2,7
+Male,Married,Primary school/illiteracy,Others,Other city of Zhejiang,Yes,County hospital,0,1
+Male,Married,High school and junior college,Others,Other city of Zhejiang,Yes,County hospital,0,2
+Male,Divorced/separated,High school and junior college,Others,Other city of Zhejiang,Yes,County hospital,0,1
+Male,Married,College,Others,Other city of Zhejiang,Yes,County hospital,0,1
+Male,Single,Primary school/illiteracy,Heterosexual,Other province,Yes,County hospital,0,6
+Female,Married,Primary school/illiteracy,Heterosexual,Other province,Yes,County hospital,0,4
+Male,Married,Primary school/illiteracy,Heterosexual,Other province,Yes,County hospital,1,19
+Male,Divorced/separated,Primary school/illiteracy,Heterosexual,Other province,Yes,County hospital,2,5
+Female,Single,Junior high school,Heterosexual,Other province,Yes,County hospital,0,4
+Male,Single,Junior high school,Heterosexual,Other province,Yes,County hospital,1,12
+Female,Married,Junior high school,Heterosexual,Other province,Yes,County hospital,0,1
+Male,Married,Junior high school,Heterosexual,Other province,Yes,County hospital,0,25
+Female,Divorced/separated,Junior high school,Heterosexual,Other province,Yes,County hospital,0,2
+Male,Divorced/separated,Junior high school,Heterosexual,Other province,Yes,County hospital,0,5
+Female,Single,High school and junior college,Heterosexual,Other province,Yes,County hospital,0,2
+Male,Single,High school and junior college,Heterosexual,Other province,Yes,County hospital,0,7
+Female,Married,High school and junior college,Heterosexual,Other province,Yes,County hospital,0,2
+Male,Married,High school and junior college,Heterosexual,Other province,Yes,County hospital,0,16
+Male,Divorced/separated,High school and junior college,Heterosexual,Other province,Yes,County hospital,1,4
+Female,Single,College,Heterosexual,Other province,Yes,County hospital,0,3
+Male,Single,College,Heterosexual,Other province,Yes,County hospital,2,12
+Female,Married,College,Heterosexual,Other province,Yes,County hospital,0,1
+Male,Married,College,Heterosexual,Other province,Yes,County hospital,2,8
+Female,Divorced/separated,College,Heterosexual,Other province,Yes,County hospital,0,1
+Male,Divorced/separated,College,Heterosexual,Other province,Yes,County hospital,1,10
+Female,Single,Primary school/illiteracy,Homosexual,Other province,Yes,County hospital,0,5
+Male,Single,Primary school/illiteracy,Homosexual,Other province,Yes,County hospital,1,9
+Female,Married,Primary school/illiteracy,Homosexual,Other province,Yes,County hospital,0,2
+Male,Married,Primary school/illiteracy,Homosexual,Other province,Yes,County hospital,2,13
+Female,Divorced/separated,Primary school/illiteracy,Homosexual,Other province,Yes,County hospital,0,1
+Male,Divorced/separated,Primary school/illiteracy,Homosexual,Other province,Yes,County hospital,1,8
+Female,Single,Junior high school,Homosexual,Other province,Yes,County hospital,0,1
+Male,Single,Junior high school,Homosexual,Other province,Yes,County hospital,2,13
+Female,Married,Junior high school,Homosexual,Other province,Yes,County hospital,1,4
+Male,Married,Junior high school,Homosexual,Other province,Yes,County hospital,0,18
+Female,Divorced/separated,Junior high school,Homosexual,Other province,Yes,County hospital,0,4
+Male,Divorced/separated,Junior high school,Homosexual,Other province,Yes,County hospital,2,10
+Female,Single,High school and junior college,Homosexual,Other province,Yes,County hospital,0,1
+Male,Single,High school and junior college,Homosexual,Other province,Yes,County hospital,2,10
+Male,Married,High school and junior college,Homosexual,Other province,Yes,County hospital,1,6
+Female,Divorced/separated,High school and junior college,Homosexual,Other province,Yes,County hospital,0,1
+Male,Divorced/separated,High school and junior college,Homosexual,Other province,Yes,County hospital,0,7
+Female,Single,College,Homosexual,Other province,Yes,County hospital,0,4
+Male,Single,College,Homosexual,Other province,Yes,County hospital,2,53
+Female,Married,College,Homosexual,Other province,Yes,County hospital,0,2
+Male,Married,College,Homosexual,Other province,Yes,County hospital,2,9
+Male,Divorced/separated,College,Homosexual,Other province,Yes,County hospital,1,5
+Male,Single,Primary school/illiteracy,Others,Other province,Yes,County hospital,0,1
+Female,Single,Primary school/illiteracy,Heterosexual,Local,Unknown,County hospital,0,12
+Male,Single,Primary school/illiteracy,Heterosexual,Local,Unknown,County hospital,3,26
+Female,Married,Primary school/illiteracy,Heterosexual,Local,Unknown,County hospital,0,165
+Male,Married,Primary school/illiteracy,Heterosexual,Local,Unknown,County hospital,2,40
+Female,Divorced/separated,Primary school/illiteracy,Heterosexual,Local,Unknown,County hospital,0,7
+Male,Divorced/separated,Primary school/illiteracy,Heterosexual,Local,Unknown,County hospital,2,100
+Male,Single,Junior high school,Heterosexual,Local,Unknown,County hospital,7,9
+Male,Married,Junior high school,Heterosexual,Local,Unknown,County hospital,2,315
+Female,Divorced/separated,Junior high school,Heterosexual,Local,Unknown,County hospital,0,14
+Male,Divorced/separated,Junior high school,Heterosexual,Local,Unknown,County hospital,1,42
+Female,Single,High school and junior college,Heterosexual,Local,Unknown,County hospital,1,8
+Male,Single,High school and junior college,Heterosexual,Local,Unknown,County hospital,3,50
+Female,Married,High school and junior college,Heterosexual,Local,Unknown,County hospital,0,87
+Male,Married,High school and junior college,Heterosexual,Local,Unknown,County hospital,1,4
+Female,Divorced/separated,High school and junior college,Heterosexual,Local,Unknown,County hospital,0,7
+Male,Divorced/separated,High school and junior college,Heterosexual,Local,Unknown,County hospital,0,23
+Female,Single,College,Heterosexual,Local,Unknown,County hospital,1,9
+Male,Single,College,Heterosexual,Local,Unknown,County hospital,2,24
+Female,Married,College,Heterosexual,Local,Unknown,County hospital,0,88
+Male,Married,College,Heterosexual,Local,Unknown,County hospital,3,6
+Female,Divorced/separated,College,Heterosexual,Local,Unknown,County hospital,0,1
+Male,Divorced/separated,College,Heterosexual,Local,Unknown,County hospital,1,35
+Male,Single,Primary school/illiteracy,Homosexual,Local,Unknown,County hospital,2,0
+Male,Married,Primary school/illiteracy,Homosexual,Local,Unknown,County hospital,1,0
+Female,Divorced/separated,Primary school/illiteracy,Homosexual,Local,Unknown,County hospital,0,5
+Male,Divorced/separated,Primary school/illiteracy,Homosexual,Local,Unknown,County hospital,0,16
+Male,Single,Junior high school,Homosexual,Local,Unknown,County hospital,8,88
+Male,Married,Junior high school,Homosexual,Local,Unknown,County hospital,2,6
+Female,Divorced/separated,Junior high school,Homosexual,Local,Unknown,County hospital,0,7
+Male,Divorced/separated,Junior high school,Homosexual,Local,Unknown,County hospital,2,39
+Female,Single,High school and junior college,Homosexual,Local,Unknown,County hospital,1,7
+Male,Single,High school and junior college,Homosexual,Local,Unknown,County hospital,5,38
+Female,Married,High school and junior college,Homosexual,Local,Unknown,County hospital,1,9
+Male,Married,High school and junior college,Homosexual,Local,Unknown,County hospital,5,39
+Female,Divorced/separated,High school and junior college,Homosexual,Local,Unknown,County hospital,0,1
+Male,Divorced/separated,High school and junior college,Homosexual,Local,Unknown,County hospital,2,20
+Female,Single,College,Homosexual,Local,Unknown,County hospital,0,8
+Male,Single,College,Homosexual,Local,Unknown,County hospital,6,88
+Male,Married,College,Homosexual,Local,Unknown,County hospital,3,28
+Female,Divorced/separated,College,Homosexual,Local,Unknown,County hospital,0,2
+Male,Divorced/separated,College,Homosexual,Local,Unknown,County hospital,1,23
+Male,Single,Primary school/illiteracy,Others,Local,Unknown,County hospital,0,1
+Female,Married,Primary school/illiteracy,Others,Local,Unknown,County hospital,0,1
+Female,Divorced/separated,Primary school/illiteracy,Others,Local,Unknown,County hospital,0,1
+Female,Single,Junior high school,Others,Local,Unknown,County hospital,0,1
+Male,Single,Junior high school,Others,Local,Unknown,County hospital,0,2
+Male,Married,Junior high school,Others,Local,Unknown,County hospital,0,3
+Female,Divorced/separated,Junior high school,Others,Local,Unknown,County hospital,0,1
+Male,Married,High school and junior college,Others,Local,Unknown,County hospital,0,1
+Male,Single,College,Others,Local,Unknown,County hospital,0,3
+Female,Divorced/separated,College,Others,Local,Unknown,County hospital,0,1
+Male,Divorced/separated,College,Others,Local,Unknown,County hospital,0,2
+Female,Single,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,Unknown,County hospital,0,2
+Male,Single,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,Unknown,County hospital,0,7
+Female,Married,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,Unknown,County hospital,0,3
+Male,Married,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,Unknown,County hospital,0,7
+Female,Divorced/separated,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,Unknown,County hospital,0,1
+Male,Divorced/separated,Primary school/illiteracy,Heterosexual,Other city of Zhejiang,Unknown,County hospital,0,2
+Female,Single,Junior high school,Heterosexual,Other city of Zhejiang,Unknown,County hospital,0,2
+Male,Single,Junior high school,Heterosexual,Other city of Zhejiang,Unknown,County hospital,2,9
+Female,Married,Junior high school,Heterosexual,Other city of Zhejiang,Unknown,County hospital,0,2
+Male,Married,Junior high school,Heterosexual,Other city of Zhejiang,Unknown,County hospital,0,12
+Male,Divorced/separated,Junior high school,Heterosexual,Other city of Zhejiang,Unknown,County hospital,0,5
+Female,Single,High school and junior college,Heterosexual,Other city of Zhejiang,Unknown,County hospital,0,2
+Male,Single,High school and junior college,Heterosexual,Other city of Zhejiang,Unknown,County hospital,0,8
+Male,Married,High school and junior college,Heterosexual,Other city of Zhejiang,Unknown,County hospital,0,4
+Male,Divorced/separated,High school and junior college,Heterosexual,Other city of Zhejiang,Unknown,County hospital,1,3
+Male,Single,College,Heterosexual,Other city of Zhejiang,Unknown,County hospital,0,6
+Female,Married,College,Heterosexual,Other city of Zhejiang,Unknown,County hospital,0,3
+Male,Married,College,Heterosexual,Other city of Zhejiang,Unknown,County hospital,0,7
+Female,Divorced/separated,College,Heterosexual,Other city of Zhejiang,Unknown,County hospital,0,1
+Male,Divorced/separated,College,Heterosexual,Other city of Zhejiang,Unknown,County hospital,0,2
+Female,Single,Primary school/illiteracy,Homosexual,Other city of Zhejiang,Unknown,County hospital,0,2
+Male,Single,Primary school/illiteracy,Homosexual,Other city of Zhejiang,Unknown,County hospital,0,6
+Female,Married,Primary school/illiteracy,Homosexual,Other city of Zhejiang,Unknown,County hospital,0,2
+Male,Married,Primary school/illiteracy,Homosexual,Other city of Zhejiang,Unknown,County hospital,1,8
+Female,Divorced/separated,Primary school/illiteracy,Homosexual,Other city of Zhejiang,Unknown,County hospital,0,1
+Male,Divorced/separated,Primary school/illiteracy,Homosexual,Other city of Zhejiang,Unknown,County hospital,1,4
+Female,Single,Junior high school,Homosexual,Other city of Zhejiang,Unknown,County hospital,0,2
+Male,Single,Junior high school,Homosexual,Other city of Zhejiang,Unknown,County hospital,1,10
+Female,Married,Junior high school,Homosexual,Other city of Zhejiang,Unknown,County hospital,0,1
+Male,Married,Junior high school,Homosexual,Other city of Zhejiang,Unknown,County hospital,0,9
+Female,Divorced/separated,Junior high school,Homosexual,Other city of Zhejiang,Unknown,County hospital,0,2
+Male,Divorced/separated,Junior high school,Homosexual,Other city of Zhejiang,Unknown,County hospital,0,6
+Male,Single,High school and junior college,Homosexual,Other city of Zhejiang,Unknown,County hospital,0,7
+Female,Married,High school and junior college,Homosexual,Other city of Zhejiang,Unknown,County hospital,0,1
+Male,Married,High school and junior college,Homosexual,Other city of Zhejiang,Unknown,County hospital,0,1
+Female,Divorced/separated,High school and junior college,Homosexual,Other city of Zhejiang,Unknown,County hospital,0,1
+Male,Divorced/separated,High school and junior college,Homosexual,Other city of Zhejiang,Unknown,County hospital,0,2
+Female,Single,College,Homosexual,Other city of Zhejiang,Unknown,County hospital,0,1
+Male,Single,College,Homosexual,Other city of Zhejiang,Unknown,County hospital,3,6
+Male,Married,College,Homosexual,Other city of Zhejiang,Unknown,County hospital,0,5
+Male,Divorced/separated,College,Homosexual,Other city of Zhejiang,Unknown,County hospital,0,4
+Male,Single,Primary school/illiteracy,Others,Other city of Zhejiang,Unknown,County hospital,0,1
+Female,Married,Primary school/illiteracy,Others,Other city of Zhejiang,Unknown,County hospital,0,1
+Male,Divorced/separated,Primary school/illiteracy,Others,Other city of Zhejiang,Unknown,County hospital,0,1
+Female,Single,Primary school/illiteracy,Heterosexual,Other province,Unknown,County hospital,0,1
+Male,Single,Primary school/illiteracy,Heterosexual,Other province,Unknown,County hospital,0,5
+Female,Married,Primary school/illiteracy,Heterosexual,Other province,Unknown,County hospital,0,1
+Male,Married,Primary school/illiteracy,Heterosexual,Other province,Unknown,County hospital,0,10
+Female,Divorced/separated,Primary school/illiteracy,Heterosexual,Other province,Unknown,County hospital,1,0
+Male,Divorced/separated,Primary school/illiteracy,Heterosexual,Other province,Unknown,County hospital,0,2
+Female,Single,Junior high school,Heterosexual,Other province,Unknown,County hospital,0,2
+Male,Single,Junior high school,Heterosexual,Other province,Unknown,County hospital,0,3
+Female,Married,Junior high school,Heterosexual,Other province,Unknown,County hospital,0,3
+Male,Married,Junior high school,Heterosexual,Other province,Unknown,County hospital,0,8
+Female,Divorced/separated,Junior high school,Heterosexual,Other province,Unknown,County hospital,0,1
+Male,Divorced/separated,Junior high school,Heterosexual,Other province,Unknown,County hospital,0,6
+Female,Single,High school and junior college,Heterosexual,Other province,Unknown,County hospital,0,1
+Male,Single,High school and junior college,Heterosexual,Other province,Unknown,County hospital,0,5
+Male,Married,High school and junior college,Heterosexual,Other province,Unknown,County hospital,0,6
+Male,Divorced/separated,High school and junior college,Heterosexual,Other province,Unknown,County hospital,0,2
+Female,Single,College,Heterosexual,Other province,Unknown,County hospital,0,1
+Male,Single,College,Heterosexual,Other province,Unknown,County hospital,1,8
+Male,Married,College,Heterosexual,Other province,Unknown,County hospital,0,8
+Male,Divorced/separated,College,Heterosexual,Other province,Unknown,County hospital,0,5
+Female,Single,Primary school/illiteracy,Homosexual,Other province,Unknown,County hospital,0,1
+Male,Single,Primary school/illiteracy,Homosexual,Other province,Unknown,County hospital,1,6
+Male,Married,Primary school/illiteracy,Homosexual,Other province,Unknown,County hospital,0,6
+Male,Divorced/separated,Primary school/illiteracy,Homosexual,Other province,Unknown,County hospital,2,3
+Female,Single,Junior high school,Homosexual,Other province,Unknown,County hospital,0,4
+Male,Single,Junior high school,Homosexual,Other province,Unknown,County hospital,3,8
+Female,Married,Junior high school,Homosexual,Other province,Unknown,County hospital,0,3
+Male,Married,Junior high school,Homosexual,Other province,Unknown,County hospital,0,9
+Female,Divorced/separated,Junior high school,Homosexual,Other province,Unknown,County hospital,0,1
+Male,Divorced/separated,Junior high school,Homosexual,Other province,Unknown,County hospital,0,3
+Male,Single,High school and junior college,Homosexual,Other province,Unknown,County hospital,2,3
+Female,Married,High school and junior college,Homosexual,Other province,Unknown,County hospital,0,1
+Male,Married,High school and junior college,Homosexual,Other province,Unknown,County hospital,0,1
+Male,Divorced/separated,High school and junior college,Homosexual,Other province,Unknown,County hospital,1,2
+Female,Single,College,Homosexual,Other province,Unknown,County hospital,0,1
+Male,Single,College,Homosexual,Other province,Unknown,County hospital,1,4
+Female,Married,College,Homosexual,Other province,Unknown,County hospital,0,2
+Male,Married,College,Homosexual,Other province,Unknown,County hospital,1,4
+Male,Divorced/separated,Primary school/illiteracy,Others,Other province,Unknown,County hospital,0,1

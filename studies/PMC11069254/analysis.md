@@ -1,0 +1,5 @@
+# Analysis plan
+
+Use [Tables 1–3](https://pmc.ncbi.nlm.nih.gov/articles/PMC11069254/) and Methods, data analysis and Results, multiple logistic regression. In [inputs.csv](inputs.csv), cases are 361 pregnant women with EPDS >9, controls are 99 with EPDS 0–9. The seven Table 3 predictors are binary, treatment coded as printed. The two education variables have no fitted term. Preserve their margins by separate within-outcome extension if a witness is found. N=460 is explicit in Tables 1–3. There are no residuals for the required variables and no imputation or model-specific missingness rule identified. Use the categories as shown without inferring individual records.
+
+Assume ordinary unweighted logistic regression with an intercept, main effects and model-based log-Wald 95% limits, consistent with the stated SPSS 26 analysis. Check the seven estimates and all 14 endpoints against one allocation. Use exact integer cells, ±0.0005 printed and max(0.0005,min(0.02,0.05 × target)) wider. Search from dispersed starts, independently verify candidates and range a possible overlap between age 30–45 and rural residence among cases. A failed search is unresolved.

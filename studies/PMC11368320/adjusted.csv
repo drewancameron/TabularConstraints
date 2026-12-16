@@ -1,0 +1,8 @@
+model,variable,level,reference,aor,al,au,min_se,printed_min_or,printed_max_or,printed,wider_min_or,wider_max_or,wider
+underweight,religion,hindu,muslim,6.741,2.12,21.39,0.4827087455265,6.7405,6.7415,open,6.721,6.761,open
+underweight,caste,general,other,1.293,0.39,4.39,0.5164606487736,1.299317128341,1.2935,wald_symmetry,1.273,1.313,open
+underweight,status,ge_middle,lt_middle,2.012,0.62,6.51,0.4558067398312,2.0115,2.0125,open,1.992,2.032,open
+underweight,morbidity,present,absent,11.61,2.71,49.77,0.5472807050357,11.605,11.615,open,11.59,11.63,open
+underweight,cash,no,yes,4.39,0.87,22.21,0.6590031043502,4.385,4.395,open,4.37,4.41,open
+underweight,counselling,no,yes,7.25,1.22,43.13,0.6337828273698,7.245,7.255,open,7.23,7.27,open
+underweight,security,low_or_very_low,high_or_marginal,1.22,0.18,8.20,0.7673909622148,1.215,1.225,open,1.2,1.24,open

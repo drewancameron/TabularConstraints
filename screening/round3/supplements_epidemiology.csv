@@ -1,0 +1,14 @@
+pmcid,url,sha256,note
+PMC11324100,https://pmc-oa-opendata.s3.amazonaws.com/PMC11324100.1/pone.0306807.s002.xlsx,d09172dcf5fd32bc6f615e820de8aa0835ea86bbc5d388aa6050e3c7b08e5825,S1 survey dataset headers checked for sampling variables.
+PMC11060546,https://pmc-oa-opendata.s3.amazonaws.com/PMC11060546.1/pone.0297327.s002.xlsx,a1c7fe2de73b151b514545f36fda08994e76c79df13d9b4e8eb897fd29f2f0b3,S1 dataset headers checked for vaccination and exposure fields.
+PMC11552219,https://pmc-oa-opendata.s3.amazonaws.com/PMC11552219.1/12877_2024_5519_MOESM1_ESM.docx,6750b939fe5ead0a4d7c776d175d54444a6ba334a031a6f1f30fb72eb9a167a7,Check for additional predictor or fit constraints.
+PMC10809994,https://pmc-oa-opendata.s3.amazonaws.com/PMC10809994.1/peerj-12-16778-s005.docx,e51f9c915d8c47781f2f42c95b3fe10cdb36bc480cfc9de9a78e87fcc833b445,"Table S2, inspect reported diabetes models."
+PMC10809994,https://pmc-oa-opendata.s3.amazonaws.com/PMC10809994.1/peerj-12-16778-s006.docx,ddd59906bc84d6030fcdf881301dc584f5501e186cf866ecedb4b9cf98e8491e,"Table S3, inspect reported diabetes models."
+PMC10809994,https://pmc-oa-opendata.s3.amazonaws.com/PMC10809994.1/peerj-12-16778-s010.zip,2c0e0815ba400086d7b7190ddab646860ad36162a5eea3367ee194c61919113d,Analysis script names and imputation design. No code executed.
+PMC10809994,https://pmc-oa-opendata.s3.amazonaws.com/PMC10809994.1/peerj-12-16778-s013.xlsx,9d067ce5737713c1b32ee735eb3da4b0fbca3211d3e3c7f6b808ac7ee9a51021,S3 regression dataset headers only.
+PMC11058195,https://pmc-oa-opendata.s3.amazonaws.com/PMC11058195.1/41598_2024_59920_MOESM1_ESM.pdf,f0168090b077b4e8ef4de4b13355c341e1e39ab0764c148a2cd4b8118055d107,Check matched model subset and supplemental outcome reporting.
+PMC10809994,https://pmc-oa-opendata.s3.amazonaws.com/PMC10809994.1/peerj-12-16778-s012.xlsx,c4e0dbe8237298051733fd677a50e660832eeecb9c30f4d338a4a0e92ff2527e,S2 survey-weight linkage variables referenced in Code.R.
+PMC11664064,https://pmc-oa-opendata.s3.amazonaws.com/PMC11664064.1/mmc1.docx,de0b07ae3e0d467301033d4ca500483bbc6d71a5fdb7de0d1a2a957d4c5b4a68,"Checked for categorical cross-tabs, crude intervals or separate fit populations."
+PMC10963332,https://pmc-oa-opendata.s3.amazonaws.com/PMC10963332.1/mmc1.docx,f6c299428a82f913b6e4c2c507e879ee0f7575bf87047e2a0f78b6a63d727f9f,"Checked for categorical cross-tabs, crude intervals or separate fit populations."
+PMC11067052,https://pmc-oa-opendata.s3.amazonaws.com/PMC11067052.1/DataSheet_1.pdf,058cbbebfb3c44f1441c73a2a5abd7d6316329aed49d607165bb0afdbf0ca153,"Checked for categorical cross-tabs, crude intervals or separate fit populations."
+PMC10963332,https://pmc-oa-opendata.s3.amazonaws.com/PMC10963332.1/gr3.jpg,3820057512b468c6a3852bb1d7c9937f5ae81a2e48921cca5c6e41424d1e62ad,Figure 3 model columns and reference categories.

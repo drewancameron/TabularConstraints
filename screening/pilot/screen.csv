@@ -1,0 +1,12 @@
+pmcid,decision,locator,reason
+PMC11004472,forward,"Tables 4–6","Multinomial logistic outcomes; Table 4 gives anxiety/depression categories by predictors, linked to reported ORs and CIs."
+PMC11419324,unsure,"Tables 1–3","Diabetes prevalence and wealth logistic models are relevant, but displayed compact table extraction lacks category counts and estimates."
+PMC10962029,exclude,"Tables 1–3","Models estimate HF prevalence in NHANES population, while displayed baseline counts are restricted to HF participants; no shared predictor-by-outcome counts evident."
+PMC11061431,forward,"Tables 1 and 3","Stunting logistic results and sample characteristics; outcome and predictor categories appear linkable through regression table."
+PMC11588666,forward,"Tables 1–4","Depression status counts and UI categories, with logistic models reporting ORs/CIs; table 1 stratifies characteristics by outcome."
+PMC11312228,forward,"Tables 1, 3–4; Supplementary Table 1","Breastfeeding logistic models by survey period and employment; tables provide employment-specific breastfeeding percentages and denominators."
+PMC11709066,forward,"Tables 1–3","PPD yes/no totals and logistic regression; Table 3 includes outcome-stratified predictor counts with COR and adjusted OR intervals."
+PMC10921817,exclude,"Tables 1–2","Reported logistic result is conditional matched cohort for subsequent bullying, and tabulated case counts concern sickness absence/Cox model; no evident shared binary-logit margins."
+PMC10838999,forward,"Tables 1–3","Depression logistic model shares sample and variables with tables giving predictor categories and depression yes/no counts."
+PMC11603831,forward,"Tables 1–4","Treatment-resistant depression logistic model and Table 4 provides outcome-by-predictor counts plus crude and adjusted OR intervals."
+PMC11367496,forward,"Tables 2–4","IBS binary logistic results with prevalence and dormitory-duration category counts including IBS cases; shared outcome/predictors."

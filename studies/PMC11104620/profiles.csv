@@ -1,0 +1,73 @@
+"complications","fgm","weight","onset","fluid","second","delivery","cases","controls"
+"Yes","Yes","Low birth weight","Spontaneous","Clear","<90 minutes","SVD",2,1
+"No","Yes","Low birth weight","Spontaneous","Clear","<90 minutes","SVD",12,24
+"No","No","Low birth weight","Spontaneous","Clear","<90 minutes","SVD",2,17
+"Yes","Yes","Normal birth weight","Spontaneous","Clear","<90 minutes","SVD",7,2
+"No","Yes","Normal birth weight","Spontaneous","Clear","<90 minutes","SVD",40,55
+"Yes","No","Normal birth weight","Spontaneous","Clear","<90 minutes","SVD",4,0
+"No","No","Normal birth weight","Spontaneous","Clear","<90 minutes","SVD",13,42
+"No","Yes","Macrosomia","Spontaneous","Clear","<90 minutes","SVD",8,1
+"No","No","Macrosomia","Spontaneous","Clear","<90 minutes","SVD",1,5
+"No","Yes","Low birth weight","Induced","Clear","<90 minutes","SVD",1,2
+"No","No","Low birth weight","Induced","Clear","<90 minutes","SVD",2,1
+"Yes","Yes","Normal birth weight","Induced","Clear","<90 minutes","SVD",3,0
+"No","Yes","Normal birth weight","Induced","Clear","<90 minutes","SVD",8,3
+"Yes","No","Normal birth weight","Induced","Clear","<90 minutes","SVD",1,0
+"No","No","Normal birth weight","Induced","Clear","<90 minutes","SVD",3,3
+"No","Yes","Macrosomia","Induced","Clear","<90 minutes","SVD",1,0
+"No","Yes","Low birth weight","Spontaneous","Meconium stained","<90 minutes","SVD",3,1
+"No","No","Low birth weight","Spontaneous","Meconium stained","<90 minutes","SVD",0,2
+"Yes","Yes","Normal birth weight","Spontaneous","Meconium stained","<90 minutes","SVD",3,0
+"No","Yes","Normal birth weight","Spontaneous","Meconium stained","<90 minutes","SVD",8,4
+"Yes","No","Normal birth weight","Spontaneous","Meconium stained","<90 minutes","SVD",1,0
+"No","No","Normal birth weight","Spontaneous","Meconium stained","<90 minutes","SVD",4,4
+"No","Yes","Macrosomia","Spontaneous","Meconium stained","<90 minutes","SVD",1,0
+"No","Yes","Low birth weight","Induced","Meconium stained","<90 minutes","SVD",1,0
+"No","Yes","Normal birth weight","Induced","Meconium stained","<90 minutes","SVD",10,1
+"Yes","No","Normal birth weight","Induced","Meconium stained","<90 minutes","SVD",1,0
+"No","No","Normal birth weight","Induced","Meconium stained","<90 minutes","SVD",3,2
+"Yes","Yes","Macrosomia","Induced","Meconium stained","<90 minutes","SVD",0,1
+"No","Yes","Macrosomia","Induced","Meconium stained","<90 minutes","SVD",1,0
+"Yes","No","Macrosomia","Induced","Meconium stained","<90 minutes","SVD",0,1
+"No","Yes","Low birth weight","Spontaneous","Clear","≥90 minutes","SVD",1,1
+"No","No","Low birth weight","Spontaneous","Clear","≥90 minutes","SVD",0,1
+"Yes","Yes","Normal birth weight","Spontaneous","Clear","≥90 minutes","SVD",2,0
+"No","Yes","Normal birth weight","Spontaneous","Clear","≥90 minutes","SVD",11,2
+"Yes","No","Normal birth weight","Spontaneous","Clear","≥90 minutes","SVD",1,0
+"No","No","Normal birth weight","Spontaneous","Clear","≥90 minutes","SVD",2,2
+"No","Yes","Low birth weight","Induced","Clear","≥90 minutes","SVD",3,0
+"No","No","Low birth weight","Induced","Clear","≥90 minutes","SVD",2,0
+"No","Yes","Normal birth weight","Induced","Clear","≥90 minutes","SVD",2,1
+"Yes","Yes","Macrosomia","Induced","Clear","≥90 minutes","SVD",1,0
+"No","Yes","Macrosomia","Induced","Clear","≥90 minutes","SVD",1,0
+"No","Yes","Low birth weight","Spontaneous","Meconium stained","≥90 minutes","SVD",0,1
+"Yes","Yes","Normal birth weight","Spontaneous","Meconium stained","≥90 minutes","SVD",1,0
+"No","Yes","Normal birth weight","Spontaneous","Meconium stained","≥90 minutes","SVD",6,0
+"No","No","Normal birth weight","Spontaneous","Meconium stained","≥90 minutes","SVD",0,2
+"Yes","Yes","Normal birth weight","Induced","Meconium stained","≥90 minutes","SVD",1,0
+"No","No","Normal birth weight","Induced","Meconium stained","≥90 minutes","SVD",1,1
+"Yes","Yes","Low birth weight","Spontaneous","Clear","<90 minutes","Instrumental",0,2
+"No","Yes","Low birth weight","Spontaneous","Clear","<90 minutes","Instrumental",5,1
+"No","No","Low birth weight","Spontaneous","Clear","<90 minutes","Instrumental",0,3
+"No","Yes","Normal birth weight","Spontaneous","Clear","<90 minutes","Instrumental",9,5
+"No","No","Normal birth weight","Spontaneous","Clear","<90 minutes","Instrumental",2,4
+"No","Yes","Macrosomia","Spontaneous","Clear","<90 minutes","Instrumental",1,0
+"No","No","Macrosomia","Spontaneous","Clear","<90 minutes","Instrumental",1,0
+"No","Yes","Normal birth weight","Induced","Clear","<90 minutes","Instrumental",2,0
+"No","No","Normal birth weight","Induced","Clear","<90 minutes","Instrumental",2,0
+"No","Yes","Macrosomia","Induced","Clear","<90 minutes","Instrumental",1,0
+"No","Yes","Low birth weight","Spontaneous","Meconium stained","<90 minutes","Instrumental",1,0
+"Yes","Yes","Normal birth weight","Spontaneous","Meconium stained","<90 minutes","Instrumental",1,0
+"No","Yes","Normal birth weight","Spontaneous","Meconium stained","<90 minutes","Instrumental",4,0
+"No","No","Normal birth weight","Induced","Meconium stained","<90 minutes","Instrumental",2,0
+"No","Yes","Low birth weight","Spontaneous","Clear","≥90 minutes","Instrumental",0,1
+"No","No","Low birth weight","Spontaneous","Clear","≥90 minutes","Instrumental",1,0
+"No","Yes","Normal birth weight","Spontaneous","Clear","≥90 minutes","Instrumental",2,0
+"No","No","Normal birth weight","Spontaneous","Clear","≥90 minutes","Instrumental",1,0
+"No","Yes","Macrosomia","Spontaneous","Clear","≥90 minutes","Instrumental",1,0
+"No","Yes","Normal birth weight","Induced","Clear","≥90 minutes","Instrumental",2,0
+"No","Yes","Macrosomia","Induced","Clear","≥90 minutes","Instrumental",1,0
+"No","No","Normal birth weight","Spontaneous","Meconium stained","≥90 minutes","Instrumental",2,0
+"No","Yes","Macrosomia","Spontaneous","Meconium stained","≥90 minutes","Instrumental",1,0
+"No","Yes","Low birth weight","Induced","Meconium stained","≥90 minutes","Instrumental",0,1
+"No","No","Normal birth weight","Induced","Meconium stained","≥90 minutes","Instrumental",1,0

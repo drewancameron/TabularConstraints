@@ -1,0 +1,8 @@
+R 4.5.2
+14028 x 24976 = 350363328 positive tables scanned
+36418 wider OR pairs equal the exhaustive set, including exact boundary ties
+printed both odds 31 joint 1
+wider both odds 36418 joint 543
+Endpoint subsets, edit counts, fixed-margin counts and attained values verified
+544 individual-level logistic fits including literal block, maximum component discrepancy from saved values 7.67608e-13
+All checks passed

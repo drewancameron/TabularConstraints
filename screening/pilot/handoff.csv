@@ -1,0 +1,12 @@
+pmcid,action,assignment,adjusted_barrier
+PMC11004472,clarify,Tables 4–6 have counts by severity and several OR columns,Establish whether the three levels use multinomial or separate binary fits and identify Model 1 covariates
+PMC11419324,clarify,Tables 1–3 give country percentages but changing denominators,Confirm weights and how full-sample margins constrain each analysis subset before any cell recovery
+PMC10962029,exclude,Tables 1–2 restrict the sample to heart failure cases and the title search matched a survey name,No comparable weighted noncase group for Table 3
+PMC11061431,recover,Use Table 1 totals and Figure 1 events to enumerate family size and dietary diversity splits against Table 3 crude ORs and CIs,Verify model N and reconcile Table 2 incomplete categories before any adjusted search
+PMC11588666,clarify,Table 1 and Table 2 link incontinence to depression but the model is survey weighted,Unweighted cell counts cannot reproduce survey variance and continuous model inputs are unavailable
+PMC11312228,clarify,Tables 1 and 3 give weighted percentages for continued breastfeeding by employment,Table 4 adjusts even the first model and requires the survey design
+PMC11709066,recover,Conditional employment split using Tables 1–3 if the binary case definition corresponds to any depression and the same 403 were used,No outcome cells in Table 3 and incomplete adjustment margins including neutral attitudes
+PMC10921817,exclude,Supplementary Table 1 contains baseline characteristics but no follow-up bullying outcome cells or discordant pairs,Main Table 2 refers to the other direction and a time-to-event model
+PMC10838999,direct,Table 3 perinatal depression by categorical predictor with crude ORs and CIs,Check consistency of row and group totals and specify adjustment set and reference coding
+PMC11603831,direct,Table 4 treatment-resistant depression by seven binary predictors with ORs and CIs,Check common outcome totals and orientation before joint fitting
+PMC11367496,direct,Tables 1–2 and 4 determine the Table 3 crude hostel versus home comparison by subtraction if populations agree,Missing individual continuous stress scores prevent an adjusted reconstruction

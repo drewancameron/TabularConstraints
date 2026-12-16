@@ -1,0 +1,19 @@
+model,variable,level,reference,cases,controls,cor,cl,cu,aor,al,au
+T5,age,18–24,0,44,54,1.52,0.80,2.90,1.13,0.55,2.33
+T5,age,25–34,0,64,98,1.22,0.67,2.22,1.42,0.74,2.74
+T5,age,35–44,0,34,60,1.06,0.55,2.05,1.47,0.71,3.04
+T5,age,≥ 45,1,23,43,,,,,,
+T5,duration,Less than 1 year,1,54,138,,,,,,
+T5,duration,One and/or more than 1 year,0,111,117,4.23,2.61,3.65,4.27,2.62,6.96
+T5,occupancy,< 10,1,91,112,,,,,,
+T5,occupancy,≥ 10,0,74,143,1.50,1.06,2.33,1.46,0.85,2.52
+T5,soap,Without soap,0,102,123,1.74,1.1,2.59,1.62,1.06,2.48
+T5,soap,Water and soap,1,63,132,,,,,,
+T5,meals,Sometimes,0,107,121,2.04,1.37,3.06,2.83,1.79,4.46
+T5,meals,Always,1,58,134,,,,,,
+T5,fruit,Without washing,0,75,94,1.43,0.96,2.13,1.02,0.62,1.66
+T5,fruit,After washing,1,90,161,,,,,,
+T5,hygiene,Not clean,0,111,117,2.43,1.61,3.65,3.18,2.00,4.99
+T5,hygiene,Clean,1,54,138,,,,,,
+T5,trimming,Untrimmed,0,128,164,1.92,1.23,3.00,2.09,1.29,3.37
+T5,trimming,Trimmed,1,37,91,,,,,,

@@ -1,0 +1,9 @@
+model,variable,cases,controls,n
+glycaemia,sex,173,168,341
+glycaemia,age,173,168,341
+glycaemia,education,173,168,341
+glycaemia,marital,173,168,341
+glycaemia,occupation,173,168,341
+glycaemia,income,173,168,341
+glycaemia,family,173,168,341
+glycaemia,living,173,168,341

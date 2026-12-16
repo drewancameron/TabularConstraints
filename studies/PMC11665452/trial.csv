@@ -1,0 +1,89 @@
+age,sex,marital,experience,water_change,cover,environment,knowledge,cases,controls
+31–40years,Male,Single,≤2years,Every hour,No,No,Poor,0,1
+18–30years,Female,Single,≤2years,Every hour,No,No,Poor,1,2
+18–30years,Female,Single,2–5years,Every hour,No,No,Poor,0,1
+18–30years,Female,Divorced,2–5years,Every hour,No,No,Poor,0,3
+18–30years,Female,Married,2–5years,Every 6 h,No,No,Poor,0,1
+18–30years,Female,Single,≤2years,Within 30 min,Yes,No,Poor,0,1
+18–30years,Male,Single,≤2years,Every hour,Yes,No,Poor,1,1
+18–30years,Female,Single,≤2years,Every hour,Yes,No,Poor,3,14
+>41years,Female,Single,≤2years,Every hour,Yes,No,Poor,0,1
+18–30years,Female,Married,≤2years,Every hour,Yes,No,Poor,0,4
+31–40years,Female,Married,≤2years,Every hour,Yes,No,Poor,0,1
+18–30years,Male,Single,2–5years,Every hour,Yes,No,Poor,1,0
+18–30years,Female,Married,2–5years,Every hour,Yes,No,Poor,2,0
+31–40years,Female,Married,2–5years,Every hour,Yes,No,Poor,0,1
+18–30years,Female,Divorced,2–5years,Every hour,Yes,No,Poor,0,1
+31–40years,Female,Married,>5 years,Every hour,Yes,No,Poor,0,1
+18–30years,Female,Married,≤2years,Every 6 h,Yes,No,Poor,0,1
+18–30years,Female,Widowed,≤2years,Every 6 h,Yes,No,Poor,0,1
+18–30years,Male,Single,2–5years,Every 6 h,Yes,No,Poor,0,2
+18–30years,Female,Single,2–5years,Every 6 h,Yes,No,Poor,0,1
+18–30years,Female,Married,2–5years,Every 6 h,Yes,No,Poor,0,1
+18–30years,Female,Single,≤2years,Every hour,No,Yes,Poor,1,0
+18–30years,Female,Single,2–5years,Every hour,No,Yes,Poor,0,2
+31–40years,Female,Married,2–5years,Every hour,No,Yes,Poor,1,0
+18–30years,Female,Single,2–5years,Every 6 h,No,Yes,Poor,0,1
+31–40years,Female,Married,≤2years,Within 30 min,Yes,Yes,Poor,0,1
+18–30years,Female,Married,>5 years,Within 30 min,Yes,Yes,Poor,1,0
+>41years,Female,Married,>5 years,Within 30 min,Yes,Yes,Poor,0,1
+18–30years,Female,Single,≤2years,Every hour,Yes,Yes,Poor,3,3
+18–30years,Female,Married,≤2years,Every hour,Yes,Yes,Poor,0,1
+31–40years,Male,Single,2–5years,Every hour,Yes,Yes,Poor,0,1
+>41years,Male,Single,2–5years,Every hour,Yes,Yes,Poor,1,0
+18–30years,Female,Married,2–5years,Every hour,Yes,Yes,Poor,3,4
+31–40years,Female,Married,2–5years,Every hour,Yes,Yes,Poor,1,1
+>41years,Female,Married,2–5years,Every hour,Yes,Yes,Poor,0,1
+18–30years,Female,Divorced,2–5years,Every hour,Yes,Yes,Poor,1,0
+>41years,Female,Married,>5 years,Every hour,Yes,Yes,Poor,1,0
+18–30years,Female,Widowed,>5 years,Every hour,Yes,Yes,Poor,1,0
+18–30years,Female,Single,≤2years,Every 6 h,Yes,Yes,Poor,1,1
+18–30years,Female,Married,2–5years,Every 6 h,Yes,Yes,Poor,1,0
+18–30years,Female,Single,2–5years,Every hour,No,No,Good,0,1
+18–30years,Female,Single,≤2years,Within 30 min,Yes,No,Good,0,1
+18–30years,Female,Single,2–5years,Within 30 min,Yes,No,Good,1,0
+31–40years,Female,Married,>5 years,Within 30 min,Yes,No,Good,1,0
+>41years,Female,Divorced,>5 years,Within 30 min,Yes,No,Good,1,0
+31–40years,Male,Widowed,>5 years,Within 30 min,Yes,No,Good,1,0
+18–30years,Female,Single,≤2years,Every hour,Yes,No,Good,2,6
+18–30years,Female,Married,≤2years,Every hour,Yes,No,Good,0,1
+18–30years,Female,Single,2–5years,Every hour,Yes,No,Good,4,4
+>41years,Female,Single,2–5years,Every hour,Yes,No,Good,0,1
+18–30years,Female,Married,2–5years,Every hour,Yes,No,Good,6,2
+31–40years,Female,Married,2–5years,Every hour,Yes,No,Good,1,3
+>41years,Female,Married,2–5years,Every hour,Yes,No,Good,1,0
+31–40years,Male,Divorced,2–5years,Every hour,Yes,No,Good,1,0
+18–30years,Female,Divorced,2–5years,Every hour,Yes,No,Good,1,0
+18–30years,Female,Married,>5 years,Every hour,Yes,No,Good,1,0
+31–40years,Female,Married,>5 years,Every hour,Yes,No,Good,1,1
+18–30years,Female,Widowed,≤2years,Every 6 h,Yes,No,Good,0,1
+18–30years,Female,Single,2–5years,Every 6 h,Yes,No,Good,0,1
+18–30years,Female,Married,2–5years,Every 6 h,Yes,No,Good,0,1
+18–30years,Female,Single,≤2years,Within 30 min,No,Yes,Good,0,1
+>41years,Female,Divorced,≤2years,Every hour,No,Yes,Good,0,1
+31–40years,Female,Married,≤2years,Within 30 min,Yes,Yes,Good,0,2
+31–40years,Male,Married,2–5years,Within 30 min,Yes,Yes,Good,1,0
+18–30years,Female,Married,2–5years,Within 30 min,Yes,Yes,Good,2,0
+31–40years,Female,Married,2–5years,Within 30 min,Yes,Yes,Good,3,1
+18–30years,Female,Divorced,2–5years,Within 30 min,Yes,Yes,Good,1,0
+>41years,Female,Single,>5 years,Within 30 min,Yes,Yes,Good,0,1
+31–40years,Female,Married,>5 years,Within 30 min,Yes,Yes,Good,2,0
+>41years,Female,Married,>5 years,Within 30 min,Yes,Yes,Good,3,0
+18–30years,Female,Single,≤2years,Every hour,Yes,Yes,Good,8,8
+>41years,Female,Single,≤2years,Every hour,Yes,Yes,Good,2,0
+18–30years,Female,Married,≤2years,Every hour,Yes,Yes,Good,1,0
+31–40years,Female,Married,≤2years,Every hour,Yes,Yes,Good,3,1
+18–30years,Male,Widowed,≤2years,Every hour,Yes,Yes,Good,1,0
+18–30years,Female,Single,2–5years,Every hour,Yes,Yes,Good,3,3
+31–40years,Male,Married,2–5years,Every hour,Yes,Yes,Good,1,0
+18–30years,Female,Married,2–5years,Every hour,Yes,Yes,Good,8,3
+31–40years,Female,Married,2–5years,Every hour,Yes,Yes,Good,5,6
+18–30years,Female,Divorced,2–5years,Every hour,Yes,Yes,Good,0,1
+31–40years,Female,Married,>5 years,Every hour,Yes,Yes,Good,1,0
+>41years,Female,Married,>5 years,Every hour,Yes,Yes,Good,3,1
+31–40years,Male,Divorced,>5 years,Every hour,Yes,Yes,Good,1,0
+31–40years,Female,Divorced,>5 years,Every hour,Yes,Yes,Good,1,0
+31–40years,Female,Widowed,>5 years,Every hour,Yes,Yes,Good,1,0
+>41years,Female,Widowed,>5 years,Every hour,Yes,Yes,Good,2,0
+18–30years,Female,Single,≤2years,Every 6 h,Yes,Yes,Good,1,0
+18–30years,Female,Married,2–5years,Every 6 h,Yes,Yes,Good,2,0

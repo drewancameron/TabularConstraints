@@ -1,0 +1,4 @@
+model,variable,cases,controls,n
+initial,eye,50,50,100
+initial,liver,50,50,100
+initial,gout,50,50,100

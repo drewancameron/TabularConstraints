@@ -1,0 +1,3 @@
+question,group,first,first_level,second,second_level,outer_low,outer_high,attained_low,attained_high,n_distinct,gaps
+1,cases,age,30-45,residence,rural,0,88,23,63,41,
+2,controls,age,30-45,trauma_last_month,yes,0,8,0,8,9,

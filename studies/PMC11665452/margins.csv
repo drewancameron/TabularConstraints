@@ -1,0 +1,9 @@
+model,variable,cases,controls,n
+Table5,age,102,108,210
+Table5,sex,102,108,210
+Table5,marital,102,108,210
+Table5,experience,102,108,210
+Table5,water_change,102,108,210
+Table5,cover,102,108,210
+Table5,environment,102,108,210
+Table5,knowledge,102,108,210

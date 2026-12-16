@@ -1,0 +1,26 @@
+model,variable,level,reference,cases,controls,cor,cl,cu,aor,al,au
+Table5,gender,Male,0,116,23,,,,1.28,0.71,2.31
+Table5,gender,Female,1,259,73,,,,,,
+Table5,location,City,0,333,91,,,,0.25,0.02,2.04
+Table5,location,Governorate,0,27,4,,,,0.48,0.04,5.21
+Table5,location,Village,1,15,1,,,,,,
+Table5,activity,No physical activity,0,123,13,,,,4.86,2.11,7.17
+Table5,activity,Moderate activity,0,214,63,,,,1.75,0.90,3.42
+Table5,activity,High-intensity activity,1,38,20,,,,,,
+Table5,food_source,Home cooked,0,29,7,,,,0.89,0.30,2.67
+Table5,food_source,Delivery Applications,0,128,46,,,,0.64,0.32,1.31
+Table5,food_source,Eat in restaurants,0,148,28,,,,1.34,0.64,2.79
+Table5,food_source,Meals subscriptions,1,70,15,,,,,,
+Table5,ads,Nothing in the last month,1,20,24,,,,,,
+Table5,ads,1–3 times in the last month,0,64,23,,,,1.78,0.85,2.49
+Table5,ads,1–3 times a week,0,98,21,,,,2.58,2.19,4.73
+Table5,ads,Daily or almost daily,0,193,28,,,,3.49,2.17,6.52
+Table5,likes,Nothing in the last month,1,251,45,,,,,,
+Table5,likes,1–3 times in the last month,0,75,37,,,,0.35,0.20,1.60
+Table5,likes,1–3 times a week,0,32,8,,,,0.72,0.28,1.97
+Table5,likes,Daily or almost daily,0,17,6,,,,0.52,0.18,1.52
+Table5,appetite,Always,0,44,6,,,,2.46,1.42,5.07
+Table5,appetite,Usually,0,85,19,,,,2.88,1.58,5.53
+Table5,appetite,Sometimes,0,155,37,,,,1.69,0.92,4.88
+Table5,appetite,Rarely,0,74,23,,,,1.16,0.39,1.49
+Table5,appetite,Never,1,17,11,,,,,,

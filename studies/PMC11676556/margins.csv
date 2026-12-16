@@ -1,0 +1,7 @@
+model,variable,cases,controls,n
+T6,sex,133,365,498
+T6,age,133,365,498
+T6,education,133,365,498
+T6,bmi,133,365,498
+T6,sitting,133,365,498
+T6,exercise,133,365,498

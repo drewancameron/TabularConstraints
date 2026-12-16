@@ -1,0 +1,309 @@
+gender,location,activity,food_source,ads,likes,appetite,cases,controls
+Male,City,No physical activity,Home cooked,1–3 times a week,1–3 times in the last month,Sometimes,1,0
+Male,City,No physical activity,Delivery Applications,Nothing in the last month,1–3 times in the last month,Usually,1,0
+Male,City,No physical activity,Delivery Applications,1–3 times in the last month,Nothing in the last month,Sometimes,1,0
+Male,City,No physical activity,Delivery Applications,1–3 times in the last month,1–3 times in the last month,Always,0,1
+Male,City,No physical activity,Delivery Applications,1–3 times in the last month,1–3 times in the last month,Rarely,0,1
+Male,City,No physical activity,Delivery Applications,1–3 times in the last month,1–3 times a week,Always,1,0
+Male,City,No physical activity,Delivery Applications,1–3 times a week,Nothing in the last month,Sometimes,1,0
+Male,City,No physical activity,Delivery Applications,Daily or almost daily,Nothing in the last month,Usually,1,0
+Male,City,No physical activity,Delivery Applications,Daily or almost daily,Nothing in the last month,Sometimes,2,1
+Male,City,No physical activity,Delivery Applications,Daily or almost daily,Nothing in the last month,Rarely,4,0
+Male,City,No physical activity,Delivery Applications,Daily or almost daily,1–3 times in the last month,Sometimes,1,0
+Male,City,No physical activity,Delivery Applications,Daily or almost daily,1–3 times a week,Sometimes,1,0
+Male,City,No physical activity,Eat in restaurants,Nothing in the last month,1–3 times in the last month,Usually,1,0
+Male,City,No physical activity,Eat in restaurants,1–3 times in the last month,Nothing in the last month,Sometimes,1,0
+Male,City,No physical activity,Eat in restaurants,1–3 times in the last month,1–3 times a week,Sometimes,1,0
+Male,City,No physical activity,Eat in restaurants,1–3 times a week,Nothing in the last month,Sometimes,1,0
+Male,City,No physical activity,Eat in restaurants,1–3 times a week,Nothing in the last month,Rarely,1,0
+Male,City,No physical activity,Eat in restaurants,1–3 times a week,1–3 times a week,Rarely,1,0
+Male,City,No physical activity,Eat in restaurants,1–3 times a week,Daily or almost daily,Sometimes,1,0
+Male,City,No physical activity,Eat in restaurants,Daily or almost daily,Nothing in the last month,Always,1,0
+Male,City,No physical activity,Eat in restaurants,Daily or almost daily,Nothing in the last month,Usually,3,0
+Male,City,No physical activity,Eat in restaurants,Daily or almost daily,Nothing in the last month,Sometimes,3,0
+Male,City,No physical activity,Eat in restaurants,Daily or almost daily,1–3 times in the last month,Always,1,0
+Male,City,No physical activity,Eat in restaurants,Daily or almost daily,1–3 times in the last month,Usually,3,0
+Male,City,No physical activity,Eat in restaurants,Daily or almost daily,1–3 times a week,Rarely,1,0
+Male,City,No physical activity,Meals subscriptions,1–3 times in the last month,Nothing in the last month,Rarely,0,1
+Male,City,No physical activity,Meals subscriptions,1–3 times in the last month,1–3 times in the last month,Never,0,1
+Male,City,No physical activity,Meals subscriptions,Daily or almost daily,Nothing in the last month,Usually,1,0
+Male,City,No physical activity,Meals subscriptions,Daily or almost daily,Nothing in the last month,Rarely,1,0
+Male,City,No physical activity,Meals subscriptions,Daily or almost daily,1–3 times a week,Sometimes,1,0
+Male,City,No physical activity,Meals subscriptions,Daily or almost daily,Daily or almost daily,Usually,1,0
+Male,City,Moderate activity,Home cooked,Nothing in the last month,1–3 times in the last month,Sometimes,1,0
+Male,City,Moderate activity,Home cooked,1–3 times in the last month,Nothing in the last month,Usually,1,0
+Male,City,Moderate activity,Home cooked,1–3 times in the last month,Nothing in the last month,Sometimes,0,1
+Male,City,Moderate activity,Home cooked,1–3 times a week,Nothing in the last month,Usually,1,0
+Male,City,Moderate activity,Home cooked,1–3 times a week,Nothing in the last month,Sometimes,1,0
+Male,City,Moderate activity,Home cooked,1–3 times a week,1–3 times in the last month,Usually,0,1
+Male,City,Moderate activity,Home cooked,Daily or almost daily,Nothing in the last month,Usually,1,0
+Male,City,Moderate activity,Home cooked,Daily or almost daily,Nothing in the last month,Sometimes,1,0
+Male,City,Moderate activity,Delivery Applications,Nothing in the last month,1–3 times in the last month,Usually,1,1
+Male,City,Moderate activity,Delivery Applications,1–3 times in the last month,Nothing in the last month,Usually,1,0
+Male,City,Moderate activity,Delivery Applications,1–3 times in the last month,Nothing in the last month,Sometimes,4,0
+Male,City,Moderate activity,Delivery Applications,1–3 times in the last month,1–3 times in the last month,Sometimes,2,0
+Male,City,Moderate activity,Delivery Applications,1–3 times in the last month,Daily or almost daily,Sometimes,1,0
+Male,City,Moderate activity,Delivery Applications,1–3 times a week,Nothing in the last month,Always,1,0
+Male,City,Moderate activity,Delivery Applications,1–3 times a week,Nothing in the last month,Sometimes,1,0
+Male,City,Moderate activity,Delivery Applications,1–3 times a week,1–3 times in the last month,Sometimes,1,1
+Male,City,Moderate activity,Delivery Applications,Daily or almost daily,Nothing in the last month,Always,1,0
+Male,City,Moderate activity,Delivery Applications,Daily or almost daily,Nothing in the last month,Sometimes,2,0
+Male,City,Moderate activity,Delivery Applications,Daily or almost daily,Nothing in the last month,Rarely,1,0
+Male,City,Moderate activity,Delivery Applications,Daily or almost daily,1–3 times a week,Rarely,1,0
+Male,City,Moderate activity,Eat in restaurants,1–3 times in the last month,Nothing in the last month,Always,1,0
+Male,City,Moderate activity,Eat in restaurants,1–3 times in the last month,Nothing in the last month,Usually,2,0
+Male,City,Moderate activity,Eat in restaurants,1–3 times in the last month,Nothing in the last month,Sometimes,0,1
+Male,City,Moderate activity,Eat in restaurants,1–3 times in the last month,Nothing in the last month,Rarely,1,1
+Male,City,Moderate activity,Eat in restaurants,1–3 times in the last month,1–3 times in the last month,Usually,1,0
+Male,City,Moderate activity,Eat in restaurants,1–3 times a week,Nothing in the last month,Always,1,0
+Male,City,Moderate activity,Eat in restaurants,1–3 times a week,Nothing in the last month,Sometimes,2,0
+Male,City,Moderate activity,Eat in restaurants,1–3 times a week,1–3 times in the last month,Usually,1,0
+Male,City,Moderate activity,Eat in restaurants,1–3 times a week,1–3 times in the last month,Sometimes,0,1
+Male,City,Moderate activity,Eat in restaurants,Daily or almost daily,Nothing in the last month,Sometimes,3,3
+Male,City,Moderate activity,Eat in restaurants,Daily or almost daily,Nothing in the last month,Rarely,1,0
+Male,City,Moderate activity,Eat in restaurants,Daily or almost daily,1–3 times in the last month,Always,2,0
+Male,City,Moderate activity,Eat in restaurants,Daily or almost daily,1–3 times in the last month,Usually,3,0
+Male,City,Moderate activity,Eat in restaurants,Daily or almost daily,1–3 times in the last month,Rarely,2,0
+Male,City,Moderate activity,Eat in restaurants,Daily or almost daily,Daily or almost daily,Rarely,0,1
+Male,City,Moderate activity,Meals subscriptions,Nothing in the last month,1–3 times in the last month,Sometimes,1,0
+Male,City,Moderate activity,Meals subscriptions,1–3 times in the last month,Nothing in the last month,Usually,1,0
+Male,City,Moderate activity,Meals subscriptions,1–3 times in the last month,Nothing in the last month,Sometimes,1,0
+Male,City,Moderate activity,Meals subscriptions,1–3 times a week,Nothing in the last month,Always,1,0
+Male,City,Moderate activity,Meals subscriptions,1–3 times a week,Nothing in the last month,Usually,1,0
+Male,City,Moderate activity,Meals subscriptions,1–3 times a week,Nothing in the last month,Sometimes,2,0
+Male,City,Moderate activity,Meals subscriptions,1–3 times a week,1–3 times in the last month,Sometimes,0,1
+Male,City,Moderate activity,Meals subscriptions,Daily or almost daily,Nothing in the last month,Usually,2,0
+Male,City,Moderate activity,Meals subscriptions,Daily or almost daily,Nothing in the last month,Sometimes,5,0
+Male,City,Moderate activity,Meals subscriptions,Daily or almost daily,Nothing in the last month,Rarely,1,0
+Male,City,Moderate activity,Meals subscriptions,Daily or almost daily,1–3 times in the last month,Sometimes,1,0
+Male,City,Moderate activity,Meals subscriptions,Daily or almost daily,Daily or almost daily,Always,0,1
+Male,City,Moderate activity,Meals subscriptions,Daily or almost daily,Daily or almost daily,Sometimes,1,0
+Male,City,High-intensity activity,Delivery Applications,Nothing in the last month,Nothing in the last month,Usually,0,1
+Male,City,High-intensity activity,Delivery Applications,Nothing in the last month,1–3 times in the last month,Usually,0,1
+Male,City,High-intensity activity,Delivery Applications,1–3 times in the last month,1–3 times a week,Rarely,1,0
+Male,City,High-intensity activity,Delivery Applications,1–3 times a week,Nothing in the last month,Never,0,1
+Male,City,High-intensity activity,Delivery Applications,Daily or almost daily,Nothing in the last month,Sometimes,2,0
+Male,City,High-intensity activity,Eat in restaurants,1–3 times in the last month,Nothing in the last month,Usually,1,0
+Male,City,High-intensity activity,Eat in restaurants,1–3 times a week,Nothing in the last month,Always,2,0
+Male,City,High-intensity activity,Eat in restaurants,1–3 times a week,Nothing in the last month,Usually,1,0
+Male,City,High-intensity activity,Eat in restaurants,1–3 times a week,Nothing in the last month,Sometimes,0,1
+Male,City,High-intensity activity,Eat in restaurants,Daily or almost daily,Nothing in the last month,Rarely,2,0
+Male,City,High-intensity activity,Eat in restaurants,Daily or almost daily,Daily or almost daily,Rarely,1,0
+Male,City,High-intensity activity,Meals subscriptions,Daily or almost daily,Nothing in the last month,Rarely,1,0
+Male,City,High-intensity activity,Meals subscriptions,Daily or almost daily,Daily or almost daily,Sometimes,0,1
+Male,Governorate,No physical activity,Delivery Applications,1–3 times a week,Nothing in the last month,Sometimes,1,0
+Male,Governorate,No physical activity,Eat in restaurants,Daily or almost daily,1–3 times in the last month,Sometimes,1,0
+Male,Governorate,Moderate activity,Delivery Applications,1–3 times a week,1–3 times a week,Sometimes,1,0
+Male,Governorate,Moderate activity,Eat in restaurants,Daily or almost daily,Nothing in the last month,Sometimes,1,0
+Male,Governorate,Moderate activity,Eat in restaurants,Daily or almost daily,Nothing in the last month,Rarely,1,0
+Male,Governorate,Moderate activity,Meals subscriptions,Daily or almost daily,Nothing in the last month,Sometimes,1,0
+Male,Governorate,High-intensity activity,Eat in restaurants,Daily or almost daily,1–3 times in the last month,Never,1,0
+Male,Village,No physical activity,Eat in restaurants,Daily or almost daily,1–3 times in the last month,Sometimes,1,0
+Female,City,No physical activity,Home cooked,1–3 times a week,Nothing in the last month,Usually,2,0
+Female,City,No physical activity,Home cooked,Daily or almost daily,Nothing in the last month,Usually,1,0
+Female,City,No physical activity,Home cooked,Daily or almost daily,Nothing in the last month,Sometimes,2,1
+Female,City,No physical activity,Home cooked,Daily or almost daily,Nothing in the last month,Never,1,0
+Female,City,No physical activity,Home cooked,Daily or almost daily,Daily or almost daily,Rarely,1,0
+Female,City,No physical activity,Delivery Applications,Nothing in the last month,Nothing in the last month,Sometimes,1,0
+Female,City,No physical activity,Delivery Applications,Nothing in the last month,1–3 times in the last month,Usually,1,0
+Female,City,No physical activity,Delivery Applications,1–3 times in the last month,Nothing in the last month,Always,1,0
+Female,City,No physical activity,Delivery Applications,1–3 times in the last month,Nothing in the last month,Usually,1,0
+Female,City,No physical activity,Delivery Applications,1–3 times in the last month,Nothing in the last month,Rarely,1,0
+Female,City,No physical activity,Delivery Applications,1–3 times in the last month,1–3 times in the last month,Usually,1,0
+Female,City,No physical activity,Delivery Applications,1–3 times in the last month,1–3 times in the last month,Sometimes,1,0
+Female,City,No physical activity,Delivery Applications,1–3 times in the last month,1–3 times a week,Rarely,0,1
+Female,City,No physical activity,Delivery Applications,1–3 times in the last month,Daily or almost daily,Always,1,0
+Female,City,No physical activity,Delivery Applications,1–3 times a week,Nothing in the last month,Always,2,0
+Female,City,No physical activity,Delivery Applications,1–3 times a week,Nothing in the last month,Sometimes,2,1
+Female,City,No physical activity,Delivery Applications,1–3 times a week,1–3 times in the last month,Always,1,0
+Female,City,No physical activity,Delivery Applications,1–3 times a week,1–3 times in the last month,Sometimes,0,1
+Female,City,No physical activity,Delivery Applications,1–3 times a week,1–3 times a week,Sometimes,1,0
+Female,City,No physical activity,Delivery Applications,1–3 times a week,Daily or almost daily,Rarely,1,0
+Female,City,No physical activity,Delivery Applications,Daily or almost daily,Nothing in the last month,Always,2,0
+Female,City,No physical activity,Delivery Applications,Daily or almost daily,Nothing in the last month,Sometimes,6,0
+Female,City,No physical activity,Delivery Applications,Daily or almost daily,1–3 times in the last month,Always,1,0
+Female,City,No physical activity,Delivery Applications,Daily or almost daily,1–3 times in the last month,Usually,2,0
+Female,City,No physical activity,Delivery Applications,Daily or almost daily,1–3 times in the last month,Sometimes,1,0
+Female,City,No physical activity,Delivery Applications,Daily or almost daily,1–3 times a week,Always,1,0
+Female,City,No physical activity,Delivery Applications,Daily or almost daily,1–3 times a week,Usually,1,0
+Female,City,No physical activity,Delivery Applications,Daily or almost daily,Daily or almost daily,Rarely,0,1
+Female,City,No physical activity,Eat in restaurants,Nothing in the last month,1–3 times a week,Rarely,1,0
+Female,City,No physical activity,Eat in restaurants,1–3 times in the last month,Nothing in the last month,Sometimes,1,0
+Female,City,No physical activity,Eat in restaurants,1–3 times in the last month,Nothing in the last month,Rarely,1,0
+Female,City,No physical activity,Eat in restaurants,1–3 times in the last month,1–3 times in the last month,Usually,0,1
+Female,City,No physical activity,Eat in restaurants,1–3 times in the last month,1–3 times in the last month,Sometimes,1,0
+Female,City,No physical activity,Eat in restaurants,1–3 times a week,Nothing in the last month,Usually,1,0
+Female,City,No physical activity,Eat in restaurants,1–3 times a week,Nothing in the last month,Sometimes,2,0
+Female,City,No physical activity,Eat in restaurants,1–3 times a week,Nothing in the last month,Rarely,1,0
+Female,City,No physical activity,Eat in restaurants,1–3 times a week,1–3 times a week,Usually,1,0
+Female,City,No physical activity,Eat in restaurants,1–3 times a week,1–3 times a week,Sometimes,1,0
+Female,City,No physical activity,Eat in restaurants,Daily or almost daily,Nothing in the last month,Sometimes,5,0
+Female,City,No physical activity,Eat in restaurants,Daily or almost daily,Nothing in the last month,Rarely,4,0
+Female,City,No physical activity,Eat in restaurants,Daily or almost daily,1–3 times in the last month,Always,1,0
+Female,City,No physical activity,Eat in restaurants,Daily or almost daily,1–3 times in the last month,Sometimes,0,1
+Female,City,No physical activity,Eat in restaurants,Daily or almost daily,1–3 times in the last month,Rarely,0,1
+Female,City,No physical activity,Eat in restaurants,Daily or almost daily,1–3 times a week,Sometimes,1,0
+Female,City,No physical activity,Eat in restaurants,Daily or almost daily,1–3 times a week,Never,1,0
+Female,City,No physical activity,Eat in restaurants,Daily or almost daily,Daily or almost daily,Sometimes,1,0
+Female,City,No physical activity,Meals subscriptions,Nothing in the last month,1–3 times in the last month,Sometimes,1,0
+Female,City,No physical activity,Meals subscriptions,1–3 times a week,Nothing in the last month,Sometimes,3,0
+Female,City,No physical activity,Meals subscriptions,Daily or almost daily,Nothing in the last month,Sometimes,1,0
+Female,City,No physical activity,Meals subscriptions,Daily or almost daily,Nothing in the last month,Rarely,3,0
+Female,City,No physical activity,Meals subscriptions,Daily or almost daily,Nothing in the last month,Never,1,0
+Female,City,No physical activity,Meals subscriptions,Daily or almost daily,1–3 times in the last month,Usually,2,0
+Female,City,No physical activity,Meals subscriptions,Daily or almost daily,1–3 times in the last month,Rarely,1,0
+Female,City,Moderate activity,Home cooked,Nothing in the last month,1–3 times in the last month,Usually,0,1
+Female,City,Moderate activity,Home cooked,1–3 times a week,Nothing in the last month,Always,1,1
+Female,City,Moderate activity,Home cooked,1–3 times a week,1–3 times in the last month,Sometimes,1,0
+Female,City,Moderate activity,Home cooked,Daily or almost daily,Nothing in the last month,Sometimes,1,0
+Female,City,Moderate activity,Home cooked,Daily or almost daily,Nothing in the last month,Rarely,2,0
+Female,City,Moderate activity,Home cooked,Daily or almost daily,Daily or almost daily,Sometimes,1,0
+Female,City,Moderate activity,Delivery Applications,Nothing in the last month,Nothing in the last month,Sometimes,0,2
+Female,City,Moderate activity,Delivery Applications,Nothing in the last month,Nothing in the last month,Rarely,2,0
+Female,City,Moderate activity,Delivery Applications,Nothing in the last month,1–3 times in the last month,Sometimes,2,1
+Female,City,Moderate activity,Delivery Applications,Nothing in the last month,1–3 times in the last month,Rarely,0,1
+Female,City,Moderate activity,Delivery Applications,Nothing in the last month,1–3 times in the last month,Never,0,1
+Female,City,Moderate activity,Delivery Applications,Nothing in the last month,1–3 times a week,Usually,0,1
+Female,City,Moderate activity,Delivery Applications,1–3 times in the last month,Nothing in the last month,Usually,1,1
+Female,City,Moderate activity,Delivery Applications,1–3 times in the last month,Nothing in the last month,Sometimes,5,2
+Female,City,Moderate activity,Delivery Applications,1–3 times in the last month,Nothing in the last month,Rarely,3,1
+Female,City,Moderate activity,Delivery Applications,1–3 times in the last month,Nothing in the last month,Never,1,1
+Female,City,Moderate activity,Delivery Applications,1–3 times in the last month,1–3 times in the last month,Usually,2,2
+Female,City,Moderate activity,Delivery Applications,1–3 times in the last month,1–3 times in the last month,Rarely,0,1
+Female,City,Moderate activity,Delivery Applications,1–3 times in the last month,1–3 times a week,Usually,0,1
+Female,City,Moderate activity,Delivery Applications,1–3 times a week,Nothing in the last month,Always,1,0
+Female,City,Moderate activity,Delivery Applications,1–3 times a week,Nothing in the last month,Usually,1,1
+Female,City,Moderate activity,Delivery Applications,1–3 times a week,Nothing in the last month,Sometimes,3,0
+Female,City,Moderate activity,Delivery Applications,1–3 times a week,Nothing in the last month,Rarely,2,0
+Female,City,Moderate activity,Delivery Applications,1–3 times a week,1–3 times in the last month,Usually,1,1
+Female,City,Moderate activity,Delivery Applications,1–3 times a week,1–3 times a week,Rarely,0,1
+Female,City,Moderate activity,Delivery Applications,Daily or almost daily,Nothing in the last month,Always,2,0
+Female,City,Moderate activity,Delivery Applications,Daily or almost daily,Nothing in the last month,Usually,3,2
+Female,City,Moderate activity,Delivery Applications,Daily or almost daily,Nothing in the last month,Sometimes,8,3
+Female,City,Moderate activity,Delivery Applications,Daily or almost daily,Nothing in the last month,Rarely,3,1
+Female,City,Moderate activity,Delivery Applications,Daily or almost daily,Nothing in the last month,Never,1,0
+Female,City,Moderate activity,Delivery Applications,Daily or almost daily,1–3 times in the last month,Sometimes,1,0
+Female,City,Moderate activity,Delivery Applications,Daily or almost daily,1–3 times a week,Always,1,0
+Female,City,Moderate activity,Delivery Applications,Daily or almost daily,1–3 times a week,Usually,3,0
+Female,City,Moderate activity,Delivery Applications,Daily or almost daily,1–3 times a week,Sometimes,1,1
+Female,City,Moderate activity,Eat in restaurants,Nothing in the last month,Nothing in the last month,Never,1,0
+Female,City,Moderate activity,Eat in restaurants,Nothing in the last month,1–3 times in the last month,Rarely,0,1
+Female,City,Moderate activity,Eat in restaurants,Nothing in the last month,1–3 times in the last month,Never,1,2
+Female,City,Moderate activity,Eat in restaurants,Nothing in the last month,1–3 times a week,Never,1,0
+Female,City,Moderate activity,Eat in restaurants,1–3 times in the last month,Nothing in the last month,Sometimes,4,0
+Female,City,Moderate activity,Eat in restaurants,1–3 times in the last month,Nothing in the last month,Rarely,1,0
+Female,City,Moderate activity,Eat in restaurants,1–3 times in the last month,1–3 times in the last month,Usually,1,0
+Female,City,Moderate activity,Eat in restaurants,1–3 times in the last month,1–3 times in the last month,Sometimes,1,1
+Female,City,Moderate activity,Eat in restaurants,1–3 times in the last month,Daily or almost daily,Sometimes,1,0
+Female,City,Moderate activity,Eat in restaurants,1–3 times in the last month,Daily or almost daily,Never,0,1
+Female,City,Moderate activity,Eat in restaurants,1–3 times a week,Nothing in the last month,Always,2,0
+Female,City,Moderate activity,Eat in restaurants,1–3 times a week,Nothing in the last month,Usually,1,0
+Female,City,Moderate activity,Eat in restaurants,1–3 times a week,Nothing in the last month,Sometimes,8,0
+Female,City,Moderate activity,Eat in restaurants,1–3 times a week,Nothing in the last month,Rarely,1,0
+Female,City,Moderate activity,Eat in restaurants,1–3 times a week,Nothing in the last month,Never,1,0
+Female,City,Moderate activity,Eat in restaurants,1–3 times a week,1–3 times in the last month,Always,1,1
+Female,City,Moderate activity,Eat in restaurants,1–3 times a week,1–3 times in the last month,Usually,2,0
+Female,City,Moderate activity,Eat in restaurants,1–3 times a week,1–3 times in the last month,Sometimes,1,0
+Female,City,Moderate activity,Eat in restaurants,1–3 times a week,1–3 times in the last month,Rarely,0,1
+Female,City,Moderate activity,Eat in restaurants,Daily or almost daily,Nothing in the last month,Always,3,0
+Female,City,Moderate activity,Eat in restaurants,Daily or almost daily,Nothing in the last month,Usually,3,0
+Female,City,Moderate activity,Eat in restaurants,Daily or almost daily,Nothing in the last month,Sometimes,4,0
+Female,City,Moderate activity,Eat in restaurants,Daily or almost daily,Nothing in the last month,Rarely,7,1
+Female,City,Moderate activity,Eat in restaurants,Daily or almost daily,1–3 times in the last month,Usually,2,0
+Female,City,Moderate activity,Eat in restaurants,Daily or almost daily,1–3 times in the last month,Sometimes,2,0
+Female,City,Moderate activity,Eat in restaurants,Daily or almost daily,1–3 times in the last month,Rarely,1,1
+Female,City,Moderate activity,Eat in restaurants,Daily or almost daily,1–3 times a week,Always,0,1
+Female,City,Moderate activity,Eat in restaurants,Daily or almost daily,1–3 times a week,Sometimes,1,0
+Female,City,Moderate activity,Eat in restaurants,Daily or almost daily,Daily or almost daily,Sometimes,1,0
+Female,City,Moderate activity,Meals subscriptions,Nothing in the last month,Nothing in the last month,Sometimes,0,1
+Female,City,Moderate activity,Meals subscriptions,Nothing in the last month,1–3 times in the last month,Rarely,1,0
+Female,City,Moderate activity,Meals subscriptions,Nothing in the last month,1–3 times in the last month,Never,1,0
+Female,City,Moderate activity,Meals subscriptions,1–3 times in the last month,Nothing in the last month,Always,1,0
+Female,City,Moderate activity,Meals subscriptions,1–3 times in the last month,Nothing in the last month,Rarely,1,0
+Female,City,Moderate activity,Meals subscriptions,1–3 times in the last month,1–3 times in the last month,Sometimes,0,1
+Female,City,Moderate activity,Meals subscriptions,1–3 times in the last month,Daily or almost daily,Usually,1,0
+Female,City,Moderate activity,Meals subscriptions,1–3 times a week,Nothing in the last month,Always,1,1
+Female,City,Moderate activity,Meals subscriptions,1–3 times a week,Nothing in the last month,Usually,3,1
+Female,City,Moderate activity,Meals subscriptions,1–3 times a week,Nothing in the last month,Sometimes,1,0
+Female,City,Moderate activity,Meals subscriptions,1–3 times a week,Nothing in the last month,Rarely,1,1
+Female,City,Moderate activity,Meals subscriptions,1–3 times a week,1–3 times in the last month,Rarely,1,0
+Female,City,Moderate activity,Meals subscriptions,Daily or almost daily,Nothing in the last month,Always,1,0
+Female,City,Moderate activity,Meals subscriptions,Daily or almost daily,Nothing in the last month,Usually,2,0
+Female,City,Moderate activity,Meals subscriptions,Daily or almost daily,Nothing in the last month,Sometimes,6,1
+Female,City,Moderate activity,Meals subscriptions,Daily or almost daily,Nothing in the last month,Rarely,0,1
+Female,City,Moderate activity,Meals subscriptions,Daily or almost daily,Nothing in the last month,Never,1,0
+Female,City,Moderate activity,Meals subscriptions,Daily or almost daily,1–3 times in the last month,Usually,2,0
+Female,City,Moderate activity,Meals subscriptions,Daily or almost daily,1–3 times in the last month,Rarely,0,1
+Female,City,Moderate activity,Meals subscriptions,Daily or almost daily,1–3 times a week,Usually,1,0
+Female,City,High-intensity activity,Home cooked,Nothing in the last month,Daily or almost daily,Sometimes,0,1
+Female,City,High-intensity activity,Home cooked,1–3 times in the last month,1–3 times in the last month,Usually,1,0
+Female,City,High-intensity activity,Home cooked,1–3 times a week,Nothing in the last month,Usually,1,0
+Female,City,High-intensity activity,Home cooked,1–3 times a week,Nothing in the last month,Sometimes,1,0
+Female,City,High-intensity activity,Home cooked,1–3 times a week,Daily or almost daily,Usually,1,0
+Female,City,High-intensity activity,Home cooked,Daily or almost daily,Nothing in the last month,Sometimes,0,1
+Female,City,High-intensity activity,Home cooked,Daily or almost daily,1–3 times a week,Usually,1,0
+Female,City,High-intensity activity,Delivery Applications,Nothing in the last month,Nothing in the last month,Usually,1,0
+Female,City,High-intensity activity,Delivery Applications,Nothing in the last month,Nothing in the last month,Sometimes,0,1
+Female,City,High-intensity activity,Delivery Applications,Nothing in the last month,1–3 times in the last month,Usually,0,2
+Female,City,High-intensity activity,Delivery Applications,Nothing in the last month,1–3 times in the last month,Sometimes,0,1
+Female,City,High-intensity activity,Delivery Applications,Nothing in the last month,1–3 times a week,Never,0,1
+Female,City,High-intensity activity,Delivery Applications,1–3 times in the last month,Nothing in the last month,Usually,0,1
+Female,City,High-intensity activity,Delivery Applications,1–3 times a week,Nothing in the last month,Usually,1,0
+Female,City,High-intensity activity,Delivery Applications,1–3 times a week,Nothing in the last month,Sometimes,0,1
+Female,City,High-intensity activity,Delivery Applications,1–3 times a week,1–3 times a week,Rarely,1,0
+Female,City,High-intensity activity,Delivery Applications,Daily or almost daily,Nothing in the last month,Always,1,0
+Female,City,High-intensity activity,Delivery Applications,Daily or almost daily,Nothing in the last month,Never,1,0
+Female,City,High-intensity activity,Eat in restaurants,Nothing in the last month,1–3 times in the last month,Rarely,0,1
+Female,City,High-intensity activity,Eat in restaurants,Nothing in the last month,1–3 times in the last month,Never,0,1
+Female,City,High-intensity activity,Eat in restaurants,1–3 times in the last month,Nothing in the last month,Sometimes,3,0
+Female,City,High-intensity activity,Eat in restaurants,1–3 times in the last month,Nothing in the last month,Rarely,1,0
+Female,City,High-intensity activity,Eat in restaurants,1–3 times in the last month,Nothing in the last month,Never,0,1
+Female,City,High-intensity activity,Eat in restaurants,1–3 times a week,Nothing in the last month,Always,1,0
+Female,City,High-intensity activity,Eat in restaurants,1–3 times a week,Nothing in the last month,Usually,1,0
+Female,City,High-intensity activity,Eat in restaurants,1–3 times a week,Nothing in the last month,Sometimes,1,1
+Female,City,High-intensity activity,Eat in restaurants,1–3 times a week,1–3 times in the last month,Sometimes,0,1
+Female,City,High-intensity activity,Eat in restaurants,1–3 times a week,1–3 times a week,Always,1,0
+Female,City,High-intensity activity,Eat in restaurants,Daily or almost daily,Nothing in the last month,Always,1,0
+Female,City,High-intensity activity,Eat in restaurants,Daily or almost daily,Nothing in the last month,Sometimes,1,0
+Female,City,High-intensity activity,Meals subscriptions,1–3 times a week,1–3 times in the last month,Usually,1,0
+Female,City,High-intensity activity,Meals subscriptions,1–3 times a week,1–3 times a week,Rarely,0,1
+Female,City,High-intensity activity,Meals subscriptions,1–3 times a week,Daily or almost daily,Rarely,1,0
+Female,City,High-intensity activity,Meals subscriptions,Daily or almost daily,Nothing in the last month,Sometimes,1,0
+Female,City,High-intensity activity,Meals subscriptions,Daily or almost daily,Daily or almost daily,Sometimes,1,0
+Female,Governorate,No physical activity,Delivery Applications,1–3 times in the last month,Nothing in the last month,Sometimes,1,0
+Female,Governorate,No physical activity,Delivery Applications,1–3 times in the last month,Nothing in the last month,Rarely,1,0
+Female,Governorate,No physical activity,Delivery Applications,1–3 times a week,1–3 times a week,Usually,1,0
+Female,Governorate,No physical activity,Eat in restaurants,Daily or almost daily,1–3 times a week,Rarely,1,0
+Female,Governorate,No physical activity,Meals subscriptions,1–3 times a week,Nothing in the last month,Sometimes,1,0
+Female,Governorate,No physical activity,Meals subscriptions,1–3 times a week,1–3 times in the last month,Always,1,0
+Female,Governorate,No physical activity,Meals subscriptions,1–3 times a week,1–3 times a week,Sometimes,1,0
+Female,Governorate,No physical activity,Meals subscriptions,Daily or almost daily,1–3 times in the last month,Always,1,0
+Female,Governorate,Moderate activity,Home cooked,1–3 times a week,Nothing in the last month,Rarely,1,0
+Female,Governorate,Moderate activity,Delivery Applications,Nothing in the last month,Nothing in the last month,Sometimes,0,1
+Female,Governorate,Moderate activity,Delivery Applications,Nothing in the last month,1–3 times in the last month,Never,0,1
+Female,Governorate,Moderate activity,Delivery Applications,1–3 times a week,Nothing in the last month,Rarely,1,0
+Female,Governorate,Moderate activity,Eat in restaurants,Nothing in the last month,Daily or almost daily,Sometimes,1,0
+Female,Governorate,Moderate activity,Eat in restaurants,1–3 times in the last month,1–3 times a week,Rarely,1,0
+Female,Governorate,Moderate activity,Eat in restaurants,1–3 times a week,1–3 times in the last month,Rarely,1,0
+Female,Governorate,Moderate activity,Eat in restaurants,Daily or almost daily,Nothing in the last month,Usually,2,0
+Female,Governorate,Moderate activity,Eat in restaurants,Daily or almost daily,Nothing in the last month,Sometimes,1,0
+Female,Governorate,Moderate activity,Eat in restaurants,Daily or almost daily,Nothing in the last month,Rarely,0,1
+Female,Governorate,Moderate activity,Eat in restaurants,Daily or almost daily,1–3 times in the last month,Usually,1,0
+Female,Governorate,Moderate activity,Eat in restaurants,Daily or almost daily,1–3 times in the last month,Sometimes,1,0
+Female,Governorate,Moderate activity,Meals subscriptions,Daily or almost daily,Nothing in the last month,Always,1,0
+Female,Governorate,Moderate activity,Meals subscriptions,Daily or almost daily,Nothing in the last month,Rarely,0,1
+Female,Governorate,Moderate activity,Meals subscriptions,Daily or almost daily,1–3 times in the last month,Sometimes,1,0
+Female,Village,No physical activity,Delivery Applications,1–3 times in the last month,Nothing in the last month,Rarely,1,0
+Female,Village,No physical activity,Delivery Applications,1–3 times a week,Nothing in the last month,Sometimes,1,0
+Female,Village,No physical activity,Delivery Applications,Daily or almost daily,Nothing in the last month,Rarely,1,0
+Female,Village,No physical activity,Delivery Applications,Daily or almost daily,1–3 times in the last month,Never,1,0
+Female,Village,Moderate activity,Home cooked,1–3 times a week,Nothing in the last month,Never,1,0
+Female,Village,Moderate activity,Home cooked,Daily or almost daily,Nothing in the last month,Sometimes,1,0
+Female,Village,Moderate activity,Delivery Applications,1–3 times in the last month,Nothing in the last month,Rarely,1,0
+Female,Village,Moderate activity,Delivery Applications,Daily or almost daily,Nothing in the last month,Never,2,0
+Female,Village,Moderate activity,Eat in restaurants,1–3 times a week,Nothing in the last month,Sometimes,1,0
+Female,Village,Moderate activity,Eat in restaurants,Daily or almost daily,Nothing in the last month,Usually,1,0
+Female,Village,Moderate activity,Eat in restaurants,Daily or almost daily,Nothing in the last month,Sometimes,0,1
+Female,Village,Moderate activity,Eat in restaurants,Daily or almost daily,1–3 times in the last month,Usually,1,0
+Female,Village,High-intensity activity,Home cooked,Daily or almost daily,Nothing in the last month,Rarely,1,0
+Female,Village,High-intensity activity,Delivery Applications,1–3 times a week,Nothing in the last month,Always,1,0

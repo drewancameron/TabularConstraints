@@ -1,0 +1,20 @@
+tolerance,scenario,last_constraint_added,pairs_N_at_most_552,pairs_N_552
+0.005,all,age SE necessary condition,13318,225
+0.005,omit_partner,age SE necessary condition,13318,225
+0.02,all,age SE necessary condition,18748,253
+0.02,omit_partner,age SE necessary condition,18748,253
+0.005,all,Support from partner,14,0
+0.02,all,Support from partner,708,8
+0.005,all,Birth assistant,0,0
+0.005,omit_partner,Birth assistant,2,2
+0.02,all,Birth assistant,0,0
+0.02,omit_partner,Birth assistant,26,2
+0.005,omit_partner,Support from parents-in-law,0,0
+0.02,omit_partner,Support from parents-in-law,10,0
+0.02,omit_partner,Age group (years),6,0
+0.02,omit_partner,Marital status,2,0
+0.02,omit_partner,Education,2,0
+0.02,omit_partner,Type of family,2,0
+0.02,omit_partner,Monthly household income (MMK),2,0
+0.02,omit_partner,Income for household living,2,0
+0.02,omit_partner,Planned pregnancy,0,0

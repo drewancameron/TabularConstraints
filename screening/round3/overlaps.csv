@@ -1,0 +1,5 @@
+source,round3_pmcids,earlier_pmcids,scope
+Tigray displaced households,PMC11133275 PMC10763281,,"Both studies sampled community-hosted displaced household heads during 6–30 August 2021. Different outcomes, sample sizes and protocol numbers. Possible overlap among two direct assignments."
+US NHANES,PMC10990184 PMC11221044 PMC10963332 PMC10978608 PMC11165181 PMC11549888,PMC10962029 PMC11588666 PMC11264029 PMC11442324 PMC10916236 PMC11541856 PMC11015667,"Several public survey cycles overlap. Within this batch periods are 2005–18, 2005–18, 2011–12, 2017–18, 2001–14 and 2001–06 respectively. Age restrictions, analyte subsamples and outcomes differ. Check exact cycles before pooling."
+Sub-Saharan Africa DHS,PMC10796995 PMC11089015,PMC11290212 PMC11525980 PMC11149264,"Both new papers pool 29 countries, one during 2010–21 and one during 2010–20. Compare country, wave and sampling unit with each other and earlier regional surveys before aggregation."
+India National Family Health Survey,PMC11568795,PMC11417156,"Both include NFHS-5 but use different subgroups. The new paper also includes NFHS-4."

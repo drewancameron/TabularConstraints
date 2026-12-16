@@ -1,0 +1,8 @@
+model,variable,cases,controls,n
+T2,sex,1717,29027,30744
+T2,marital,1717,29027,30744
+T2,education,1717,29027,30744
+T2,route,1717,29027,30744
+T2,residence,1717,29027,30744
+T2,history,1717,29027,30744
+T2,institution,1717,29027,30744

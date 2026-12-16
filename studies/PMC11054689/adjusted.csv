@@ -1,0 +1,19 @@
+model,variable,level,reference,aor,al,au,min_se,printed_min_or,printed_max_or,printed,wider_min_or,wider_max_or,wider
+Table5,gender,Male,Female,1.28,0.71,2.31,0.2639291278407,1.275,1.285,open,1.26,1.3,open
+Table5,location,City,Village,0.25,0.02,2.04,1.039547344116,0.245,0.2261083810919,wald_symmetry,0.2375,0.2269361143582,wald_symmetry
+Table5,location,Governorate,Village,0.48,0.04,5.21,1.163487732511,0.475,0.4844326578587,open,0.46,0.4851288488639,open
+Table5,activity,No physical activity,High-intensity activity,4.86,2.11,7.17,0.4017075400059,4.855,3.265034897119,wald_symmetry,4.84,3.271860754047,wald_symmetry
+Table5,activity,Moderate activity,High-intensity activity,1.75,0.90,3.42,0.3112261276676,1.748263424087,1.755,open,1.73,1.77,open
+Table5,food_source,Home cooked,Meals subscriptions,0.89,0.30,2.67,0.5082246377639,0.8866651002492,0.895,open,0.87,0.91,open
+Table5,food_source,Delivery Applications,Meals subscriptions,0.64,0.32,1.31,0.3324214364134,0.6411513081949,0.645,open,0.6262267959773,0.66,open
+Table5,food_source,Eat in restaurants,Meals subscriptions,1.34,0.64,2.79,0.351316699608,1.335,1.342674569656,open,1.32,1.36,open
+Table5,ads,1–3 times in the last month,Nothing in the last month,1.78,0.85,2.49,0.3882910345813,1.808717067865,1.165619011097,wald_symmetry,1.776609664294,1.172626740623,wald_symmetry
+Table5,ads,1–3 times a week,Nothing in the last month,2.58,2.19,4.73,0.386639102935,4.661860164015,2.219280423694,wald_symmetry,4.629856547329,2.226310879102,wald_symmetry
+Table5,ads,Daily or almost daily,Nothing in the last month,3.49,2.17,6.52,0.3640910593948,4.419496276318,3.196433284874,wald_symmetry,4.388876209739,3.203781407368,wald_symmetry
+Table5,likes,1–3 times in the last month,Nothing in the last month,0.35,0.20,1.60,0.2580051284909,0.5576961538329,0.355,wald_symmetry,0.5479051012721,0.3675,wald_symmetry
+Table5,likes,1–3 times a week,Nothing in the last month,0.72,0.28,1.97,0.4271490207963,0.7351020337341,0.725,wald_symmetry,0.7202083032012,0.74,open
+Table5,likes,Daily or almost daily,Nothing in the last month,0.52,0.18,1.52,0.5016936137182,0.515,0.525,open,0.506458290484,0.5394997683039,open
+Table5,appetite,Always,Never,2.46,1.42,5.07,0.5823457389857,4.430472360644,1.62084861736,wald_symmetry,4.383506222545,1.625639302928,wald_symmetry
+Table5,appetite,Usually,Never,2.88,1.58,5.53,0.4627406456651,3.900911609957,2.234766093584,wald_symmetry,3.863760070815,2.24082237026,wald_symmetry
+Table5,appetite,Sometimes,Never,1.69,0.92,4.88,0.428031844903,2.117202806431,1.695,wald_symmetry,2.091411006952,1.71,wald_symmetry
+Table5,appetite,Rarely,Never,1.16,0.39,1.49,0.4546695445089,1.155,0.6132333631098,wald_symmetry,1.14,0.6193862062179,wald_symmetry

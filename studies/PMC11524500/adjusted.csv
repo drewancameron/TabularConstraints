@@ -1,0 +1,5 @@
+model,variable,level,reference,aor,al,au,min_se,printed_min_or,printed_max_or,printed,wider_min_or,wider_max_or,wider
+S1M4,severe,yes,no,1.70,0.40,7.15,,1.695,1.702285228744,open,1.68,1.72,open
+S1M4,nonsevere,yes,no,1.58,0.63,3.95,,1.575,1.584747613975,open,1.56,1.6,open
+S1M4,prescription,yes,no,1.86,0.91,3.80,,1.855,1.865,open,1.84,1.88,open
+S1M4,laboratory,yes,no,1.14,0.47,2.75,,1.135,1.143951484985,open,1.12,1.16,open

@@ -1,0 +1,5 @@
+variable,level,reference,crude,crude_lower,crude_upper,adjusted,adjusted_lower,adjusted_upper
+vax,yes,no,0.32,0.29,0.35,0.15,0.13,0.17
+bmi,above30,below25,4.41,3.76,5.18,6.14,5.06,7.45
+smoke,current,former,1.15,0.97,1.36,1.18,0.95,1.48
+income,below70,above70,1.80,1.62,2.00,7.48,6.45,8.68

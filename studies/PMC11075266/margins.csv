@@ -1,0 +1,12 @@
+model,variable,cases,controls,n
+prenatal,residence,109,220,329
+prenatal,income,109,220,329
+prenatal,gravidity,109,129,238
+prenatal,contraception,109,220,329
+prenatal,intention,110,220,330
+prenatal,trimester,109,220,329
+prenatal,substance,109,220,329
+prenatal,violence,109,220,329
+prenatal,previous,109,220,329
+prenatal,support,109,220,329
+prenatal,satisfaction,109,220,329

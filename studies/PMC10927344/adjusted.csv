@@ -1,0 +1,10 @@
+model,variable,level,reference,aor,al,au,min_se,printed_min_or,printed_max_or,printed,wider_min_or,wider_max_or,wider
+ida,Sex,Male,Female,1.61,1.03,2.53,0.216280226247,1.60876505432,1.615,open,1.592199736214,1.63,open
+ida,Current diarrhoea episode,Yes,No,1.71,1.03,2.82,0.2447598260524,1.705,1.709934209261,open,1.69,1.726846837447,open
+ida,Acceptable meal frequency,No,Yes,1.78,1.14,2.77,0.2147803674089,1.775,1.782519284608,open,1.76,1.798999722068,open
+ida,Vegetables,Never,>5 times,2.47,1.35,4.52,0.2826370834307,2.465,2.475,open,2.45,2.49,open
+ida,Vegetables,Once,>5 times,1.41,0.80,2.47,0.2706214951875,1.405,1.411515143383,open,1.39,1.428915672809,open
+ida,Vegetables,2-5 times,>5 times,1.15,0.52,2.55,0.3870278455465,1.145,1.155,open,1.13,1.17,open
+ida,Fruits,Never,>5 times,1.10,0.57,2.14,0.310418945097,1.098305513052,1.105,open,1.08,1.12,open
+ida,Fruits,Once,>5 times,1.97,1.11,3.52,0.2766654636955,1.970805672815,1.975,open,1.953202498462,1.99,open
+ida,Fruits,2-5 times,>5 times,0.92,0.40,2.07,0.4004129952019,0.915,0.9167196954359,open,0.9,0.9369098142297,open

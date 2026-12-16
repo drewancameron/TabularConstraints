@@ -1,0 +1,8 @@
+model,variable,cases,controls,n
+T5,complications,222,200,422
+T5,fgm,222,200,422
+T5,weight,222,200,422
+T5,onset,222,200,422
+T5,fluid,222,200,422
+T5,second,222,200,422
+T5,delivery,222,200,422

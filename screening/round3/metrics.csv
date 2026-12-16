@@ -1,0 +1,8 @@
+group,label,papers,candidates,joint,direct,recover,clarify,exclude,detailed_chars
+all,all,100,53,13,31,9,22,25,2085793
+topic_query,social_science,25,10,2,4,4,7,8,487441
+topic_query,nutrition,25,15,3,11,1,6,4,594091
+topic_query,psychology,25,12,3,7,2,6,7,535552
+topic_query,epidemiology,25,16,5,9,2,3,6,468709
+arm,enriched,68,44,13,23,8,16,8,1445674
+arm,broad,32,9,0,8,1,6,17,640119

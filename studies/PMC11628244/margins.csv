@@ -1,0 +1,12 @@
+model,variable,cases,controls,n
+Table4,bmi,260,145,405
+Table4,family,260,145,405
+Table4,income,260,145,405
+Table4,treatment,260,145,405
+Table4,member,260,145,405
+Table4,susceptibility,260,145,405
+Table4,benefits,260,145,405
+Table4,glycemia,260,145,405
+Table4,knowledge,260,145,405
+Table4,food_security,260,145,405
+Table4,depression,260,145,405

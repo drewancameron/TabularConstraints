@@ -1,0 +1,4 @@
+model,variable,level,reference,aor,al,au,min_se,printed_min_or,printed_max_or,printed,wider_min_or,wider_max_or,wider
+initial,eye,yes,no,8.869,2.542,30.949,0.5541767458904,8.8687999611,8.8695,open,8.849,8.889,open
+initial,liver,yes,no,12.790,3.981,41.089,0.5191552219926,12.7895,12.7905,open,12.77,12.81,open
+initial,gout,yes,no,4.012,1.196,13.425,0.50291004401,4.0115,4.007943456437,wald_symmetry,3.992,4.032,open

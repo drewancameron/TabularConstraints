@@ -1,0 +1,53 @@
+table,xml_row,variable,level,quantity,published,model_cells,counts_equal,published_pct,denominator,calculated_pct,rounding_match
+1,9,sex,Male,N,218,218,True,43.8,498,43.77510040160642,True
+1,10,sex,Female,N,280,280,True,56.2,498,56.22489959839358,True
+1,0,age,19–24,N,42,42,True,8.4,498,8.433734939759036,True
+1,1,age,25–34,N,131,131,True,26.3,498,26.305220883534137,True
+1,2,age,35–44,N,123,123,True,24.7,498,24.698795180722893,True
+1,3,age,45–54,N,91,91,True,18.3,498,18.27309236947791,True
+1,4,age,55–64,N,73,73,True,14.7,498,14.65863453815261,True
+1,5,age,>64,N,38,38,True,7.6,498,7.6305220883534135,True
+1,11,education,No School,N,85,85,True,17.1,498,17.068273092369477,True
+1,12,education,Primary school,N,108,108,True,21.7,498,21.686746987951807,True
+1,13,education,Secondary,N,134,134,True,26.9,498,26.907630522088354,True
+1,14,education,University,N,171,171,True,34.3,498,34.33734939759036,True
+2,10,sitting,Less than 8 hrs,N,446,446,True,89.6,498,89.5582329317269,True
+2,11,sitting,8 or more,N,52,52,True,10.4,498,10.441767068273093,True
+2,8+9,exercise,Vigorous / moderate,N,92,92,True,,,,
+2,7,exercise,Low or none,N,406,406,True,81.6,498,81.52610441767068,False
+6,1,sex,Male,cases,24,24,True,11,218,11.009174311926605,True
+6,1,sex,Male,controls,194,194,True,89,218,88.9908256880734,True
+6,2,sex,Female,cases,109,109,True,38.9,280,38.92857142857143,True
+6,2,sex,Female,controls,171,171,True,61.1,280,61.07142857142857,True
+6,4,age,19–24,cases,6,6,True,14.3,42,14.285714285714286,True
+6,4,age,19–24,controls,36,36,True,85.7,42,85.71428571428571,True
+6,5,age,25–34,cases,14,14,True,10.7,131,10.687022900763358,True
+6,5,age,25–34,controls,117,117,True,89.3,131,89.31297709923665,True
+6,6,age,35–44,cases,32,32,True,26,123,26.016260162601625,True
+6,6,age,35–44,controls,91,91,True,74,123,73.98373983739837,True
+6,7,age,45–54,cases,30,30,True,33,91,32.967032967032964,True
+6,7,age,45–54,controls,61,61,True,67,91,67.03296703296704,True
+6,8,age,55–64,cases,31,31,True,42.5,73,42.465753424657535,True
+6,8,age,55–64,controls,42,42,True,57.5,73,57.534246575342465,True
+6,9,age,>64,cases,20,20,True,52.6,38,52.63157894736842,True
+6,9,age,>64,controls,18,18,True,47.4,38,47.36842105263158,True
+6,11,education,No School,cases,29,29,True,34.1,85,34.11764705882353,True
+6,11,education,No School,controls,56,56,True,65.9,85,65.88235294117646,True
+6,12,education,Primary school,cases,34,34,True,31.5,108,31.48148148148148,True
+6,12,education,Primary school,controls,74,74,True,68.5,108,68.51851851851852,True
+6,13,education,Secondary,cases,45,45,True,33.6,134,33.582089552238806,True
+6,13,education,Secondary,controls,89,89,True,66.4,134,66.41791044776119,True
+6,14,education,University,cases,25,25,True,14.6,171,14.619883040935672,True
+6,14,education,University,controls,146,146,True,85.4,171,85.38011695906432,True
+6,16,bmi,<25,cases,23,23,True,10.5,219,10.502283105022832,True
+6,16,bmi,<25,controls,196,196,True,89.5,219,89.49771689497717,True
+6,17,bmi,> = 25,cases,110,110,True,39.4,279,39.42652329749104,True
+6,17,bmi,> = 25,controls,169,169,True,60.6,279,60.57347670250896,True
+6,19,sitting,Less than 8 hrs,cases,100,100,True,22.4,446,22.42152466367713,True
+6,19,sitting,Less than 8 hrs,controls,346,346,True,77.6,446,77.57847533632287,True
+6,20,sitting,8 or more,cases,33,33,True,63.5,52,63.46153846153846,True
+6,20,sitting,8 or more,controls,19,19,True,36.5,52,36.53846153846154,True
+6,22,exercise,Vigorous / moderate,cases,10,10,True,10.9,92,10.869565217391305,True
+6,22,exercise,Vigorous / moderate,controls,82,82,True,89.1,92,89.1304347826087,True
+6,23,exercise,Low or none,cases,123,123,True,30.3,406,30.295566502463053,True
+6,23,exercise,Low or none,controls,283,283,True,69.7,406,69.70443349753694,True

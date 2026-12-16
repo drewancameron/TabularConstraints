@@ -1,0 +1,28 @@
+model,variable,level,reference,cases,controls,cor,cl,cu,aor,al,au
+Table4,bmi,Underweight,0,92,16,1.09,0.29,4.40,0.77,0.13,4.32
+Table4,bmi,Normal weight,0,89,44,1.05,0.41,2.69,1.18,0.36,3.84
+Table4,bmi,Over weight,0,56,46,0.50,0.19,1.29,0.62,0.19,2.03
+Table4,bmi,Obesity,1,23,39,,,,,,
+Table4,family,<5,1,171,106,,,,,,
+Table4,family,>5,0,89,39,1.42,0.90,2.21,1.67,0.90,3.09
+Table4,income,Low,0,98,14,11.04,5.63,21.55,8.0,3.40,19.2
+Table4,income,Medium,0,117,60,3.07,1.89,5.00,2.75,1.49,5.55
+Table4,income,High,1,45,71,,,,,,
+Table4,treatment,Insulin,1,9,8,,,,,,
+Table4,treatment,Oral hypoglycemic,0,188,80,2.0,0.77,5.60,1.61,0.41,6.24
+Table4,treatment,Combination,0,63,57,0.98,0.35,2.71,1.09,0.27,4.33
+Table4,member,No,0,225,102,2.71,1.63,4.48,1.57,0.76,3.25
+Table4,member,Yes,1,35,43,,,,,,
+Table4,susceptibility,Low,0,169,33,6.30,3.96,10.0,2.97,1.62,5.45
+Table4,susceptibility,High,1,91,112,,,,,,
+Table4,benefits,Low,0,166,57,2.72,1.79,4.14,1.64,0.92,2.99
+Table4,benefits,High,1,94,88,,,,,,
+Table4,glycemia,<126,1,54,76,,,,,,
+Table4,glycemia,>126,0,206,69,4.20,2.69,6.54,2.15,1.17,3.94
+Table4,knowledge,Low,0,149,37,3.91,2.5,6.12,2.88,1.49,5.55
+Table4,knowledge,High,1,111,108,,,,,,
+Table4,food_security,Food insecure,0,240,96,6.12,3.45,10.8,12.7,5.79,28.2
+Table4,food_security,Food secure,1,20,49,,,,,,
+Table4,depression,Minimal,1,185,120,,,,,,
+Table4,depression,Mild,0,52,16,2.10,1.15,3.86,2.05,0.92,4.54
+Table4,depression,Moderate,0,23,9,1.65,0.74,3.70,1.49,0.49,4.47

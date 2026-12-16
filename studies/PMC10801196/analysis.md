@@ -1,0 +1,18 @@
+# Acute malnutrition relapse · prospective numerical record
+
+[PMC10801196.1](https://doi.org/10.3389/fpubh.2023.1273594), XML and PDF. [inputs.csv](inputs.csv) preserves all Table 4 counts and both OR columns including limits (p. 9), with relapse Yes as cases. Sections 2.3–2.7 and 2.10, pp. 3–4, report a cross-sectional study of children aged 6–59 months after CMAM discharge, logistic regression in SPSS 25 with entry p ≤ 0.2. Section 3.4 identifies all nine factors, including age <24 vs ≥24 months despite a blank AOR reference. Other references are college/university, no diarrhea, immunization up to date, interval ≥2 years, discharge MUAC ≥13 cm, discharge WHZ ≥−2, 27–54 weeks and richest.
+
+Figure 1 p. 4 gives 356 minus 9 moved, 28 unavailable and 1 death. Use all 318 for both sets of ORs. Table 1's seven missing values on each of two father variables have unknown overlap and do not enter the fits. The analyses give no additional exclusion or imputation rule. Tables 1–3 pp. 5–7 constrain each factor's level totals in input order to age (160,158), maternal education (38,84,122,51,23), diarrhea (76,242), immunization (268,30,20), birth interval (92,68,158), MUAC (235,83), WHZ (33,285 after reordering), weeks (204,114), wealth (65,66,60,65,62). Week 27 appears in both labels. Require two disjoint coded groups, leaving the exact boundary convention unspecified.
+
+Figure 3 p. 8 has 35.2% relapse by current MUAC <12.5 cm or WHZ <−2. Methods also allow bilateral edema. Keep the given event label, distinguish current and discharge measures and check the current percentages (Figure 2 on the same page and abstract) by integer rounding. The primary branch retains even the wealth cells as printed. Examine separately an outcome-column reversal confined to wealth, testing whether any wealth split within Table 1 totals could meet all four crude triples and the common event count. If a coherent fit is found, vary overlap of diarrhea and age <24 among relapsed children.
+
+## Criteria fixed before fitting
+
+Check the exact nonnegative integer counts first. In a count-based branch take counts before duplicative percentages, identifying disagreements separately. For each printed crude and adjusted OR and each lower and upper limit x, compare on the original ratio scale with both inclusive half-widths.
+
+* The printed rule uses h, half one unit at the last displayed place, preserving trailing zeros.
+* The numerical sensitivity uses max(h, min(0.02, 0.05 × x)). This allows modest extra numerical variation while limiting relative slack at small values.
+
+Require every component within its own band on one allocation. Treat 1 as the unit OR for the indicated reference. Use ordinary unweighted logistic maximum likelihood with an intercept, separate indicators, main effects only, independent observations, inverse information and two-sided 95% log-Wald intervals. The CI construction and covariance are working assumptions. Compute crude results directly on the corresponding two rows. For adjusted results, check log symmetry and the information bound based on the four cells before any allocation search. An open individual contrast does not prove joint feasibility.
+
+Where viable, seek synthetic integer allocations by within-outcome exchanges of factor levels, testing all adjusted components after refitting. Keep conditional scenarios separate. A miss provides no exclusion. Independently verify conclusions and any saved examples in base R. Give marginal bounds separately from attained values and certification. No tests of variable selection, significance or model-fit statistics.

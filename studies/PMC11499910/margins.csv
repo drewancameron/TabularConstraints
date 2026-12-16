@@ -1,0 +1,9 @@
+model,variable,cases,controls,n
+disability,age,177,421,598
+disability,marital,177,421,598
+disability,active,177,421,598
+disability,comorbidity,177,421,598
+disability,hospital,177,421,598
+disability,cognitive,177,421,598
+disability,drugs,177,421,598
+disability,depression,177,421,598

@@ -1,0 +1,28 @@
+model,variable,level,reference,cases,controls,cor,cl,cu,aor,al,au
+glycaemia,sex,Female,0,113,111,0.97,0.62,1.51,,,
+glycaemia,sex,Male,1,60,57,,,,,,
+glycaemia,age,≤40,1,57,80,,,,,,
+glycaemia,age,40–60,0,85,60,1.99,1.24,3.19,3.35,1.78,6.30
+glycaemia,age,≥60,0,31,28,1.55,0.84,2.87,1.65,0.71,3.87
+glycaemia,education,No schooling,0,77,74,0.57,0.29,1.12,,,
+glycaemia,education,Primary school,0,33,59,0.31,0.15,0.64,,,
+glycaemia,education,Secondary school,0,32,18,0.98,0.43,2.23,,,
+glycaemia,education,Tertiary school,1,31,17,,,,,,
+glycaemia,marital,Single,0,44,45,1.37,0.78,2.41,2.53,1.21,5.30
+glycaemia,marital,Married,0,84,60,1.96,1.18,3.25,1.82,0.94,3.53
+glycaemia,marital,Ever married,1,45,63,,,,,,
+glycaemia,occupation,Unemployed,0,74,95,0.70,0.27,1.81,,,
+glycaemia,occupation,Government employee,0,49,43,1.03,0.38,2.76,,,
+glycaemia,occupation,Private sector employee,0,40,21,1.71,0.60,4.87,,,
+glycaemia,occupation,Self-employed,1,10,9,,,,,,
+glycaemia,income,No income,0,77,94,0.74,0.29,1.91,,,
+glycaemia,income,"≤ 10,000",0,52,38,1.23,0.46,3.32,,,
+glycaemia,income,"10,001–20,000",0,34,27,1.13,0.40,3.18,,,
+glycaemia,income,"≥ 20,001",1,10,9,,,,,,
+glycaemia,family,Alone,0,45,44,0.85,0.50,1.43,,,
+glycaemia,family,≤ 5,0,46,56,0.68,0.41,1.13,,,
+glycaemia,family,˃ 5,1,82,68,,,,,,
+glycaemia,living,Alone,0,34,43,0.60,0.35,1.03,,,
+glycaemia,living,Child,0,26,29,0.68,0.37,1.25,,,
+glycaemia,living,Relatives,0,20,26,0.58,0.30,1.12,,,
+glycaemia,living,Spouse,1,93,70,,,,,,

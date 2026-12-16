@@ -1,0 +1,11 @@
+model,variable,level,reference,aor,al,au,min_se,printed_min_or,printed_max_or,printed,wider_min_or,wider_max_or,wider
+depression,education,none,tertiary,1.45,0.59,3.54,0.3500089508343,1.445,1.452334327901,open,1.43,1.47,open
+depression,education,primary,tertiary,1.83,0.81,4.14,0.3202936023689,1.825,1.835,open,1.81,1.85,open
+depression,education,secondary,tertiary,1.46,0.63,3.36,0.3298734164576,1.455,1.461771185925,open,1.44,1.48,open
+depression,work,employed,unemployed,0.22,0.13,0.36,0.2069912807548,0.215,0.2219797288042,open,0.209,0.2271497303542,open
+depression,chat,yes,no,6.82,0.69,67.23,1.049151516957,6.815,6.825,open,6.8,6.84,open
+depression,psych_family,yes,no,3.04,0.92,10.06,0.5100276513369,3.035,3.045,open,3.02,3.06,open
+depression,recent_cd4,lt200,ge500,6.99,2.81,17.38,0.4091421463847,6.985,6.995,open,6.97,7.01,open
+depression,recent_cd4,cd4_200_499,ge500,1.03,0.62,1.71,0.2148828497865,1.025,1.035,open,1.01,1.05,open
+depression,months_art,le24,gt24,5.05,2.38,10.74,0.3326976685818,5.049319261049,5.055,open,5.03,5.07,open
+depression,ncd,yes,no,7.90,4.21,14.85,0.2818076187064,7.900836980979,7.905,open,7.882746983127,7.92,open

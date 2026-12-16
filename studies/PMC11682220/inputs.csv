@@ -1,0 +1,33 @@
+model,variable,level,reference,cases,controls,cor,cl,cu,aor,al,au
+T6,sex,Male,1,114,96,,,,,,
+T6,sex,Female,0,63,87,0.61,0.40,0.93,0.71,0.40,1.26
+T6,workplace,Tertiary hospital,1,85,127,,,,,,
+T6,workplace,Primary hospital,0,92,56,2.45,1.59,3.77,2.56,1.38,4.77
+T6,children,Yes,0,70,106,0.47,0.31,0.72,0.88,0.49,1.55
+T6,children,No,1,107,77,,,,,,
+T6,night,Yes,0,44,21,2.55,1.44,4.50,2.84,1.31,6.16
+T6,night,No,1,133,162,,,,,,
+T6,satisfaction,Good,1,93,141,,,,,,
+T6,satisfaction,Poor,0,84,42,3.03,1.92,4.77,2.54,1.36,4.71
+T6,abuse,Yes,0,85,60,1.89,1.23,2.90,1.50,0.83,2.72
+T6,abuse,No,1,92,123,,,,,,
+T6,difficulty,High,0,115,99,1.57,1.03,2.40,1.35,0.76,2.40
+T6,difficulty,Low,1,62,84,,,,,,
+T6,resources,Satisfactory,1,47,24,,,,,,
+T6,resources,Unsatisfactory,0,130,159,0.41,0.24,0.71,0.51,0.23,1.11
+T6,superiors,Satisfactory,0,106,144,0.40,0.25,0.64,0.69,0.35,1.38
+T6,superiors,Unsatisfactory,1,71,39,,,,,,
+T6,physicians,Satisfactory,0,129,158,0.42,0.24,0.72,0.76,0.33,1.73
+T6,physicians,Unsatisfactory,1,48,25,,,,,,
+T6,promotion,Yes,0,108,154,0.29,0.17,0.48,0.53,0.26,1.07
+T6,promotion,No,1,69,29,,,,,,
+T6,development,Yes,0,79,108,0.56,0.36,0.85,0.76,0.41,1.41
+T6,development,No,1,98,75,,,,,,
+T6,alcohol,Yes,0,20,7,3.20,1.31,7.77,3.81,1.19,12.16
+T6,alcohol,No,1,157,176,,,,,,
+T6,support,Good,1,74,124,,,,,,
+T6,support,Poor,0,103,59,2.92,1.90,4.49,1.79,1.01,3.20
+T6,anxiety,Yes,0,132,53,7.19,4.51,11.45,2.62,1.37,5.00
+T6,anxiety,No,1,45,130,,,,,,
+T6,depression,Yes,0,131,57,6.29,3.97,9.96,3.02,1.58,5.77
+T6,depression,No,1,46,126,,,,,,

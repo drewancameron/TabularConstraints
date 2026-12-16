@@ -1,0 +1,54 @@
+table,xml_row,variable,level,quantity,published,model_cells,counts_equal,published_pct,denominator,calculated_pct,rounding_match
+2,27,complications,Yes,N,36,36,True,8.5,422,8.530805687203792,True
+2,28,complications,No,N,386,386,True,91.5,422,91.4691943127962,True
+2,35,fgm,Yes,N,279,279,True,66.1,422,66.11374407582939,True
+2,36,fgm,No,N,143,143,True,33.9,422,33.88625592417062,True
+3,9,weight,Low birth weight,N,95,95,True,2.5,422,22.511848341232227,False
+3,10,weight,Normal birth weight,N,299,299,True,70.9,422,70.85308056872037,True
+3,11,weight,Macrosomia,N,28,28,True,6.6,422,6.6350710900473935,True
+4,10,onset,Spontaneous,cases,165,165,True,47.4,348,47.41379310344828,True
+4,10,onset,Spontaneous,controls,183,183,True,52.6,348,52.58620689655172,True
+4,11,onset,Induced,cases,57,57,True,77.0,74,77.02702702702703,True
+4,11,onset,Induced,controls,17,17,True,23.0,74,22.972972972972972,True
+4,13,fluid,Clear,cases,167,167,True,48.0,344,48.54651162790697,False
+4,13,fluid,Clear,controls,177,177,True,52.0,344,51.45348837209303,False
+4,14,fluid,Meconium stained,cases,55,55,True,73.1,78,70.51282051282051,False
+4,14,fluid,Meconium stained,controls,23,23,True,26.9,78,29.487179487179485,False
+4,7,second,<90 minutes,cases,175,175,True,48.2,363,48.209366391184574,True
+4,7,second,<90 minutes,controls,188,188,True,51.8,363,51.790633608815426,True
+4,8,second,≥90 minutes,cases,47,47,True,79.7,59,79.66101694915254,True
+4,8,second,≥90 minutes,controls,12,12,True,20.3,59,20.338983050847457,True
+4,1,delivery,SVD,cases,179,179,True,49.5,362,49.447513812154696,False
+4,1,delivery,SVD,controls,183,183,True,50.5,362,50.552486187845304,False
+4,2,delivery,Instrumental,cases,43,43,True,71.7,60,71.66666666666667,True
+4,2,delivery,Instrumental,controls,17,17,True,28.3,60,28.333333333333332,True
+5,1,complications,Yes,cases,29,29,True,80.6,36,80.55555555555556,True
+5,1,complications,Yes,controls,7,7,True,19.4,36,19.444444444444443,True
+5,2,complications,No,cases,193,193,True,50,386,50.0,True
+5,2,complications,No,controls,193,193,True,50,386,50.0,True
+5,4,fgm,Yes,cases,169,169,True,60.6,279,60.57347670250896,True
+5,4,fgm,Yes,controls,110,110,True,39.4,279,39.42652329749104,True
+5,5,fgm,No,cases,53,53,True,37.1,143,37.06293706293706,True
+5,5,fgm,No,controls,90,90,True,62.9,143,62.93706293706294,True
+5,7,weight,Low birth weight,cases,36,36,True,37.9,95,37.89473684210526,True
+5,7,weight,Low birth weight,controls,59,59,True,62.15,95,62.10526315789474,False
+5,8,weight,Normal birth weight,cases,166,166,True,55.5,299,55.51839464882943,True
+5,8,weight,Normal birth weight,controls,133,133,True,44.5,299,44.48160535117057,True
+5,9,weight,Macrosomia,cases,20,20,True,71.4,28,71.42857142857143,True
+5,9,weight,Macrosomia,controls,8,8,True,28.6,28,28.571428571428573,True
+5,11,onset,Spontaneous,cases,165,165,True,47.4,348,47.41379310344828,True
+5,11,onset,Spontaneous,controls,183,183,True,52.3,348,52.58620689655172,False
+5,12,onset,Induced,cases,57,57,True,77.0,74,77.02702702702703,True
+5,12,onset,Induced,controls,17,17,True,23.0,74,22.972972972972972,True
+5,14,fluid,Clear,cases,167,167,True,58.8,344,48.54651162790697,False
+5,14,fluid,Clear,controls,177,177,True,41.2,344,51.45348837209303,False
+5,15,fluid,Meconium stained,cases,55,55,True,70.5,78,70.51282051282051,True
+5,15,fluid,Meconium stained,controls,23,23,True,29.5,78,29.487179487179485,True
+5,17,second,<90 minutes,cases,175,175,True,48.2,363,48.209366391184574,True
+5,17,second,<90 minutes,controls,188,188,True,51.8,363,51.790633608815426,True
+5,18,second,≥90 minutes,cases,47,47,True,79.7,59,79.66101694915254,True
+5,18,second,≥90 minutes,controls,12,12,True,20.3,59,20.338983050847457,True
+5,20,delivery,SVD,cases,179,179,True,49.4,362,49.447513812154696,True
+5,20,delivery,SVD,controls,183,183,True,50.6,362,50.552486187845304,True
+5,21,delivery,Instrumental,cases,43,43,True,71.7,60,71.66666666666667,True
+5,21,delivery,Instrumental,controls,17,17,True,28.3,60,28.333333333333332,True

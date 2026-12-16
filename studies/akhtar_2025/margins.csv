@@ -1,0 +1,14 @@
+variable,level,cases,controls
+vax,no,2985,1749
+vax,yes,1467,2703
+bmi,below25,1197,887
+bmi,mid,1766,3315
+bmi,above30,1489,250
+smoke,former,1801,2226
+smoke,never,2338,1894
+smoke,current,308,332
+smoke,missing,5,0
+income,above70,742,1267
+income,declined,717,569
+income,below70,2761,2616
+income,missing,232,0

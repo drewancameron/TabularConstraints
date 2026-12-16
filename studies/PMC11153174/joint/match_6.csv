@@ -1,0 +1,376 @@
+education,husband_education,income,visits,morbidity,nutrition_info,autonomy,food_insecurity,cases,controls
+Unable to read and write,Unable to read and write,<1000 ETB,No,No,No,Low,Yes,0,2
+Unable to read and write,Unable to read and write,<1000 ETB,No,No,No,Low,No,0,4
+Unable to read and write,Unable to read and write,<1000 ETB,No,No,No,High,Yes,0,4
+Unable to read and write,Unable to read and write,<1000 ETB,No,No,Yes,Low,Yes,0,5
+Unable to read and write,Unable to read and write,<1000 ETB,No,No,Yes,Low,No,0,1
+Unable to read and write,Unable to read and write,<1000 ETB,No,No,Yes,High,Yes,1,1
+Unable to read and write,Unable to read and write,<1000 ETB,No,No,Yes,High,No,1,0
+Unable to read and write,Unable to read and write,<1000 ETB,No,Yes,No,Low,No,0,2
+Unable to read and write,Unable to read and write,<1000 ETB,No,Yes,No,High,No,0,1
+Unable to read and write,Unable to read and write,<1000 ETB,No,Yes,Yes,Low,Yes,0,1
+Unable to read and write,Unable to read and write,<1000 ETB,No,Yes,Yes,Low,No,0,1
+Unable to read and write,Unable to read and write,<1000 ETB,No,Yes,Yes,High,Yes,0,5
+Unable to read and write,Unable to read and write,<1000 ETB,No,Yes,Yes,High,No,0,1
+Unable to read and write,Unable to read and write,<1000 ETB,One times,No,No,Low,Yes,0,5
+Unable to read and write,Unable to read and write,<1000 ETB,One times,No,No,Low,No,0,6
+Unable to read and write,Unable to read and write,<1000 ETB,One times,No,No,High,Yes,1,5
+Unable to read and write,Unable to read and write,<1000 ETB,One times,No,No,High,No,0,6
+Unable to read and write,Unable to read and write,<1000 ETB,One times,No,Yes,Low,Yes,0,4
+Unable to read and write,Unable to read and write,<1000 ETB,One times,No,Yes,Low,No,1,7
+Unable to read and write,Unable to read and write,<1000 ETB,One times,No,Yes,High,Yes,0,2
+Unable to read and write,Unable to read and write,<1000 ETB,One times,No,Yes,High,No,1,7
+Unable to read and write,Unable to read and write,<1000 ETB,One times,Yes,No,Low,Yes,0,1
+Unable to read and write,Unable to read and write,<1000 ETB,One times,Yes,No,Low,No,0,5
+Unable to read and write,Unable to read and write,<1000 ETB,One times,Yes,No,High,No,0,1
+Unable to read and write,Unable to read and write,<1000 ETB,One times,Yes,Yes,Low,Yes,0,1
+Unable to read and write,Unable to read and write,<1000 ETB,One times,Yes,Yes,Low,No,0,3
+Unable to read and write,Unable to read and write,<1000 ETB,One times,Yes,Yes,High,Yes,0,1
+Unable to read and write,Unable to read and write,<1000 ETB,One times,Yes,Yes,High,No,0,2
+Unable to read and write,Unable to read and write,<1000 ETB,Two-three times,No,No,Low,Yes,0,2
+Unable to read and write,Unable to read and write,<1000 ETB,Two-three times,No,No,Low,No,0,2
+Unable to read and write,Unable to read and write,<1000 ETB,Two-three times,No,No,High,Yes,0,5
+Unable to read and write,Unable to read and write,<1000 ETB,Two-three times,No,No,High,No,1,0
+Unable to read and write,Unable to read and write,<1000 ETB,Two-three times,No,Yes,Low,Yes,0,3
+Unable to read and write,Unable to read and write,<1000 ETB,Two-three times,Yes,No,Low,Yes,0,1
+Unable to read and write,Unable to read and write,<1000 ETB,Two-three times,Yes,No,High,Yes,0,3
+Unable to read and write,Unable to read and write,<1000 ETB,Two-three times,Yes,No,High,No,0,2
+Unable to read and write,Unable to read and write,<1000 ETB,Two-three times,Yes,Yes,Low,No,0,2
+Unable to read and write,Unable to read and write,<1000 ETB,Two-three times,Yes,Yes,High,Yes,0,1
+Unable to read and write,Unable to read and write,<1000 ETB,Two-three times,Yes,Yes,High,No,0,1
+Unable to read and write,Unable to read and write,<1000 ETB,Four and above times,No,No,High,Yes,0,1
+Unable to read and write,Unable to read and write,<1000 ETB,Four and above times,No,Yes,Low,Yes,0,1
+Unable to read and write,Unable to read and write,<1000 ETB,Four and above times,No,Yes,High,Yes,0,2
+Unable to read and write,Unable to read and write,<1000 ETB,Four and above times,Yes,No,Low,No,0,1
+Unable to read and write,Unable to read and write,<1000 ETB,Four and above times,Yes,Yes,Low,Yes,0,1
+Unable to read and write,Unable to read and write,<1000 ETB,Four and above times,Yes,Yes,High,No,0,1
+Unable to read and write,Unable to read and write,1000-2000 ETB,No,No,No,Low,No,0,2
+Unable to read and write,Unable to read and write,1000-2000 ETB,No,No,No,High,Yes,0,2
+Unable to read and write,Unable to read and write,1000-2000 ETB,No,No,No,High,No,0,2
+Unable to read and write,Unable to read and write,1000-2000 ETB,No,No,Yes,Low,Yes,1,2
+Unable to read and write,Unable to read and write,1000-2000 ETB,No,No,Yes,Low,No,1,3
+Unable to read and write,Unable to read and write,1000-2000 ETB,No,No,Yes,High,Yes,0,1
+Unable to read and write,Unable to read and write,1000-2000 ETB,No,Yes,No,Low,No,0,1
+Unable to read and write,Unable to read and write,1000-2000 ETB,No,Yes,No,High,Yes,0,3
+Unable to read and write,Unable to read and write,1000-2000 ETB,No,Yes,Yes,Low,No,0,1
+Unable to read and write,Unable to read and write,1000-2000 ETB,No,Yes,Yes,High,No,1,0
+Unable to read and write,Unable to read and write,1000-2000 ETB,One times,No,No,Low,Yes,0,3
+Unable to read and write,Unable to read and write,1000-2000 ETB,One times,No,No,Low,No,1,7
+Unable to read and write,Unable to read and write,1000-2000 ETB,One times,No,No,High,Yes,0,3
+Unable to read and write,Unable to read and write,1000-2000 ETB,One times,No,No,High,No,1,5
+Unable to read and write,Unable to read and write,1000-2000 ETB,One times,No,Yes,Low,Yes,1,1
+Unable to read and write,Unable to read and write,1000-2000 ETB,One times,No,Yes,Low,No,1,0
+Unable to read and write,Unable to read and write,1000-2000 ETB,One times,No,Yes,High,Yes,1,3
+Unable to read and write,Unable to read and write,1000-2000 ETB,One times,No,Yes,High,No,1,1
+Unable to read and write,Unable to read and write,1000-2000 ETB,One times,Yes,No,Low,No,0,2
+Unable to read and write,Unable to read and write,1000-2000 ETB,One times,Yes,No,High,Yes,0,2
+Unable to read and write,Unable to read and write,1000-2000 ETB,One times,Yes,Yes,Low,Yes,0,1
+Unable to read and write,Unable to read and write,1000-2000 ETB,One times,Yes,Yes,High,No,0,1
+Unable to read and write,Unable to read and write,1000-2000 ETB,Two-three times,No,No,Low,Yes,0,2
+Unable to read and write,Unable to read and write,1000-2000 ETB,Two-three times,No,No,Low,No,0,1
+Unable to read and write,Unable to read and write,1000-2000 ETB,Two-three times,No,No,High,Yes,4,3
+Unable to read and write,Unable to read and write,1000-2000 ETB,Two-three times,No,No,High,No,1,1
+Unable to read and write,Unable to read and write,1000-2000 ETB,Two-three times,No,Yes,Low,Yes,0,1
+Unable to read and write,Unable to read and write,1000-2000 ETB,Two-three times,No,Yes,Low,No,0,1
+Unable to read and write,Unable to read and write,1000-2000 ETB,Two-three times,No,Yes,High,Yes,2,0
+Unable to read and write,Unable to read and write,1000-2000 ETB,Two-three times,No,Yes,High,No,1,1
+Unable to read and write,Unable to read and write,1000-2000 ETB,Two-three times,Yes,No,Low,Yes,0,1
+Unable to read and write,Unable to read and write,1000-2000 ETB,Two-three times,Yes,No,Low,No,0,1
+Unable to read and write,Unable to read and write,1000-2000 ETB,Two-three times,Yes,No,High,Yes,0,1
+Unable to read and write,Unable to read and write,1000-2000 ETB,Two-three times,Yes,No,High,No,0,3
+Unable to read and write,Unable to read and write,1000-2000 ETB,Two-three times,Yes,Yes,Low,Yes,0,1
+Unable to read and write,Unable to read and write,1000-2000 ETB,Two-three times,Yes,Yes,Low,No,0,1
+Unable to read and write,Unable to read and write,1000-2000 ETB,Two-three times,Yes,Yes,High,No,0,3
+Unable to read and write,Unable to read and write,1000-2000 ETB,Four and above times,No,No,Low,Yes,1,4
+Unable to read and write,Unable to read and write,1000-2000 ETB,Four and above times,No,No,High,Yes,1,0
+Unable to read and write,Unable to read and write,1000-2000 ETB,Four and above times,No,No,High,No,1,0
+Unable to read and write,Unable to read and write,1000-2000 ETB,Four and above times,No,Yes,Low,Yes,0,3
+Unable to read and write,Unable to read and write,1000-2000 ETB,Four and above times,No,Yes,Low,No,0,2
+Unable to read and write,Unable to read and write,1000-2000 ETB,Four and above times,No,Yes,High,Yes,0,2
+Unable to read and write,Unable to read and write,1000-2000 ETB,Four and above times,No,Yes,High,No,0,1
+Unable to read and write,Unable to read and write,1000-2000 ETB,Four and above times,Yes,No,Low,No,1,1
+Unable to read and write,Unable to read and write,>2000 ETB,No,Yes,No,High,No,0,1
+Unable to read and write,Unable to read and write,>2000 ETB,No,Yes,Yes,Low,No,0,1
+Unable to read and write,Unable to read and write,>2000 ETB,One times,No,No,Low,Yes,0,3
+Unable to read and write,Unable to read and write,>2000 ETB,One times,No,No,Low,No,0,1
+Unable to read and write,Unable to read and write,>2000 ETB,One times,No,No,High,Yes,1,1
+Unable to read and write,Unable to read and write,>2000 ETB,One times,No,No,High,No,4,2
+Unable to read and write,Unable to read and write,>2000 ETB,One times,No,Yes,Low,No,0,1
+Unable to read and write,Unable to read and write,>2000 ETB,One times,No,Yes,High,Yes,0,1
+Unable to read and write,Unable to read and write,>2000 ETB,One times,No,Yes,High,No,1,0
+Unable to read and write,Unable to read and write,>2000 ETB,One times,Yes,No,High,Yes,0,2
+Unable to read and write,Unable to read and write,>2000 ETB,Two-three times,No,No,Low,Yes,1,1
+Unable to read and write,Unable to read and write,>2000 ETB,Two-three times,No,No,Low,No,1,2
+Unable to read and write,Unable to read and write,>2000 ETB,Two-three times,No,No,High,No,0,1
+Unable to read and write,Unable to read and write,>2000 ETB,Two-three times,No,Yes,Low,Yes,0,1
+Unable to read and write,Unable to read and write,>2000 ETB,Two-three times,Yes,No,High,No,0,1
+Unable to read and write,Unable to read and write,>2000 ETB,Two-three times,Yes,Yes,Low,Yes,1,0
+Unable to read and write,Able to read and write,<1000 ETB,No,No,No,Low,No,0,3
+Unable to read and write,Able to read and write,<1000 ETB,No,No,No,High,Yes,0,2
+Unable to read and write,Able to read and write,<1000 ETB,No,No,Yes,Low,Yes,0,1
+Unable to read and write,Able to read and write,<1000 ETB,No,No,Yes,Low,No,0,3
+Unable to read and write,Able to read and write,<1000 ETB,No,No,Yes,High,Yes,0,3
+Unable to read and write,Able to read and write,<1000 ETB,No,No,Yes,High,No,1,3
+Unable to read and write,Able to read and write,<1000 ETB,No,Yes,No,Low,No,0,1
+Unable to read and write,Able to read and write,<1000 ETB,No,Yes,No,High,No,0,1
+Unable to read and write,Able to read and write,<1000 ETB,No,Yes,Yes,Low,No,0,1
+Unable to read and write,Able to read and write,<1000 ETB,One times,No,No,Low,Yes,0,1
+Unable to read and write,Able to read and write,<1000 ETB,One times,No,No,Low,No,0,1
+Unable to read and write,Able to read and write,<1000 ETB,One times,No,No,High,Yes,0,4
+Unable to read and write,Able to read and write,<1000 ETB,One times,No,No,High,No,0,5
+Unable to read and write,Able to read and write,<1000 ETB,One times,No,Yes,Low,Yes,0,2
+Unable to read and write,Able to read and write,<1000 ETB,One times,No,Yes,Low,No,2,6
+Unable to read and write,Able to read and write,<1000 ETB,One times,No,Yes,High,Yes,0,3
+Unable to read and write,Able to read and write,<1000 ETB,One times,No,Yes,High,No,2,5
+Unable to read and write,Able to read and write,<1000 ETB,One times,Yes,No,Low,No,0,1
+Unable to read and write,Able to read and write,<1000 ETB,One times,Yes,No,High,No,0,2
+Unable to read and write,Able to read and write,<1000 ETB,One times,Yes,Yes,Low,Yes,0,1
+Unable to read and write,Able to read and write,<1000 ETB,One times,Yes,Yes,Low,No,0,1
+Unable to read and write,Able to read and write,<1000 ETB,One times,Yes,Yes,High,No,0,1
+Unable to read and write,Able to read and write,<1000 ETB,Two-three times,No,No,Low,Yes,0,1
+Unable to read and write,Able to read and write,<1000 ETB,Two-three times,No,No,Low,No,1,0
+Unable to read and write,Able to read and write,<1000 ETB,Two-three times,No,No,High,No,1,1
+Unable to read and write,Able to read and write,<1000 ETB,Two-three times,No,Yes,Low,No,0,1
+Unable to read and write,Able to read and write,<1000 ETB,Two-three times,No,Yes,High,Yes,0,2
+Unable to read and write,Able to read and write,<1000 ETB,Two-three times,Yes,No,Low,No,0,1
+Unable to read and write,Able to read and write,<1000 ETB,Two-three times,Yes,No,High,No,0,1
+Unable to read and write,Able to read and write,<1000 ETB,Two-three times,Yes,Yes,Low,Yes,1,0
+Unable to read and write,Able to read and write,<1000 ETB,Two-three times,Yes,Yes,Low,No,0,1
+Unable to read and write,Able to read and write,<1000 ETB,Two-three times,Yes,Yes,High,Yes,0,1
+Unable to read and write,Able to read and write,<1000 ETB,Four and above times,No,Yes,Low,Yes,0,1
+Unable to read and write,Able to read and write,<1000 ETB,Four and above times,No,Yes,Low,No,0,1
+Unable to read and write,Able to read and write,<1000 ETB,Four and above times,No,Yes,High,Yes,0,3
+Unable to read and write,Able to read and write,<1000 ETB,Four and above times,Yes,Yes,Low,Yes,0,1
+Unable to read and write,Able to read and write,<1000 ETB,Four and above times,Yes,Yes,Low,No,0,1
+Unable to read and write,Able to read and write,1000-2000 ETB,No,No,No,High,No,0,2
+Unable to read and write,Able to read and write,1000-2000 ETB,No,No,Yes,Low,No,1,0
+Unable to read and write,Able to read and write,1000-2000 ETB,No,No,Yes,High,Yes,0,2
+Unable to read and write,Able to read and write,1000-2000 ETB,No,No,Yes,High,No,0,2
+Unable to read and write,Able to read and write,1000-2000 ETB,No,Yes,No,Low,Yes,0,1
+Unable to read and write,Able to read and write,1000-2000 ETB,No,Yes,No,High,No,1,1
+Unable to read and write,Able to read and write,1000-2000 ETB,One times,No,No,Low,Yes,0,1
+Unable to read and write,Able to read and write,1000-2000 ETB,One times,No,No,High,No,0,1
+Unable to read and write,Able to read and write,1000-2000 ETB,One times,No,Yes,Low,Yes,0,1
+Unable to read and write,Able to read and write,1000-2000 ETB,One times,No,Yes,Low,No,0,1
+Unable to read and write,Able to read and write,1000-2000 ETB,One times,No,Yes,High,Yes,1,1
+Unable to read and write,Able to read and write,1000-2000 ETB,One times,Yes,No,High,No,0,1
+Unable to read and write,Able to read and write,1000-2000 ETB,One times,Yes,Yes,High,No,1,0
+Unable to read and write,Able to read and write,1000-2000 ETB,Two-three times,No,No,Low,No,1,1
+Unable to read and write,Able to read and write,1000-2000 ETB,Two-three times,No,No,High,Yes,0,3
+Unable to read and write,Able to read and write,1000-2000 ETB,Two-three times,No,No,High,No,0,1
+Unable to read and write,Able to read and write,1000-2000 ETB,Two-three times,No,Yes,Low,No,1,0
+Unable to read and write,Able to read and write,1000-2000 ETB,Two-three times,No,Yes,High,Yes,0,2
+Unable to read and write,Able to read and write,1000-2000 ETB,Two-three times,Yes,Yes,Low,No,0,1
+Unable to read and write,Able to read and write,1000-2000 ETB,Two-three times,Yes,Yes,High,Yes,0,2
+Unable to read and write,Able to read and write,1000-2000 ETB,Four and above times,No,Yes,Low,Yes,0,2
+Unable to read and write,Able to read and write,1000-2000 ETB,Four and above times,No,Yes,Low,No,1,0
+Unable to read and write,Able to read and write,1000-2000 ETB,Four and above times,No,Yes,High,Yes,1,3
+Unable to read and write,Able to read and write,1000-2000 ETB,Four and above times,No,Yes,High,No,0,1
+Unable to read and write,Able to read and write,1000-2000 ETB,Four and above times,Yes,No,Low,Yes,0,1
+Unable to read and write,Able to read and write,1000-2000 ETB,Four and above times,Yes,Yes,High,No,0,1
+Unable to read and write,Able to read and write,>2000 ETB,No,No,No,High,Yes,0,1
+Unable to read and write,Able to read and write,>2000 ETB,No,No,No,High,No,0,1
+Unable to read and write,Able to read and write,>2000 ETB,No,No,Yes,Low,Yes,0,1
+Unable to read and write,Able to read and write,>2000 ETB,No,No,Yes,High,No,0,1
+Unable to read and write,Able to read and write,>2000 ETB,No,Yes,Yes,High,No,0,3
+Unable to read and write,Able to read and write,>2000 ETB,One times,No,No,Low,Yes,0,1
+Unable to read and write,Able to read and write,>2000 ETB,One times,No,No,Low,No,1,0
+Unable to read and write,Able to read and write,>2000 ETB,One times,No,No,High,Yes,0,1
+Unable to read and write,Able to read and write,>2000 ETB,One times,No,No,High,No,1,1
+Unable to read and write,Able to read and write,>2000 ETB,One times,No,Yes,Low,Yes,0,1
+Unable to read and write,Able to read and write,>2000 ETB,One times,No,Yes,Low,No,0,1
+Unable to read and write,Able to read and write,>2000 ETB,One times,No,Yes,High,Yes,1,0
+Unable to read and write,Able to read and write,>2000 ETB,One times,No,Yes,High,No,1,0
+Unable to read and write,Able to read and write,>2000 ETB,One times,Yes,Yes,Low,Yes,1,0
+Unable to read and write,Able to read and write,>2000 ETB,One times,Yes,Yes,Low,No,1,0
+Unable to read and write,Able to read and write,>2000 ETB,One times,Yes,Yes,High,Yes,0,1
+Unable to read and write,Able to read and write,>2000 ETB,Two-three times,No,No,Low,No,0,1
+Unable to read and write,Able to read and write,>2000 ETB,Two-three times,No,No,High,Yes,0,3
+Unable to read and write,Able to read and write,>2000 ETB,Two-three times,No,Yes,Low,No,0,2
+Unable to read and write,Primary education,<1000 ETB,One times,No,No,Low,No,0,1
+Unable to read and write,Primary education,<1000 ETB,One times,No,No,High,Yes,0,3
+Unable to read and write,Primary education,<1000 ETB,One times,No,No,High,No,0,1
+Unable to read and write,Primary education,<1000 ETB,One times,No,Yes,Low,Yes,0,1
+Unable to read and write,Primary education,<1000 ETB,One times,No,Yes,Low,No,0,1
+Unable to read and write,Primary education,<1000 ETB,One times,No,Yes,High,Yes,0,2
+Unable to read and write,Primary education,<1000 ETB,One times,No,Yes,High,No,0,3
+Unable to read and write,Primary education,<1000 ETB,One times,Yes,No,High,Yes,0,2
+Unable to read and write,Primary education,<1000 ETB,Two-three times,No,No,Low,Yes,0,1
+Unable to read and write,Primary education,<1000 ETB,Two-three times,No,No,High,No,0,1
+Unable to read and write,Primary education,<1000 ETB,Two-three times,No,Yes,Low,No,0,1
+Unable to read and write,Primary education,<1000 ETB,Two-three times,No,Yes,High,No,0,1
+Unable to read and write,Primary education,<1000 ETB,Two-three times,Yes,Yes,High,Yes,0,1
+Unable to read and write,Primary education,<1000 ETB,Two-three times,Yes,Yes,High,No,0,1
+Unable to read and write,Primary education,1000-2000 ETB,One times,No,No,Low,No,0,2
+Unable to read and write,Primary education,1000-2000 ETB,One times,No,No,High,No,1,0
+Unable to read and write,Primary education,1000-2000 ETB,One times,No,Yes,Low,Yes,0,1
+Unable to read and write,Primary education,1000-2000 ETB,One times,No,Yes,Low,No,1,3
+Unable to read and write,Primary education,1000-2000 ETB,One times,No,Yes,High,No,1,3
+Unable to read and write,Primary education,1000-2000 ETB,One times,Yes,No,High,No,0,1
+Unable to read and write,Primary education,1000-2000 ETB,One times,Yes,Yes,Low,No,0,1
+Unable to read and write,Primary education,1000-2000 ETB,Two-three times,No,No,High,Yes,0,1
+Unable to read and write,Primary education,1000-2000 ETB,Two-three times,No,Yes,High,Yes,0,1
+Unable to read and write,Primary education,1000-2000 ETB,Two-three times,No,Yes,High,No,4,0
+Unable to read and write,Primary education,1000-2000 ETB,Two-three times,Yes,No,High,No,0,1
+Unable to read and write,Primary education,1000-2000 ETB,Two-three times,Yes,Yes,Low,No,0,1
+Unable to read and write,Primary education,1000-2000 ETB,Four and above times,No,No,Low,No,0,1
+Unable to read and write,Primary education,1000-2000 ETB,Four and above times,No,Yes,Low,Yes,0,1
+Unable to read and write,Primary education,1000-2000 ETB,Four and above times,No,Yes,High,Yes,1,0
+Unable to read and write,Primary education,1000-2000 ETB,Four and above times,No,Yes,High,No,0,1
+Unable to read and write,Primary education,>2000 ETB,One times,No,Yes,High,Yes,1,0
+Unable to read and write,Primary education,>2000 ETB,One times,No,Yes,High,No,2,1
+Unable to read and write,Primary education,>2000 ETB,Two-three times,No,Yes,High,No,0,1
+Unable to read and write,Secondary education and above,<1000 ETB,One times,No,Yes,Low,Yes,0,1
+Unable to read and write,Secondary education and above,<1000 ETB,Two-three times,No,Yes,High,Yes,0,1
+Unable to read and write,Secondary education and above,1000-2000 ETB,No,No,Yes,High,No,0,1
+Unable to read and write,Secondary education and above,1000-2000 ETB,One times,No,Yes,High,No,1,0
+Unable to read and write,Secondary education and above,1000-2000 ETB,Two-three times,Yes,Yes,Low,Yes,0,1
+Unable to read and write,Secondary education and above,>2000 ETB,One times,No,No,High,No,1,0
+Able to read and write,Unable to read and write,<1000 ETB,No,No,No,Low,Yes,0,2
+Able to read and write,Unable to read and write,<1000 ETB,No,No,No,Low,No,0,1
+Able to read and write,Unable to read and write,<1000 ETB,No,No,No,High,Yes,0,2
+Able to read and write,Unable to read and write,<1000 ETB,No,No,Yes,High,No,1,0
+Able to read and write,Unable to read and write,<1000 ETB,One times,No,No,Low,Yes,1,2
+Able to read and write,Unable to read and write,<1000 ETB,One times,No,No,Low,No,0,1
+Able to read and write,Unable to read and write,<1000 ETB,One times,No,No,High,No,0,1
+Able to read and write,Unable to read and write,<1000 ETB,One times,No,Yes,Low,No,0,1
+Able to read and write,Unable to read and write,<1000 ETB,One times,No,Yes,High,No,0,1
+Able to read and write,Unable to read and write,<1000 ETB,One times,Yes,Yes,Low,Yes,0,1
+Able to read and write,Unable to read and write,<1000 ETB,Two-three times,No,No,Low,Yes,0,1
+Able to read and write,Unable to read and write,<1000 ETB,Two-three times,No,No,Low,No,0,1
+Able to read and write,Unable to read and write,<1000 ETB,Two-three times,No,No,High,No,0,1
+Able to read and write,Unable to read and write,<1000 ETB,Two-three times,No,Yes,Low,Yes,0,1
+Able to read and write,Unable to read and write,<1000 ETB,Two-three times,No,Yes,High,No,0,1
+Able to read and write,Unable to read and write,<1000 ETB,Two-three times,Yes,No,High,No,0,1
+Able to read and write,Unable to read and write,<1000 ETB,Four and above times,Yes,No,Low,Yes,0,1
+Able to read and write,Unable to read and write,<1000 ETB,Four and above times,Yes,Yes,High,Yes,0,1
+Able to read and write,Unable to read and write,1000-2000 ETB,No,No,No,Low,Yes,0,1
+Able to read and write,Unable to read and write,1000-2000 ETB,No,Yes,Yes,Low,Yes,0,1
+Able to read and write,Unable to read and write,1000-2000 ETB,One times,No,No,Low,No,1,0
+Able to read and write,Unable to read and write,1000-2000 ETB,One times,No,No,High,No,2,1
+Able to read and write,Unable to read and write,1000-2000 ETB,One times,No,Yes,High,Yes,1,1
+Able to read and write,Unable to read and write,1000-2000 ETB,One times,No,Yes,High,No,1,1
+Able to read and write,Unable to read and write,1000-2000 ETB,One times,Yes,No,High,No,0,1
+Able to read and write,Unable to read and write,1000-2000 ETB,Two-three times,No,No,Low,Yes,0,2
+Able to read and write,Unable to read and write,1000-2000 ETB,Two-three times,No,No,High,Yes,1,0
+Able to read and write,Unable to read and write,1000-2000 ETB,Two-three times,No,No,High,No,0,1
+Able to read and write,Unable to read and write,1000-2000 ETB,Two-three times,No,Yes,High,No,2,0
+Able to read and write,Unable to read and write,1000-2000 ETB,Two-three times,Yes,No,High,Yes,0,1
+Able to read and write,Unable to read and write,1000-2000 ETB,Two-three times,Yes,No,High,No,0,1
+Able to read and write,Unable to read and write,1000-2000 ETB,Four and above times,No,No,Low,Yes,0,1
+Able to read and write,Unable to read and write,1000-2000 ETB,Four and above times,No,No,High,Yes,0,1
+Able to read and write,Unable to read and write,1000-2000 ETB,Four and above times,No,Yes,Low,No,1,0
+Able to read and write,Unable to read and write,1000-2000 ETB,Four and above times,Yes,Yes,Low,Yes,0,1
+Able to read and write,Unable to read and write,>2000 ETB,One times,No,No,High,Yes,1,0
+Able to read and write,Unable to read and write,>2000 ETB,One times,No,No,High,No,1,1
+Able to read and write,Unable to read and write,>2000 ETB,One times,No,Yes,Low,No,1,0
+Able to read and write,Unable to read and write,>2000 ETB,Two-three times,No,No,High,Yes,0,1
+Able to read and write,Unable to read and write,>2000 ETB,Two-three times,No,Yes,High,Yes,0,1
+Able to read and write,Unable to read and write,>2000 ETB,Two-three times,Yes,Yes,High,No,0,1
+Able to read and write,Able to read and write,<1000 ETB,No,No,No,High,No,0,1
+Able to read and write,Able to read and write,<1000 ETB,No,No,Yes,High,No,1,0
+Able to read and write,Able to read and write,<1000 ETB,One times,No,No,High,No,1,1
+Able to read and write,Able to read and write,<1000 ETB,One times,No,Yes,Low,No,0,1
+Able to read and write,Able to read and write,<1000 ETB,One times,No,Yes,High,Yes,0,4
+Able to read and write,Able to read and write,<1000 ETB,One times,Yes,Yes,High,No,0,1
+Able to read and write,Able to read and write,<1000 ETB,Two-three times,No,No,High,Yes,0,1
+Able to read and write,Able to read and write,<1000 ETB,Two-three times,No,No,High,No,0,1
+Able to read and write,Able to read and write,<1000 ETB,Two-three times,Yes,No,High,No,0,1
+Able to read and write,Able to read and write,1000-2000 ETB,No,No,No,Low,No,0,1
+Able to read and write,Able to read and write,1000-2000 ETB,No,No,Yes,Low,No,0,1
+Able to read and write,Able to read and write,1000-2000 ETB,No,No,Yes,High,Yes,0,1
+Able to read and write,Able to read and write,1000-2000 ETB,No,No,Yes,High,No,1,0
+Able to read and write,Able to read and write,1000-2000 ETB,No,Yes,Yes,High,Yes,0,1
+Able to read and write,Able to read and write,1000-2000 ETB,One times,No,No,High,No,0,1
+Able to read and write,Able to read and write,1000-2000 ETB,One times,No,Yes,High,No,0,1
+Able to read and write,Able to read and write,1000-2000 ETB,Two-three times,No,No,High,Yes,0,2
+Able to read and write,Able to read and write,1000-2000 ETB,Two-three times,Yes,No,High,Yes,0,1
+Able to read and write,Able to read and write,1000-2000 ETB,Four and above times,No,Yes,High,Yes,1,0
+Able to read and write,Able to read and write,>2000 ETB,No,No,No,High,No,1,0
+Able to read and write,Able to read and write,>2000 ETB,No,No,Yes,High,No,0,1
+Able to read and write,Able to read and write,>2000 ETB,One times,No,Yes,High,Yes,1,0
+Able to read and write,Able to read and write,>2000 ETB,Two-three times,No,Yes,High,Yes,0,1
+Able to read and write,Primary education,<1000 ETB,No,No,No,High,Yes,0,1
+Able to read and write,Primary education,<1000 ETB,One times,No,No,High,Yes,0,2
+Able to read and write,Primary education,1000-2000 ETB,No,Yes,No,High,Yes,0,1
+Able to read and write,Primary education,1000-2000 ETB,One times,No,No,High,Yes,0,1
+Able to read and write,Primary education,1000-2000 ETB,One times,No,No,High,No,1,0
+Able to read and write,Primary education,1000-2000 ETB,One times,No,Yes,Low,No,0,1
+Able to read and write,Primary education,1000-2000 ETB,One times,No,Yes,High,No,4,0
+Able to read and write,Primary education,1000-2000 ETB,One times,Yes,No,Low,No,0,1
+Able to read and write,Primary education,1000-2000 ETB,Two-three times,No,Yes,Low,Yes,0,1
+Able to read and write,Primary education,1000-2000 ETB,Two-three times,No,Yes,Low,No,2,0
+Able to read and write,Primary education,1000-2000 ETB,Two-three times,No,Yes,High,No,1,0
+Able to read and write,Primary education,1000-2000 ETB,Four and above times,No,Yes,Low,No,1,0
+Able to read and write,Primary education,>2000 ETB,One times,No,Yes,Low,No,0,1
+Able to read and write,Primary education,>2000 ETB,One times,No,Yes,High,No,0,1
+Able to read and write,Secondary education and above,1000-2000 ETB,One times,No,Yes,Low,No,0,1
+Able to read and write,Secondary education and above,1000-2000 ETB,One times,No,Yes,High,No,2,0
+Able to read and write,Secondary education and above,1000-2000 ETB,Two-three times,No,Yes,Low,Yes,0,1
+Able to read and write,Secondary education and above,>2000 ETB,One times,No,Yes,High,No,1,0
+Able to read and write,Secondary education and above,>2000 ETB,Four and above times,No,Yes,High,No,1,0
+Primary education and above,Unable to read and write,<1000 ETB,No,No,No,Low,No,0,1
+Primary education and above,Unable to read and write,<1000 ETB,No,No,Yes,High,Yes,0,1
+Primary education and above,Unable to read and write,<1000 ETB,No,Yes,No,Low,Yes,0,1
+Primary education and above,Unable to read and write,<1000 ETB,One times,No,No,High,No,0,2
+Primary education and above,Unable to read and write,<1000 ETB,One times,No,Yes,Low,No,1,0
+Primary education and above,Unable to read and write,<1000 ETB,Two-three times,No,No,Low,Yes,0,1
+Primary education and above,Unable to read and write,<1000 ETB,Four and above times,No,No,High,No,0,1
+Primary education and above,Unable to read and write,<1000 ETB,Four and above times,Yes,Yes,High,Yes,0,1
+Primary education and above,Unable to read and write,1000-2000 ETB,No,No,No,High,Yes,0,1
+Primary education and above,Unable to read and write,1000-2000 ETB,No,Yes,No,High,No,0,1
+Primary education and above,Unable to read and write,1000-2000 ETB,One times,No,No,Low,Yes,0,1
+Primary education and above,Unable to read and write,1000-2000 ETB,One times,No,Yes,Low,Yes,0,1
+Primary education and above,Unable to read and write,1000-2000 ETB,One times,No,Yes,Low,No,0,1
+Primary education and above,Unable to read and write,1000-2000 ETB,Two-three times,No,No,High,No,1,1
+Primary education and above,Unable to read and write,1000-2000 ETB,Two-three times,No,Yes,Low,No,1,0
+Primary education and above,Unable to read and write,1000-2000 ETB,Two-three times,No,Yes,High,No,2,0
+Primary education and above,Unable to read and write,1000-2000 ETB,Four and above times,No,No,Low,Yes,0,1
+Primary education and above,Unable to read and write,1000-2000 ETB,Four and above times,No,Yes,Low,No,0,1
+Primary education and above,Unable to read and write,1000-2000 ETB,Four and above times,No,Yes,High,Yes,0,1
+Primary education and above,Unable to read and write,1000-2000 ETB,Four and above times,No,Yes,High,No,1,0
+Primary education and above,Unable to read and write,1000-2000 ETB,Four and above times,Yes,No,High,Yes,0,1
+Primary education and above,Unable to read and write,1000-2000 ETB,Four and above times,Yes,Yes,High,Yes,1,0
+Primary education and above,Unable to read and write,>2000 ETB,No,No,No,High,No,0,1
+Primary education and above,Unable to read and write,>2000 ETB,One times,No,Yes,Low,No,0,1
+Primary education and above,Unable to read and write,>2000 ETB,One times,No,Yes,High,No,1,0
+Primary education and above,Unable to read and write,>2000 ETB,Two-three times,Yes,No,High,Yes,1,0
+Primary education and above,Unable to read and write,>2000 ETB,Four and above times,No,Yes,High,No,2,0
+Primary education and above,Able to read and write,<1000 ETB,No,No,No,Low,No,0,1
+Primary education and above,Able to read and write,<1000 ETB,No,No,Yes,High,Yes,0,1
+Primary education and above,Able to read and write,<1000 ETB,No,No,Yes,High,No,1,0
+Primary education and above,Able to read and write,<1000 ETB,Two-three times,No,Yes,Low,No,0,1
+Primary education and above,Able to read and write,<1000 ETB,Two-three times,No,Yes,High,No,1,0
+Primary education and above,Able to read and write,<1000 ETB,Two-three times,Yes,Yes,Low,Yes,0,1
+Primary education and above,Able to read and write,<1000 ETB,Four and above times,No,No,Low,Yes,0,1
+Primary education and above,Able to read and write,<1000 ETB,Four and above times,No,Yes,High,Yes,1,0
+Primary education and above,Able to read and write,1000-2000 ETB,No,No,No,High,Yes,1,0
+Primary education and above,Able to read and write,1000-2000 ETB,No,No,Yes,Low,Yes,0,1
+Primary education and above,Able to read and write,1000-2000 ETB,No,No,Yes,High,No,1,0
+Primary education and above,Able to read and write,1000-2000 ETB,Two-three times,No,No,Low,No,0,1
+Primary education and above,Able to read and write,1000-2000 ETB,Two-three times,No,No,High,No,1,0
+Primary education and above,Able to read and write,1000-2000 ETB,Two-three times,No,Yes,High,No,1,0
+Primary education and above,Able to read and write,1000-2000 ETB,Two-three times,Yes,No,High,No,1,0
+Primary education and above,Able to read and write,>2000 ETB,No,No,Yes,Low,No,0,1
+Primary education and above,Able to read and write,>2000 ETB,One times,No,No,High,No,1,0
+Primary education and above,Able to read and write,>2000 ETB,One times,No,Yes,High,No,1,0
+Primary education and above,Able to read and write,>2000 ETB,Two-three times,No,Yes,Low,No,1,0
+Primary education and above,Able to read and write,>2000 ETB,Four and above times,No,Yes,Low,No,1,1
+Primary education and above,Able to read and write,>2000 ETB,Four and above times,No,Yes,High,Yes,1,0
+Primary education and above,Primary education,<1000 ETB,One times,No,No,High,No,0,1
+Primary education and above,Primary education,<1000 ETB,One times,No,Yes,High,No,1,0
+Primary education and above,Primary education,<1000 ETB,Two-three times,Yes,No,High,Yes,0,1
+Primary education and above,Primary education,<1000 ETB,Two-three times,Yes,No,High,No,0,1
+Primary education and above,Primary education,<1000 ETB,Four and above times,Yes,No,Low,Yes,0,1
+Primary education and above,Primary education,1000-2000 ETB,One times,No,Yes,Low,No,1,0
+Primary education and above,Primary education,1000-2000 ETB,Two-three times,No,No,High,No,1,0
+Primary education and above,Primary education,1000-2000 ETB,Two-three times,No,Yes,High,No,1,0
+Primary education and above,Primary education,1000-2000 ETB,Two-three times,Yes,Yes,Low,No,0,1
+Primary education and above,Primary education,1000-2000 ETB,Four and above times,No,Yes,Low,No,1,1
+Primary education and above,Primary education,>2000 ETB,One times,No,Yes,High,No,1,0
+Primary education and above,Primary education,>2000 ETB,One times,Yes,Yes,High,No,1,0
+Primary education and above,Primary education,>2000 ETB,Four and above times,No,No,High,No,1,0
+Primary education and above,Primary education,>2000 ETB,Four and above times,No,Yes,Low,No,0,1
+Primary education and above,Secondary education and above,<1000 ETB,One times,No,Yes,High,No,1,0
+Primary education and above,Secondary education and above,1000-2000 ETB,Two-three times,No,No,High,Yes,1,0
+Primary education and above,Secondary education and above,1000-2000 ETB,Four and above times,No,No,High,No,1,0

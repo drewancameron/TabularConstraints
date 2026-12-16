@@ -1,0 +1,11 @@
+# Exclusive breast feeding · plan before fitting
+
+Use [PMC11574394.1](https://pmc.ncbi.nlm.nih.gov/articles/PMC11574394/) Methods pp. 2–3 and Tables 2–4 p. 4. [Inputs](inputs.csv) transcribe Table 3 workplace counts with event EBF ≥6 months (right outcome column) first, then <6 months, and Table 4 crude and adjusted ORs and 95% limits, all Yes against No. Check [Questionnaire](https://pmc-oa-opendata.s3.amazonaws.com/PMC11574394.1/bmjopen-14-11-s001.docx) §D. Policy also allowed “Don’t know” without a stated mapping, so analyze only the published binary coding.
+
+Use all 327 eligible formal-sector mothers after excluding no maternity leave and EBF cessation before two months. All four indicators cover 126/201. Two missing work sectors and one missing family-support response are outside Table 4 and cannot require exclusions in these four predictors. Model N is inferred. Condition on the terms displayed after p < .2 screening. Assume ordinary unweighted independent SPSS 23 logistic maximum likelihood with an intercept, four main effects and model-based log-Wald 95% intervals.
+
+Require exact integers, every assigned crude and adjusted OR and both limits on a common allocation. Use inclusive half-last-place bands separately from max(half-unit, min(0.02, 0.05 × target)) on the OR scale. Compare direct arithmetic and necessary log-Wald conditions first, then seek integer fits. If crude rows conflict, study adjusted targets alone on the same counts, including any mathematical obstruction from the adjusted scores. If viable vary the policy and flexible-schedule overlap among events. Refit examples independently in R. Failed search is inconclusive.
+
+## Conditional plan after direct checks, before adjusted search
+
+Keeping both outcome totals and the two exact room counts among nonevents, range the two room event cells over all splits and require the room crude triple at printed precision. Also tabulate all matches if nonevent counts could vary. For an event-only replacement that meets the printed crude criterion, try to fit all four adjusted triples. The same two bands and overlap target apply. This drops the two room event counts and associated percentages explicitly and retains the other three margins and all regression targets.

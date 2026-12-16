@@ -1,0 +1,5 @@
+model,variable,cases,controls,n
+orthostatic,ccb,57,182,239
+orthostatic,goiter,57,183,240
+orthostatic,bp_controlled,57,183,240
+orthostatic,bb,57,182,239

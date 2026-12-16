@@ -1,0 +1,12 @@
+model,variable,level,reference,aor,al,au,min_se,printed_min_or,printed_max_or,printed,wider_min_or,wider_max_or,wider
+work,age,23_30,ge36,1.37,0.23,8.05,0.445797571832,1.365,1.375,open,1.35,1.39,open
+work,age,31_35,ge36,2.22,0.49,10.14,0.5404623641842,2.217087052869,2.225,open,2.2,2.24,open
+work,experience,lt1,gt10,5.53,0.59,51.74,0.6611713812292,5.525,5.535,open,5.51,5.55,open
+work,experience,1_5,gt10,3.89,0.50,30.37,0.637030674935,3.885,3.895,open,3.87,3.91,open
+work,experience,6_10,gt10,1.12,0.21,5.99,0.660387091872,1.115,1.125,open,1.1,1.14,open
+work,position,staff,manager,1.70,0.65,4.43,0.3745757339865,1.695,1.704384052965,open,1.68,1.72,open
+work,workdays,6,5,5.78,1.96,17.06,0.4791227950425,5.775,5.785,open,5.76,5.8,open
+work,workdays,7,5,8.38,1.99,35.27,0.5621711612719,8.375,8.385,open,8.36,8.4,open
+work,staffing,1_2,gt6,2.03,0.56,7.35,0.5431150166306,2.025,2.035,open,2.01,2.05,open
+work,staffing,3_4,gt6,1.15,0.30,4.41,0.592657312499,1.145,1.155,open,1.13,1.17,open
+work,staffing,5_6,gt6,0.741,0.15,3.67,0.6665570085252,0.7405,0.7415,open,0.7211969217904,0.761,open

@@ -1,0 +1,10 @@
+model,variable,cases,controls,n
+poststroke,age,169,225,394
+poststroke,marital,169,225,394
+poststroke,education,169,225,394
+poststroke,employment,169,225,394
+poststroke,location,169,225,394
+poststroke,duration,195,225,420
+poststroke,prior_depression,169,225,394
+poststroke,ihd,169,225,394
+poststroke,disability,169,225,394

@@ -1,0 +1,95 @@
+Sex,Current diarrhoea episode,Acceptable meal frequency,Vegetables,Fruits,cases,controls
+Female,No,Yes,>5 times,>5 times,0,9
+Female,No,Yes,>5 times,Never,0,1
+Female,No,Yes,>5 times,Once,9,11
+Female,No,Yes,>5 times,2-5 times,0,2
+Female,No,Yes,Never,>5 times,3,3
+Female,No,Yes,Never,Never,1,2
+Female,No,Yes,Never,Once,2,5
+Female,No,Yes,Once,>5 times,1,5
+Female,No,Yes,Once,Never,0,2
+Female,No,Yes,Once,Once,4,6
+Female,No,Yes,Once,2-5 times,2,0
+Female,No,Yes,2-5 times,>5 times,0,2
+Female,No,Yes,2-5 times,Once,0,3
+Female,No,No,>5 times,Never,1,8
+Female,No,No,>5 times,Once,6,7
+Female,No,No,>5 times,2-5 times,0,1
+Female,No,No,Never,Never,2,2
+Female,No,No,Never,Once,3,4
+Female,No,No,Once,>5 times,2,2
+Female,No,No,Once,Never,1,2
+Female,No,No,Once,Once,1,2
+Female,No,No,Once,2-5 times,0,3
+Female,No,No,2-5 times,Never,1,2
+Female,No,No,2-5 times,2-5 times,0,1
+Female,Yes,Yes,>5 times,Never,0,5
+Female,Yes,Yes,>5 times,Once,3,0
+Female,Yes,Yes,>5 times,2-5 times,1,1
+Female,Yes,Yes,Never,>5 times,1,0
+Female,Yes,Yes,Never,Never,2,1
+Female,Yes,Yes,Once,>5 times,0,2
+Female,Yes,Yes,Once,Never,0,1
+Female,Yes,Yes,Once,Once,0,1
+Female,Yes,Yes,Once,2-5 times,0,3
+Female,Yes,Yes,2-5 times,2-5 times,0,1
+Female,Yes,No,>5 times,>5 times,0,2
+Female,Yes,No,>5 times,Never,1,1
+Female,Yes,No,>5 times,Once,5,2
+Female,Yes,No,Never,>5 times,1,0
+Female,Yes,No,Never,Never,0,1
+Female,Yes,No,Once,Never,1,0
+Female,Yes,No,Once,Once,3,0
+Female,Yes,No,2-5 times,>5 times,1,0
+Female,Yes,No,2-5 times,Never,0,1
+Female,Yes,No,2-5 times,Once,0,1
+Male,No,Yes,>5 times,>5 times,1,5
+Male,No,Yes,>5 times,Once,3,2
+Male,No,Yes,>5 times,2-5 times,1,5
+Male,No,Yes,Never,>5 times,0,4
+Male,No,Yes,Never,Never,3,5
+Male,No,Yes,Never,Once,2,1
+Male,No,Yes,Once,>5 times,5,7
+Male,No,Yes,Once,Never,1,1
+Male,No,Yes,Once,Once,4,8
+Male,No,Yes,Once,2-5 times,2,0
+Male,No,Yes,2-5 times,>5 times,2,4
+Male,No,Yes,2-5 times,Never,1,1
+Male,No,Yes,2-5 times,Once,1,2
+Male,No,Yes,2-5 times,2-5 times,1,0
+Male,No,No,>5 times,>5 times,2,3
+Male,No,No,>5 times,Never,5,3
+Male,No,No,>5 times,Once,1,7
+Male,No,No,>5 times,2-5 times,2,3
+Male,No,No,Never,>5 times,4,1
+Male,No,No,Never,Never,6,3
+Male,No,No,Never,Once,4,2
+Male,No,No,Never,2-5 times,0,1
+Male,No,No,Once,>5 times,3,5
+Male,No,No,Once,Never,1,1
+Male,No,No,Once,Once,6,4
+Male,No,No,Once,2-5 times,2,4
+Male,No,No,2-5 times,>5 times,0,2
+Male,No,No,2-5 times,Once,2,0
+Male,No,No,2-5 times,2-5 times,1,0
+Male,Yes,Yes,>5 times,Never,0,2
+Male,Yes,Yes,>5 times,Once,1,1
+Male,Yes,Yes,>5 times,2-5 times,0,1
+Male,Yes,Yes,Never,>5 times,2,0
+Male,Yes,Yes,Never,Never,4,2
+Male,Yes,Yes,Never,Once,4,1
+Male,Yes,Yes,Once,Once,0,4
+Male,Yes,Yes,Once,2-5 times,0,1
+Male,Yes,Yes,2-5 times,>5 times,0,1
+Male,Yes,No,>5 times,>5 times,0,2
+Male,Yes,No,>5 times,Never,1,0
+Male,Yes,No,>5 times,2-5 times,0,2
+Male,Yes,No,Never,>5 times,1,0
+Male,Yes,No,Never,Never,4,2
+Male,Yes,No,Never,Once,1,0
+Male,Yes,No,Once,>5 times,2,0
+Male,Yes,No,Once,Once,2,0
+Male,Yes,No,Once,2-5 times,1,0
+Male,Yes,No,2-5 times,>5 times,0,1
+Male,Yes,No,2-5 times,Never,1,0
+Male,Yes,No,2-5 times,Once,3,1

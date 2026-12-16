@@ -1,0 +1,25 @@
+variable,level,N,pct_total,cases,pct_cases,controls,pct_controls
+age,15-29,364,79.1,273,75.0,91,25.0
+age,30-45,96,20.9,88,91.7,8,8.3
+residence,urban,246,53.5,183,74.4,63,25.6
+residence,rural,214,46.5,178,83.2,36,16.8
+education,Illiterate,189,41.1,163,86.2,26,13.8
+education,Primary school,108,23.5,81,75.0,27,25.0
+education,Secondary school,59,12.8,42,71.2,17,28.8
+education,High school,55,12.0,39,70.9,16,29.1
+education,University,49,10.7,36,73.5,13,26.5
+husband_education,Illiterate,182,39.6,159,87.4,23,12.6
+husband_education,Primary school,93,20.2,72,77.4,21,22.6
+husband_education,Secondary school,61,13.3,43,70.5,18,29.5
+husband_education,High school,64,13.9,42,65.6,22,34.4
+husband_education,University,60,13.0,45,75.0,15,25.0
+income,high,48,10.4,30,62.5,18,37.5
+income,low,412,89.6,331,80.3,81,19.7
+employment,employed,49,10.7,31,63.3,18,36.7
+employment,unemployed,411,89.3,330,80.3,81,19.7
+husband,employed,182,39.6,131,72.0,51,28.0
+husband,unemployed,278,60.4,230,82.7,48,17.3
+sex_last_week,yes,211,45.9,148,70.1,63,29.9
+sex_last_week,no,249,54.1,213,85.5,36,14.5
+trauma_last_month,yes,154,33.5,140,90.9,14,9.1
+trauma_last_month,no,306,66.5,221,72.2,85,27.8

@@ -1,0 +1,111 @@
+table,xml_row,variable,level,quantity,published,model_cells,counts_equal,published_pct,denominator,calculated_pct,rounding_match
+1,2,sex,Female,N,5311,5311,True,17.3,30744,17.274915430653135,True
+1,2,sex,Female,controls,5218,5218,True,98.2,5311,98.24891734136698,True
+1,2,sex,Female,cases,93,93,True,1.8,5311,1.7510826586330257,True
+1,3,sex,Male,N,25433,25433,True,82.7,30744,82.72508456934686,True
+1,3,sex,Male,controls,23809,23809,True,93.6,25433,93.6145952109464,True
+1,3,sex,Male,cases,1624,1624,True,6.4,25433,6.385404789053592,True
+1,12,marital,Single,N,12166,12166,True,39.6,30744,39.571948998178506,True
+1,12,marital,Single,controls,11236,11236,True,92.4,12166,92.35574552030248,True
+1,12,marital,Single,cases,930,930,True,7.6,12166,7.644254479697517,True
+1,13,marital,Married,N,12894,12894,True,41.9,30744,41.939890710382514,True
+1,13,marital,Married,controls,12437,12437,True,96.5,12894,96.45571583682333,True
+1,13,marital,Married,cases,457,457,True,3.5,12894,3.5442841631766715,True
+1,14,marital,Divorced/separated,N,5684,5684,True,18.5,30744,18.48816029143898,True
+1,14,marital,Divorced/separated,controls,5354,5354,True,94.2,5684,94.19422941590429,True
+1,14,marital,Divorced/separated,cases,330,330,True,5.8,5684,5.805770584095708,True
+1,19,education,Primary school/illiteracy,N,6924,6924,True,22.5,30744,22.521467603434818,True
+1,19,education,Primary school/illiteracy,controls,6716,6716,True,97.0,6924,96.99595609474292,True
+1,19,education,Primary school/illiteracy,cases,208,208,True,3.0,6924,3.0040439052570767,True
+1,20,education,Junior high school,N,10514,10514,True,34.2,30744,34.19854280510018,True
+1,20,education,Junior high school,controls,9917,9917,True,94.3,10514,94.32185657218946,True
+1,20,education,Junior high school,cases,597,597,True,5.7,10514,5.6781434278105385,True
+1,21,education,High school and junior college,N,5930,5930,True,19.3,30744,19.28831641946396,True
+1,21,education,High school and junior college,controls,5542,5542,True,93.5,5930,93.45699831365935,True
+1,21,education,High school and junior college,cases,388,388,True,6.5,5930,6.543001686340641,True
+1,22,education,College,N,7376,7376,True,24.0,30744,23.99167317200104,True
+1,22,education,College,controls,6852,6852,True,92.9,7376,92.89587852494577,True
+1,22,education,College,cases,524,524,True,7.1,7376,7.10412147505423,True
+1,24,route,Heterosexual,N,16631,16631,True,54.1,30744,54.09510798855061,True
+1,24,route,Heterosexual,controls,16074,16074,True,96.7,16631,96.65083278215381,True
+1,24,route,Heterosexual,cases,557,557,True,3.3,16631,3.349167217846191,True
+1,25,route,Homosexual,N,13741,13741,True,44.7,30744,44.69489981785064,True
+1,25,route,Homosexual,controls,12590,12590,True,91.6,13741,91.62360817989958,True
+1,25,route,Homosexual,cases,1154,1151,False,8.4,13741,8.398224292264027,True
+1,26,route,Others,N,372,372,True,1.2,30744,1.209992193598751,True
+1,26,route,Others,controls,363,363,True,97.6,372,97.58064516129032,True
+1,26,route,Others,cases,9,9,True,2.4,372,2.4193548387096775,True
+1,28,residence,Local,N,25623,25623,True,83.3,30744,83.34309133489461,True
+1,28,residence,Local,controls,24221,24221,True,94.5,25623,94.52835343246302,True
+1,28,residence,Local,cases,1402,1402,True,5.5,25623,5.471646567536978,True
+1,29,residence,Other city of Zhejiang,N,2370,2370,True,7.7,30744,7.708821233411397,True
+1,29,residence,Other city of Zhejiang,controls,2247,2247,True,94.8,2370,94.81012658227849,True
+1,29,residence,Other city of Zhejiang,cases,123,123,True,5.2,2370,5.189873417721519,True
+1,30,residence,Other province,N,2751,2751,True,8.9,30744,8.948087431693988,True
+1,30,residence,Other province,controls,2559,2559,True,93.0,2751,93.020719738277,True
+1,30,residence,Other province,cases,192,192,True,7.0,2751,6.97928026172301,True
+1,32,history,No,N,21718,21718,True,70.6,30744,70.64142596929481,True
+1,32,history,No,controls,20709,20709,True,95.4,21718,95.35408416981306,True
+1,32,history,No,cases,1009,1009,True,4.6,21718,4.645915830186942,True
+1,33,history,Yes,N,5754,5754,True,18.7,30744,18.715846994535518,True
+1,33,history,Yes,controls,5205,5205,True,90.5,5754,90.45881126173097,True
+1,33,history,Yes,cases,549,549,True,9.5,5754,9.54118873826903,True
+1,34,history,Unknown,N,3272,3272,True,10.6,30744,10.64272703616966,True
+1,34,history,Unknown,controls,3113,3113,True,95.1,3272,95.14058679706602,True
+1,34,history,Unknown,cases,159,159,True,4.9,3272,4.859413202933985,True
+1,36,institution,CDC,N,4147,4147,True,13.5,30744,13.4888108248764,True
+1,36,institution,CDC,controls,3915,3917,False,94.5,4147,94.4055944055944,False
+1,36,institution,CDC,cases,230,230,True,5.5,4147,5.546177959971064,True
+1,37,institution,Municipal hospital,N,7821,7821,True,25.4,30744,25.439110070257613,True
+1,37,institution,Municipal hospital,controls,7289,7289,True,93.2,7821,93.1978007927375,True
+1,37,institution,Municipal hospital,cases,532,532,True,6.8,7821,6.802199207262499,True
+1,38,institution,County hospital,N,18285,18285,True,59.5,30744,59.47501951600312,True
+1,38,institution,County hospital,controls,17347,17347,True,94.9,18285,94.87011211375444,True
+1,38,institution,County hospital,cases,938,938,True,5.1,18285,5.129887886245556,True
+1,39,institution,Community health service center,N,491,491,True,1.6,30744,1.5970595888628676,True
+1,39,institution,Community health service center,controls,474,474,True,96.5,491,96.5376782077393,True
+1,39,institution,Community health service center,cases,17,17,True,3.5,491,3.4623217922606924,True
+2,3,sex,Female,N,5311,5311,True,,,,
+2,3,sex,Female,cases,93,93,True,1.8,5311,1.7510826586330257,True
+2,4,sex,Male,N,25433,25433,True,,,,
+2,4,sex,Male,cases,1624,1624,True,6.4,25433,6.385404789053592,True
+2,6,marital,Single,N,12166,12166,True,,,,
+2,6,marital,Single,cases,930,930,True,7.6,12166,7.644254479697517,True
+2,7,marital,Married,N,12894,12894,True,,,,
+2,7,marital,Married,cases,457,457,True,3.5,12894,3.5442841631766715,True
+2,8,marital,Divorced/separated,N,5684,5684,True,,,,
+2,8,marital,Divorced/separated,cases,330,330,True,5.8,5684,5.805770584095708,True
+2,10,education,Primary school/illiteracy,N,6924,6924,True,,,,
+2,10,education,Primary school/illiteracy,cases,208,208,True,3.0,6924,3.0040439052570767,True
+2,11,education,Junior high school,N,10514,10514,True,,,,
+2,11,education,Junior high school,cases,597,597,True,5.7,10514,5.6781434278105385,True
+2,12,education,High school and junior college,N,5930,5930,True,,,,
+2,12,education,High school and junior college,cases,388,388,True,6.5,5930,6.543001686340641,True
+2,13,education,College,N,7376,7376,True,,,,
+2,13,education,College,cases,524,524,True,7.1,7376,7.10412147505423,True
+2,15,route,Heterosexual,N,16631,16631,True,,,,
+2,15,route,Heterosexual,cases,557,557,True,3.3,16631,3.349167217846191,True
+2,16,route,Homosexual,N,13741,13741,True,,,,
+2,16,route,Homosexual,cases,1151,1151,True,8.4,13741,8.37639182010043,True
+2,17,route,Others,N,372,372,True,,,,
+2,17,route,Others,cases,9,9,True,2.4,372,2.4193548387096775,True
+2,19,residence,Local,N,25623,25623,True,,,,
+2,19,residence,Local,cases,1402,1402,True,5.5,25623,5.471646567536978,True
+2,20,residence,Other city of Zhejiang,N,2370,2370,True,,,,
+2,20,residence,Other city of Zhejiang,cases,123,123,True,5.2,2370,5.189873417721519,True
+2,21,residence,Other province,N,2751,2751,True,,,,
+2,21,residence,Other province,cases,192,192,True,7.0,2751,6.97928026172301,True
+2,23,history,No,N,21718,21718,True,,,,
+2,23,history,No,cases,1009,1009,True,4.6,21718,4.645915830186942,True
+2,24,history,Yes,N,5754,5754,True,,,,
+2,24,history,Yes,cases,549,549,True,9.5,5754,9.54118873826903,True
+2,25,history,Unknown,N,3272,3272,True,,,,
+2,25,history,Unknown,cases,159,159,True,4.9,3272,4.859413202933985,True
+2,27,institution,CDC,N,4147,4147,True,,,,
+2,27,institution,CDC,cases,230,230,True,5.5,4147,5.546177959971064,True
+2,28,institution,Municipal hospital,N,7821,7821,True,,,,
+2,28,institution,Municipal hospital,cases,532,532,True,6.8,7821,6.802199207262499,True
+2,29,institution,County hospital,N,18285,18285,True,,,,
+2,29,institution,County hospital,cases,938,938,True,5.1,18285,5.129887886245556,True
+2,30,institution,Community health service center,N,491,491,True,,,,
+2,30,institution,Community health service center,cases,17,17,True,3.5,491,3.4623217922606924,True

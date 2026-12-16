@@ -1,0 +1,5 @@
+model,variable,level,reference,aor,al,au,min_se,printed_min_or,printed_max_or,printed,wider_min_or,wider_max_or,wider
+ebf,policy,yes,no,1.87,0.86,4.06,0.3774375093887,1.865,1.875,open,1.85,1.89,open
+ebf,flexible,yes,no,2.58,1.15,5.78,0.3711029360353,2.575,2.584893614832,open,2.56,2.6,open
+ebf,breaks,yes,no,1.06,0.54,2.08,0.298909107231,1.055,1.065,open,1.04,1.08,open
+ebf,room,yes,no,1.42,0.78,2.59,0.2838627168762,1.415406302091,1.425,open,1.4,1.44,open

@@ -1,0 +1,5 @@
+variance,width,severe_slices,nonsevere_extensions,completed_pools,score_survivors,or_pools,variance_candidates,joint_pools,allocations
+stata,0.005,3507,620959,10211590,67367,162,15,0,0
+HC0,0.005,3507,620959,10211590,67367,162,15,0,0
+stata,0.02,12252,7434750,121564972,9073821,40661,8015,1158,2003
+HC0,0.02,12252,7434750,121564972,9073821,40661,7757,1142,2006

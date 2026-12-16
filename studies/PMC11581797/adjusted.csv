@@ -1,0 +1,11 @@
+model,variable,level,reference,aor,al,au,min_se,printed_min_or,printed_max_or,printed,wider_min_or,wider_max_or,wider
+T5,age,18–24,≥ 45,1.13,0.55,2.33,0.3286029002745,1.125666469253,1.135,open,1.11,1.15,open
+T5,age,25–34,≥ 45,1.42,0.74,2.74,0.3042419373717,1.417824037037,1.425,open,1.4,1.44,open
+T5,age,35–44,≥ 45,1.47,0.71,3.04,0.3358757302867,1.465,1.475,open,1.45,1.49,open
+T5,duration,One and/or more than 1 year,Less than 1 year,4.27,2.62,6.96,0.2081367648594,4.265,4.275,open,4.25,4.29,open
+T5,occupancy,≥ 10,< 10,1.46,0.85,2.52,0.2010574617469,1.45779799698,1.465,open,1.440486029089,1.48,open
+T5,soap,Without soap,Water and soap,1.62,1.06,2.48,0.2034275702018,1.615897583388,1.625,open,1.6,1.64,open
+T5,meals,Sometimes,Always,2.83,1.79,4.46,0.2057044556638,2.825,2.831020134157,open,2.81,2.847595476889,open
+T5,fruit,Without washing,After washing,1.02,0.62,1.66,0.2032090609225,1.015,1.020110288155,open,1,1.036918511745,open
+T5,hygiene,Not clean,Clean,3.18,2.00,4.99,0.2081367648594,3.175,3.164644529801,wald_symmetry,3.16,3.181226178693,open
+T5,trimming,Untrimmed,Trimmed,2.09,1.29,3.37,0.2278729887276,2.085,2.090603979715,open,2.07,2.107344300298,open

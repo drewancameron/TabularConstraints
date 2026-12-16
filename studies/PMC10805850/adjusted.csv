@@ -1,0 +1,13 @@
+model,variable,level,reference,aor,al,au,min_se,printed_min_or,printed_max_or,printed,wider_min_or,wider_max_or,wider
+poor_selfcare,sex,female,male,0.68,0.39,1.18,0.2464244523683,0.675,0.6841600689897,open,0.66,0.7,open
+poor_selfcare,residence,rural,urban,5.76,2.47,13.43,0.4139870445988,5.755,5.765,open,5.74,5.78,open
+poor_selfcare,education,illiterate,college_plus,2.64,1.21,5.75,0.3639084161853,2.635,2.644300474606,open,2.62,2.66,open
+poor_selfcare,education,primary,college_plus,1.11,0.51,2.45,0.3644231507523,1.111181803307,1.115,open,1.091192008768,1.13,open
+poor_selfcare,education,secondary,college_plus,1.72,0.75,3.97,0.3883215816738,1.718698635596,1.725,open,1.7,1.74,open
+poor_selfcare,traditional,yes,no,1.34,0.59,3.05,0.3665351467689,1.335,1.345,open,1.32,1.36,open
+poor_selfcare,alcohol,yes,no,1.06,0.50,2.21,0.328831431454,1.055,1.057627060925,open,1.04,1.076847250078,open
+poor_selfcare,hospital,yes,no,2.09,1.21,3.61,0.2494446824288,2.085,2.095,open,2.07,2.11,open
+poor_selfcare,nyha,II,I,1.80,0.66,4.90,0.4500827987662,1.795,1.805,open,1.78,1.82,open
+poor_selfcare,nyha,III,I,1.27,0.46,3.49,0.4471131319256,1.265,1.274823517198,open,1.25,1.29,open
+poor_selfcare,nyha,IV,I,1.88,0.28,12.60,0.8819171036882,1.875,1.885,open,1.86,1.9,open
+poor_selfcare,meds,ge5,lt5,1.83,1.01,3.33,0.2775173103088,1.828011214408,1.835,open,1.810220980985,1.85,open

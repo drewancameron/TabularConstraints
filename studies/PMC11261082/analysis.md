@@ -1,0 +1,5 @@
+# Analysis plan
+
+Use [Tables 1–4](https://pmc.ncbi.nlm.nih.gov/articles/PMC11261082/), Methods on eligibility and SPSS 25, and the Table 4 adjustment note. Of 580 women, 6 with incomplete questionnaires, 2 with twins and 20 whose last child died were excluded. The 552 remaining include 176 EPDS ≥10 and 376 below 10. Table 4 uses 21 binary predictors. Assume no further exclusions as all fitted terms have full counts. Partner education and breastfeeding have smaller denominators but do not enter Table 4. Use the integer counts, record any distinct constraint from rounded outcome percentages and preserve the printed reference groups. Check possible reference reversals as labeled sensitivities.
+
+Assume an intercept, categorical main effects and independent binomial logistic regression with model-based log-Wald 95% limits. Require every Table 4 crude and adjusted estimate and both endpoints on one allocation. Use ±0.005 printed, then max(0.005,min(0.02,0.05 × target)). A fixed crude contradiction rules out this conjunction. For a disputed row examine whether excluding a subset of the tabulated cells could reproduce the estimate and both endpoints.

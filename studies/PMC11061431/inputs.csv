@@ -1,0 +1,3 @@
+predictor,level,reference,n_level,n_reference,n_stunted,published_OR,published_lower,published_upper
+Family size,1–4,≥5,192,209,197,1.70,1.15,2.52
+Dietary diversity,Poor,Good,297,104,197,2.30,1.45,3.64

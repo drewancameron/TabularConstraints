@@ -1,0 +1,19 @@
+model,variable,level,reference,cases,controls,cor,cl,cu,aor,al,au
+T6,sex,Male,1,24,194,,,,,,
+T6,sex,Female,0,109,171,5.1,3.16,8.38,10.8,5.3,21.8
+T6,age,19–24,1,6,36,,,,,,
+T6,age,25–34,0,14,117,0.7,0.25,2,0.78,0.24,2.48
+T6,age,35–44,0,32,91,2.1,0.81,5.4,2.3,0.73,6.97
+T6,age,45–54,0,30,61,2.9,1.1,7.7,3.6,1.17,11.27
+T6,age,55–64,0,31,42,4.4,1.6,11.8,6.1,1.88,19.83
+T6,age,>64,0,20,18,6.6,2.2,19.5,9.1,2.41,34.92
+T6,education,No School,0,29,56,3,1.6,5.6,,,
+T6,education,Primary school,0,34,74,2.6,1.5,4.8,,,
+T6,education,Secondary,0,45,89,2.9,1.7,5.1,,,
+T6,education,University,1,25,146,,,,,,
+T6,bmi,<25,1,23,196,,,,,,
+T6,bmi,> = 25,0,110,169,5.5,3.4,9,4.5,2.5,8
+T6,sitting,Less than 8 hrs,1,100,346,,,,,,
+T6,sitting,8 or more,0,33,19,6,3.3,11,3.5,1.6,7.5
+T6,exercise,Vigorous / moderate,1,10,82,,,,,,
+T6,exercise,Low or none,0,123,283,3.5,1.78,7.1,2.5,1.1,5.7

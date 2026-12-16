@@ -1,0 +1,17 @@
+model,variable,level,reference,aor,al,au,min_se,printed_min_or,printed_max_or,printed,wider_min_or,wider_max_or,wider
+Table4,bmi,Underweight,Obesity,0.77,0.13,4.32,0.3774769552277,0.765,0.764117137617,wald_symmetry,0.75,0.7696817524146,open
+Table4,bmi,Normal weight,Obesity,1.18,0.36,3.84,0.3210646574976,1.175,1.184662399167,open,1.16,1.2,open
+Table4,bmi,Over weight,Obesity,0.62,0.19,2.03,0.3297204267292,0.615,0.625,open,0.6023329643976,0.6395115323432,open
+Table4,family,>5,<5,1.67,0.90,3.09,0.2283832221897,1.665,1.673611364684,open,1.65,1.69,open
+Table4,income,Low,High,8.0,3.40,19.2,0.3434230369758,8.063141447352,8.05,wald_symmetry,8.045309192318,8.05,open
+Table4,income,Medium,High,2.75,1.49,5.55,0.2480330713396,2.869551358662,2.755,wald_symmetry,2.851157659618,2.77,wald_symmetry
+Table4,treatment,Oral hypoglycemic,Insulin,1.61,0.41,6.24,0.5039149333442,1.605,1.609868007012,open,1.59,1.63,open
+Table4,treatment,Combination,Insulin,1.09,0.27,4.33,0.5191608485173,1.085,1.091844769187,open,1.07,1.11,open
+Table4,member,No,Yes,1.57,0.76,3.25,0.2570517623709,1.565239598272,1.575,open,1.55,1.59,open
+Table4,susceptibility,Low,High,2.97,1.62,5.45,0.2369341100051,2.965413124676,2.975,open,2.95,2.99,open
+Table4,benefits,Low,High,1.64,0.92,2.99,0.2134710525356,1.652656951699,1.645,wald_symmetry,1.634931191213,1.66,open
+Table4,glycemia,>126,<126,2.15,1.17,3.94,0.2258838989627,2.145,2.152992104026,open,2.13,2.17,open
+Table4,knowledge,Low,High,2.88,1.49,5.55,0.2280497855541,2.875,2.881791977225,open,2.86,2.9,open
+Table4,food_security,Food insecure,Food secure,12.7,5.79,28.2,0.2915330111645,12.76118137164,12.75,wald_symmetry,12.74462631857,12.75,open
+Table4,depression,Mild,Minimal,2.05,0.92,4.54,0.3089814039218,2.045,2.050396303157,open,2.03,2.07,open
+Table4,depression,Moderate,Minimal,1.49,0.49,4.47,0.4102780894947,1.485,1.488329600593,open,1.47,1.51,open

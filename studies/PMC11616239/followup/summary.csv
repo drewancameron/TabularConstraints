@@ -1,0 +1,5 @@
+band,rule,n,fixed_totals,fixed_yes,fixed_no,fixed_total_lt6,fixed_total_mo6_12,fixed_total_gt12,fixed_yes_lt6,fixed_yes_mo6_12,fixed_yes_gt12,fixed_no_lt6,fixed_no_mo6_12,fixed_no_gt12,changed_0,changed_1,changed_2,changed_3,changed_4,changed_5,changed_6,min_absolute_change,n_at_min_absolute
+printed,odds,31,1,0,1,1,1,1,1,0,0,1,1,2,0,0,1,0,0,1,29,26,1
+printed,joint,1,1,0,1,1,1,1,1,0,0,1,1,1,0,0,1,0,0,0,0,26,1
+wider,odds,36418,1,0,1,170,121,180,541,229,369,279,226,319,0,0,1,3,204,1542,34668,26,1
+wider,joint,543,1,0,1,40,9,9,59,0,13,40,14,15,0,0,1,1,41,52,448,26,1

@@ -1,0 +1,17 @@
+model,variable,cases,controls,n
+T6,sex,177,183,360
+T6,workplace,177,183,360
+T6,children,177,183,360
+T6,night,177,183,360
+T6,satisfaction,177,183,360
+T6,abuse,177,183,360
+T6,difficulty,177,183,360
+T6,resources,177,183,360
+T6,superiors,177,183,360
+T6,physicians,177,183,360
+T6,promotion,177,183,360
+T6,development,177,183,360
+T6,alcohol,177,183,360
+T6,support,177,183,360
+T6,anxiety,177,183,360
+T6,depression,177,183,360

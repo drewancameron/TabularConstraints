@@ -1,0 +1,16 @@
+model,variable,cases,controls,n
+burnout,age,278,330,608
+burnout,sex,278,330,608
+burnout,marital,278,330,608
+burnout,workplace,278,330,608
+burnout,rank,278,330,608
+burnout,medication,278,330,608
+burnout,exercise,278,330,608
+burnout,demand,278,330,608
+burnout,organizational,278,330,608
+burnout,operational,278,330,608
+burnout,work_family,278,330,608
+burnout,satisfaction,278,330,608
+burnout,sleep,278,330,608
+burnout,clarity,278,330,608
+burnout,security,278,330,608

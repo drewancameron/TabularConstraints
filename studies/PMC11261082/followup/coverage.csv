@@ -1,0 +1,7 @@
+tolerance,Y,U,max_triples,unattainable_triples
+0.005,176,376,15,Marital status | Income for household living | Complications during the last pregnancy | Support from partner | Support from parents-in-law | Depressive symptoms during the last pregnancy
+0.005,376,176,15,Marital status | Income for household living | Complications during the last pregnancy | Support from partner | Support from parents-in-law | Depressive symptoms during the last pregnancy
+0.02,176,376,19,Support from partner | Support from parents-in-law
+0.02,253,265,19,Marital status | Birth assistant
+0.02,265,253,19,Marital status | Birth assistant
+0.02,376,176,19,Support from partner | Support from parents-in-law

@@ -1,0 +1,45 @@
+model,variable,level,source,expected_total,reported_cases_plus_controls,difference
+depression,age,age60_64,Table 1,147,147,0
+depression,age,age65_70,Table 1,118,141,23
+depression,age,gt70,Table 1,115,115,0
+depression,sex,male,Table 1,198,198,0
+depression,sex,female,Table 1,182,182,0
+depression,marital,married,Table 1,291,291,0
+depression,marital,single_widowed,Table 1 (20 + 69),89,89,0
+depression,residence,urban,Table 1,172,172,0
+depression,residence,rural,Table 1,208,208,0
+depression,education,low,Table 1,157,157,0
+depression,education,middle,Table 1,134,134,0
+depression,education,university,Table 1,89,89,0
+depression,living,alone,Table 1,40,40,0
+depression,living,not_alone,Table 1,340,340,0
+depression,employment,employed,Table 1,59,59,0
+depression,employment,retired,Table 1,91,91,0
+depression,employment,not_employed,Table 1,230,230,0
+depression,income,none_social_savings,Table 1,55,133,78
+depression,income,family,Table 1,148,148,0
+depression,income,retirement_private,Table 1,177,207,30
+depression,ncd,yes,Table 1,298,298,0
+depression,ncd,no,Table 1 (380 minus 298),82,82,0
+anxiety,age,age60_64,Table 1,147,147,0
+anxiety,age,age65_70,Table 1,118,118,0
+anxiety,age,gt70,Table 1,115,115,0
+anxiety,sex,male,Table 1,198,198,0
+anxiety,sex,female,Table 1,182,182,0
+anxiety,marital,married,Table 1,291,291,0
+anxiety,marital,single_widowed,Table 1 (20 + 69),89,89,0
+anxiety,residence,urban,Table 1,172,172,0
+anxiety,residence,rural,Table 1,208,208,0
+anxiety,education,low,Table 1,157,157,0
+anxiety,education,middle,Table 1,134,134,0
+anxiety,education,university,Table 1,89,89,0
+anxiety,living,alone,Table 1,40,40,0
+anxiety,living,not_alone,Table 1,340,340,0
+anxiety,employment,employed,Table 1,59,59,0
+anxiety,employment,retired,Table 1,91,91,0
+anxiety,employment,not_employed,Table 1,230,230,0
+anxiety,income,none_social_savings,Table 1,55,55,0
+anxiety,income,family,Table 1,148,148,0
+anxiety,income,retirement_private,Table 1,177,177,0
+anxiety,ncd,yes,Table 1,298,298,0
+anxiety,ncd,no,Table 1 (380 minus 298),82,82,0

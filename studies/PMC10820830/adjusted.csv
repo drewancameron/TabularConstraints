@@ -1,0 +1,10 @@
+model,variable,level,reference,aor,al,au,min_se,printed_min_or,printed_max_or,printed,wider_min_or,wider_max_or,wider
+anxiety,gender,female,male,1.674,1.090,2.571,0.2031586594109,1.6735,1.6745,open,1.654,1.694,open
+anxiety,religious,no,yes,0.648,0.386,1.090,0.2476936725044,0.6480758057511,0.6485,open,0.628,0.668,open
+anxiety,living,roommates,alone,1.498,0.931,2.412,0.2285850448476,1.497965536987,1.4985,open,1.478,1.518,open
+anxiety,living,family,alone,1.518,0.864,2.666,0.2732117408374,1.5175,1.518284969958,open,1.498,1.538,open
+anxiety,hungarian,medium,poor,0.928,0.541,1.593,0.2596419036619,0.9277641133392,0.9285,open,0.908,0.948,open
+anxiety,hungarian,good,poor,0.584,0.207,1.649,0.4965227056823,0.5835,0.5845,open,0.565988383273,0.6022932425322,open
+anxiety,tobacco,yes,no,1.687,0.913,3.116,0.2909513854054,1.6865,1.68728265267,open,1.667,1.707,open
+anxiety,health,poor,good,1.736,1.098,2.744,0.220465336509,1.7355,1.736327518068,open,1.716,1.756,open
+anxiety,food,insecure,secure,2.047,1.327,3.157,0.2094097339505,2.0465,2.0473351582,open,2.027,2.067,open

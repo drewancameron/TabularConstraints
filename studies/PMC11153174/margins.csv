@@ -1,0 +1,9 @@
+model,variable,cases,controls,n
+Table3,education,139,482,621
+Table3,husband_education,139,482,621
+Table3,income,139,482,621
+Table3,visits,139,482,621
+Table3,morbidity,139,482,621
+Table3,nutrition_info,139,482,621
+Table3,autonomy,139,482,621
+Table3,food_insecurity,139,482,621

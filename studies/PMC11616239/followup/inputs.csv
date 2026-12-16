@@ -1,0 +1,4 @@
+level,table3_total,table3_pct,table4_yes,table4_no,reference,or,lower,upper
+lt6,82,20.8,26,56,0,0.532,0.299,0.946
+mo6_12,179,45.4,98,98,0,0.947,0.603,1.485
+gt12,133,33.8,71,71,1,,,

@@ -1,0 +1,15 @@
+model,variable,level,reference,cases,controls,cor,cl,cu,aor,al,au
+underweight,religion,hindu,0,28,12,4.85,1.88,12.48,6.741,2.12,21.39
+underweight,religion,muslim,1,13,27,,,,,,
+underweight,caste,general,0,33,25,2.31,0.83,6.35,1.293,0.39,4.39
+underweight,caste,other,1,8,14,,,,,,
+underweight,status,ge_middle,0,26,19,1.83,0.77,4.46,2.012,0.62,6.51
+underweight,status,lt_middle,1,15,20,,,,,,
+underweight,morbidity,present,0,35,22,4.50,1.54,13.17,11.61,2.71,49.77
+underweight,morbidity,absent,1,17,6,,,,,,
+underweight,cash,no,0,37,31,2.39,0.66,8.69,4.39,0.87,22.21
+underweight,cash,yes,1,4,8,,,,,,
+underweight,counselling,no,0,7,5,1.40,0.40,4.85,7.25,1.22,43.13
+underweight,counselling,yes,1,34,34,,,,,,
+underweight,security,low_or_very_low,0,5,3,1.67,0.37,7.50,1.22,0.18,8.20
+underweight,security,high_or_marginal,1,36,36,,,,,,

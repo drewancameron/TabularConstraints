@@ -1,0 +1,13 @@
+model,variable,level,reference,aor,al,au,min_se,printed_min_or,printed_max_or,printed,wider_min_or,wider_max_or,wider
+adequate,sex,male,female,1.16,0.7,1.9,0.2075799539152,1.155,1.165,open,1.14,1.18,open
+adequate,age,65_74,ge85,8.32,3.9,18.1,0.3558281165447,8.336216168023,8.325,wald_symmetry,8.336216168023,8.34,open
+adequate,age,75_84,ge85,2.90,1.1,7.9,0.3903191995299,2.895,2.905,open,2.88,2.92,open
+adequate,credit,yes,no,1.23,0.7,2.1,0.2184074660737,1.225,1.235,open,1.21,1.25,open
+adequate,walk,yes,no,0.95,0.2,3.9,0.3234913392372,0.945,0.955,open,0.93,0.97,open
+adequate,bath,yes,no,1.67,0.4,6.4,0.3500250769243,1.665,1.675,open,1.65,1.69,open
+adequate,carry,yes,no,4.22,0.9,19.9,0.2524712454982,4.215,4.225,open,4.2,4.24,open
+adequate,pick,yes,no,1.54,0.4,6.0,0.2632326615006,1.535,1.545,open,1.52,1.56,open
+adequate,stand,yes,no,1.13,.2,5.3,0.3494403003156,1.125,1.135,open,1.11,1.15,open
+adequate,company,sometimes,alone,1.86,1.03,3.4,0.2528661055826,1.855,1.865,open,1.84,1.88,open
+adequate,company,family,alone,4.96,2.6,9.4,0.2789405491485,4.955,4.965,open,4.94,4.98,open
+adequate,secure,yes,no,3.13,1.8,5.4,0.2181986293183,3.125,3.135,open,3.11,3.15,open

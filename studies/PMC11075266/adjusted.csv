@@ -1,0 +1,15 @@
+model,variable,level,reference,aor,al,au,min_se,printed_min_or,printed_max_or,printed,wider_min_or,wider_max_or,wider
+prenatal,residence,rural,urban,1.20,0.61,2.37,0.2368606523535,1.196170974401,1.205,open,1.18,1.22,open
+prenatal,income,le2000,gt2000,3.85,2.08,7.13,0.2557020953469,3.845045513385,3.855,open,3.83,3.87,open
+prenatal,gravidity,1,ge5,1.67,0.41,3.31,0.4923018495914,1.665,1.172913040255,wald_symmetry,1.65,1.196620240511,wald_symmetry
+prenatal,gravidity,2_34,ge5,1.69,0.84,3.40,0.3945446404075,1.809353739211,1.57137597717,se_bound,1.776850378627,1.578298338303,se_bound
+prenatal,contraception,yes,no,0.53,0.28,0.98,0.2382994254328,0.525,0.529834879939,open,0.51,0.542217668469,open
+prenatal,intention,unintended,intended,2.24,1.27,3.98,0.2396341576101,2.242403844092,2.245,open,2.224859546129,2.26,open
+prenatal,trimester,first,third,2.14,0.69,6.63,0.4548444724721,2.135,2.145,open,2.12,2.16,open
+prenatal,trimester,second,third,1.60,0.83,3.05,0.2652191416176,1.595,1.597161544741,open,1.58,1.615394688613,open
+prenatal,substance,yes,no,1.58,0.74,3.35,0.309064620333,1.575,1.58097280179,open,1.56,1.6,open
+prenatal,violence,yes,no,0.63,0.31,1.29,0.2473489029469,0.6260391361568,0.635,open,0.6115676577452,0.65,open
+prenatal,previous,yes,no,5.09,2.77,9.35,0.2557020953469,5.085,5.095,open,5.07,5.11,open
+prenatal,support,poor,strong,5.08,2.15,11.99,0.3880078607685,5.075,5.084213311811,open,5.06,5.1,open
+prenatal,support,moderate,strong,1.24,0.51,3.02,0.4093566807089,1.235,1.245,open,1.22,1.26,open
+prenatal,satisfaction,dissatisfied,satisfied,2.37,1.30,4.33,0.2491640512527,2.366616783512,2.375,open,2.35,2.39,open

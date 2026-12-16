@@ -1,0 +1,9 @@
+model,variable,level,reference,cases,controls,cor,cl,cu,aor,al,au
+orthostatic,ccb,yes,0,27,119,0.476,0.261,0.871,2.029,1.084,3.799
+orthostatic,ccb,no,1,30,63,,,,,,
+orthostatic,goiter,yes,0,5,3,0.173,0.040,0.75,0.133,0.021,0.858
+orthostatic,goiter,no,1,52,180,,,,,,
+orthostatic,bp_controlled,yes,0,43,111,0.502,0.256,0.983,0.517,0.258,1.036
+orthostatic,bp_controlled,no,1,14,72,,,,,,
+orthostatic,bb,yes,0,27,119,0.501,0.187,1.341,1.705,0.421,6.903
+orthostatic,bb,no,1,30,63,,,,,,

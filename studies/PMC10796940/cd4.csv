@@ -1,0 +1,2 @@
+max_abs_error,yes_low,yes_middle,yes_high,no_low,no_middle,no_high,cor_low,cl_low,cu_low,cor_middle,cl_middle,cu_middle,printed,wider
+0.02741061755146279,59,90,71,8,104,88,9.140845070422536,4.099434216414142,20.38209279390639,1.0725893824485373,0.7039225536811469,1.634338859189968,False,False

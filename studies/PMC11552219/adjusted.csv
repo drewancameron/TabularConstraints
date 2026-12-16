@@ -1,0 +1,5 @@
+model,variable,level,reference,aor,al,au,min_se,printed_min_or,printed_max_or,printed,wider_min_or,wider_max_or,wider
+orthostatic,ccb,yes,no,2.029,1.084,3.799,0.3076471153577,2.028712584375,2.0295,open,2.009,2.049,open
+orthostatic,goiter,yes,no,0.133,0.021,0.858,0.7470740646814,0.1325848784741,0.1335,open,0.1292984918706,0.1391398576972,open
+orthostatic,bp_controlled,yes,no,0.517,0.258,1.036,0.3429027315143,0.5165,0.5175,open,0.4990206408557,0.534855494503,open
+orthostatic,bb,yes,no,1.705,0.421,6.903,0.3076471153577,1.7045,1.7055,open,1.685,1.725,open

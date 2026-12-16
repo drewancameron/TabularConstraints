@@ -1,0 +1,8 @@
+model,variable,cases,controls,n
+delay,age,311,196,507
+delay,education,311,196,507
+delay,condom,311,196,507
+delay,travel,311,196,507
+delay,approach,311,196,507
+delay,cbhi,311,196,507
+delay,distance,311,196,507

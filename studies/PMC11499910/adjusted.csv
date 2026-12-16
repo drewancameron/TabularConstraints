@@ -1,0 +1,11 @@
+model,variable,level,reference,aor,al,au,min_se,printed_min_or,printed_max_or,printed,wider_min_or,wider_max_or,wider
+disability,age,y65_69,y60_64,0.82,0.44,1.54,0.2608660730535,0.8171444180804,0.825,open,0.8,0.84,open
+disability,age,ge70,y60_64,2.24,1.03,4.96,0.2917968711736,2.25363595108,2.245,wald_symmetry,2.233696487887,2.26,open
+disability,marital,divorced,married,1.32,0.66,3.08,0.2305354893336,1.419198717587,1.325,wald_symmetry,1.399428454763,1.34,wald_symmetry
+disability,marital,widowed,married,1.10,0.59,2.04,0.2237886869886,1.095,1.103075246753,open,1.08,1.12,open
+disability,active,no,yes,2.42,1.18,4.96,0.2947961741151,2.415,2.425,open,2.4,2.44,open
+disability,comorbidity,yes,no,2.95,1.47,5.94,0.2766696268775,2.948690387274,2.955,open,2.93,2.97,open
+disability,hospital,yes,no,0.91,0.55,1.49,0.1861765932086,0.905,0.9108924195535,open,0.89,0.9277391874875,open
+disability,cognitive,yes,no,3.66,2.26,5.93,0.1984123821585,3.655253069214,3.665,open,3.64,3.68,open
+disability,drugs,yes,no,3.61,2.12,6.16,0.2023757639335,3.608022311461,3.615,open,3.590821632997,3.63,open
+disability,depression,yes,no,1.70,1.08,2.69,0.1876797863893,1.698933488987,1.705,open,1.682319826906,1.72,open

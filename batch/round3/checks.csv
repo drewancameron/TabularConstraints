@@ -1,0 +1,15 @@
+pmcid,topic,model,source,report,distinct_outcome_totals,crude_contrasts,crude_necessary_fail_printed,crude_necessary_fail_wider,adjusted_contrasts,adjusted_necessary_fail_printed,adjusted_necessary_fail_wider
+PMC11518758,social_science,isolation,https://pmc.ncbi.nlm.nih.gov/articles/PMC11518758/,../../studies/PMC11518758/README.md,1,3,2,0,3,0,0
+PMC11518758,social_science,loneliness,https://pmc.ncbi.nlm.nih.gov/articles/PMC11518758/,../../studies/PMC11518758/README.md,1,4,0,0,4,1,1
+PMC11574394,social_science,ebf,https://pmc.ncbi.nlm.nih.gov/articles/PMC11574394/,../../studies/PMC11574394/README.md,1,4,1,1,4,0,0
+PMC11349100,nutrition,adequate,https://pmc.ncbi.nlm.nih.gov/articles/PMC11349100/,../../studies/PMC11349100/README.md,1,12,0,0,12,1,0
+PMC10801196,nutrition,relapse,https://pmc.ncbi.nlm.nih.gov/articles/PMC10801196/,../../studies/PMC10801196/README.md,2,17,6,4,17,1,0
+PMC11368320,nutrition,underweight,https://pmc.ncbi.nlm.nih.gov/articles/PMC11368320/,../../studies/PMC11368320/README.md,2,7,3,2,7,1,0
+PMC11524500,psychology,S1M4,https://pmc.ncbi.nlm.nih.gov/articles/PMC11524500/,../../studies/PMC11524500/README.md,1,0,0,0,4,0,0
+PMC11430934,psychology,work,https://pmc.ncbi.nlm.nih.gov/articles/PMC11430934/,../../studies/PMC11430934/README.md,1,11,5,0,11,0,0
+PMC11075266,psychology,prenatal,https://pmc.ncbi.nlm.nih.gov/articles/PMC11075266/,../../studies/PMC11075266/README.md,3,14,5,5,14,2,2
+PMC10920864,epidemiology,initial,https://pmc.ncbi.nlm.nih.gov/articles/PMC10920864/,../../studies/PMC10920864/README.md,1,0,0,0,3,1,0
+PMC10805850,epidemiology,poor_selfcare,https://pmc.ncbi.nlm.nih.gov/articles/PMC10805850/,../../studies/PMC10805850/README.md,1,12,3,0,12,0,0
+PMC11499910,epidemiology,disability,https://pmc.ncbi.nlm.nih.gov/articles/PMC11499910/,../../studies/PMC11499910/README.md,1,10,6,0,10,2,1
+PMC11552219,epidemiology,orthostatic,https://pmc.ncbi.nlm.nih.gov/articles/PMC11552219/,../../studies/PMC11552219/README.md,2,4,3,3,4,0,0
+PMC11260697,epidemiology,delay,https://pmc.ncbi.nlm.nih.gov/articles/PMC11260697/,../../studies/PMC11260697/README.md,1,10,6,1,10,0,0

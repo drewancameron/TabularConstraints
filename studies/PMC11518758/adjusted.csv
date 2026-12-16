@@ -1,0 +1,8 @@
+model,variable,level,reference,aor,al,au,min_se,printed_min_or,printed_max_or,printed,wider_min_or,wider_max_or,wider
+isolation,residence,lt5,ge5,3.35,1.04,10.81,0.5207105611861,3.345,3.355,open,3.33,3.37,open
+isolation,barriers,yes,no,6.56,2.00,21.57,0.5189395394591,6.559129134268,6.565,open,6.54,6.58,open
+isolation,interest,yes,no,0.19,0.05,0.69,0.541721834809,0.185,0.195,open,0.1805,0.1976107284537,open
+loneliness,frailty,yes,no,2.69,0.88,8.17,0.4770977521664,2.685,2.689772295195,open,2.67,2.71,open
+loneliness,boredom,yes,no,4.06,1.63,12.11,0.484734277993,4.435157832592,4.065,wald_symmetry,4.411904350731,4.08,wald_symmetry
+loneliness,livability,low,high,3.35,0.81,13.87,0.6093247046893,3.345,3.355,open,3.33,3.37,open
+loneliness,knowledge,low,high,4.61,1.42,15.02,0.5368523497839,4.609362754221,4.615,open,4.59,4.63,open

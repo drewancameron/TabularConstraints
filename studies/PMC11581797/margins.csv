@@ -1,0 +1,9 @@
+model,variable,cases,controls,n
+T5,age,165,255,420
+T5,duration,165,255,420
+T5,occupancy,165,255,420
+T5,soap,165,255,420
+T5,meals,165,255,420
+T5,fruit,165,255,420
+T5,hygiene,165,255,420
+T5,trimming,165,255,420

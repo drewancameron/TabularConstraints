@@ -1,0 +1,120 @@
+"sex","age","education","bmi","sitting","exercise","cases","controls"
+"Female","25–34","No School","<25","Less than 8 hrs","Vigorous / moderate",0,1
+"Female","35–44","No School","<25","Less than 8 hrs","Vigorous / moderate",0,1
+"Male","19–24","Primary school","<25","Less than 8 hrs","Vigorous / moderate",0,2
+"Female","25–34","Primary school","<25","Less than 8 hrs","Vigorous / moderate",0,3
+"Male","35–44","Primary school","<25","Less than 8 hrs","Vigorous / moderate",0,3
+"Male","19–24","Secondary","<25","Less than 8 hrs","Vigorous / moderate",0,3
+"Male","25–34","Secondary","<25","Less than 8 hrs","Vigorous / moderate",0,2
+"Female","35–44","Secondary","<25","Less than 8 hrs","Vigorous / moderate",0,1
+"Male","45–54","Secondary","<25","Less than 8 hrs","Vigorous / moderate",0,4
+"Male","19–24","University","<25","Less than 8 hrs","Vigorous / moderate",0,3
+"Male","25–34","University","<25","Less than 8 hrs","Vigorous / moderate",0,15
+"Female","25–34","University","<25","Less than 8 hrs","Vigorous / moderate",0,2
+"Male","35–44","University","<25","Less than 8 hrs","Vigorous / moderate",0,2
+"Female","35–44","University","<25","Less than 8 hrs","Vigorous / moderate",0,3
+"Male","45–54","University","<25","Less than 8 hrs","Vigorous / moderate",0,3
+"Male","55–64","University","<25","Less than 8 hrs","Vigorous / moderate",0,2
+"Female","25–34","No School","> = 25","Less than 8 hrs","Vigorous / moderate",0,2
+"Female","35–44","No School","> = 25","Less than 8 hrs","Vigorous / moderate",2,2
+"Female","45–54","No School","> = 25","Less than 8 hrs","Vigorous / moderate",3,0
+"Female","55–64","No School","> = 25","Less than 8 hrs","Vigorous / moderate",1,2
+"Female","25–34","Primary school","> = 25","Less than 8 hrs","Vigorous / moderate",0,2
+"Female","35–44","Primary school","> = 25","Less than 8 hrs","Vigorous / moderate",2,0
+"Female","55–64","Primary school","> = 25","Less than 8 hrs","Vigorous / moderate",0,2
+"Female","19–24","Secondary","> = 25","Less than 8 hrs","Vigorous / moderate",0,2
+"Female","35–44","Secondary","> = 25","Less than 8 hrs","Vigorous / moderate",0,1
+"Male","55–64","Secondary","> = 25","Less than 8 hrs","Vigorous / moderate",0,4
+"Female","25–34","University","> = 25","Less than 8 hrs","Vigorous / moderate",0,2
+"Male","35–44","University","> = 25","Less than 8 hrs","Vigorous / moderate",0,6
+"Female","35–44","University","> = 25","Less than 8 hrs","Vigorous / moderate",0,4
+"Male","45–54","University","> = 25","Less than 8 hrs","Vigorous / moderate",2,0
+"Male","55–64","University","> = 25","Less than 8 hrs","Vigorous / moderate",0,3
+"Male","25–34","No School","<25","Less than 8 hrs","Low or none",0,2
+"Female","25–34","No School","<25","Less than 8 hrs","Low or none",0,9
+"Male","35–44","No School","<25","Less than 8 hrs","Low or none",0,2
+"Female","35–44","No School","<25","Less than 8 hrs","Low or none",2,9
+"Female","45–54","No School","<25","Less than 8 hrs","Low or none",0,5
+"Female","55–64","No School","<25","Less than 8 hrs","Low or none",4,0
+"Male",">64","No School","<25","Less than 8 hrs","Low or none",0,2
+"Female",">64","No School","<25","Less than 8 hrs","Low or none",0,2
+"Female","19–24","Primary school","<25","Less than 8 hrs","Low or none",0,1
+"Female","25–34","Primary school","<25","Less than 8 hrs","Low or none",0,11
+"Female","35–44","Primary school","<25","Less than 8 hrs","Low or none",0,6
+"Male","45–54","Primary school","<25","Less than 8 hrs","Low or none",0,5
+"Female","45–54","Primary school","<25","Less than 8 hrs","Low or none",6,4
+"Male","55–64","Primary school","<25","Less than 8 hrs","Low or none",0,2
+"Female","55–64","Primary school","<25","Less than 8 hrs","Low or none",0,2
+"Male",">64","Primary school","<25","Less than 8 hrs","Low or none",0,2
+"Male","19–24","Secondary","<25","Less than 8 hrs","Low or none",0,5
+"Female","19–24","Secondary","<25","Less than 8 hrs","Low or none",2,5
+"Male","25–34","Secondary","<25","Less than 8 hrs","Low or none",0,4
+"Female","25–34","Secondary","<25","Less than 8 hrs","Low or none",0,8
+"Male","35–44","Secondary","<25","Less than 8 hrs","Low or none",0,6
+"Female","35–44","Secondary","<25","Less than 8 hrs","Low or none",2,1
+"Female","45–54","Secondary","<25","Less than 8 hrs","Low or none",0,2
+"Male",">64","Secondary","<25","Less than 8 hrs","Low or none",0,2
+"Female",">64","Secondary","<25","Less than 8 hrs","Low or none",2,0
+"Male","19–24","University","<25","Less than 8 hrs","Low or none",0,4
+"Female","19–24","University","<25","Less than 8 hrs","Low or none",0,2
+"Male","25–34","University","<25","Less than 8 hrs","Low or none",0,9
+"Female","25–34","University","<25","Less than 8 hrs","Low or none",2,5
+"Male","35–44","University","<25","Less than 8 hrs","Low or none",0,15
+"Female","35–44","University","<25","Less than 8 hrs","Low or none",0,4
+"Male","45–54","University","<25","Less than 8 hrs","Low or none",0,3
+"Male","55–64","University","<25","Less than 8 hrs","Low or none",0,1
+"Male","25–34","No School","> = 25","Less than 8 hrs","Low or none",0,2
+"Female","25–34","No School","> = 25","Less than 8 hrs","Low or none",2,2
+"Female","35–44","No School","> = 25","Less than 8 hrs","Low or none",1,5
+"Female","45–54","No School","> = 25","Less than 8 hrs","Low or none",6,1
+"Female","55–64","No School","> = 25","Less than 8 hrs","Low or none",6,2
+"Female","19–24","Primary school","> = 25","Less than 8 hrs","Low or none",2,2
+"Male","25–34","Primary school","> = 25","Less than 8 hrs","Low or none",0,1
+"Female","25–34","Primary school","> = 25","Less than 8 hrs","Low or none",2,1
+"Male","35–44","Primary school","> = 25","Less than 8 hrs","Low or none",0,1
+"Female","35–44","Primary school","> = 25","Less than 8 hrs","Low or none",3,2
+"Male","45–54","Primary school","> = 25","Less than 8 hrs","Low or none",0,4
+"Female","45–54","Primary school","> = 25","Less than 8 hrs","Low or none",1,2
+"Male","55–64","Primary school","> = 25","Less than 8 hrs","Low or none",0,8
+"Female","55–64","Primary school","> = 25","Less than 8 hrs","Low or none",6,0
+"Male",">64","Primary school","> = 25","Less than 8 hrs","Low or none",3,0
+"Female",">64","Primary school","> = 25","Less than 8 hrs","Low or none",1,2
+"Female","19–24","Secondary","> = 25","Less than 8 hrs","Low or none",2,6
+"Male","25–34","Secondary","> = 25","Less than 8 hrs","Low or none",0,2
+"Female","25–34","Secondary","> = 25","Less than 8 hrs","Low or none",2,6
+"Male","35–44","Secondary","> = 25","Less than 8 hrs","Low or none",0,4
+"Female","35–44","Secondary","> = 25","Less than 8 hrs","Low or none",10,3
+"Male","45–54","Secondary","> = 25","Less than 8 hrs","Low or none",0,6
+"Female","45–54","Secondary","> = 25","Less than 8 hrs","Low or none",3,4
+"Male","55–64","Secondary","> = 25","Less than 8 hrs","Low or none",0,2
+"Female","55–64","Secondary","> = 25","Less than 8 hrs","Low or none",5,2
+"Male",">64","Secondary","> = 25","Less than 8 hrs","Low or none",0,4
+"Female",">64","Secondary","> = 25","Less than 8 hrs","Low or none",2,0
+"Female","19–24","University","> = 25","Less than 8 hrs","Low or none",0,1
+"Male","25–34","University","> = 25","Less than 8 hrs","Low or none",0,14
+"Female","25–34","University","> = 25","Less than 8 hrs","Low or none",4,8
+"Male","35–44","University","> = 25","Less than 8 hrs","Low or none",0,4
+"Female","35–44","University","> = 25","Less than 8 hrs","Low or none",3,1
+"Male","45–54","University","> = 25","Less than 8 hrs","Low or none",1,13
+"Female","45–54","University","> = 25","Less than 8 hrs","Low or none",2,2
+"Male","55–64","University","> = 25","Less than 8 hrs","Low or none",3,7
+"Female","45–54","Primary school","<25","8 or more","Low or none",0,2
+"Female",">64","Primary school","<25","8 or more","Low or none",0,2
+"Female","25–34","University","<25","8 or more","Low or none",0,2
+"Male","55–64","University","<25","8 or more","Low or none",3,0
+"Female","35–44","No School","> = 25","8 or more","Low or none",0,1
+"Female","45–54","No School","> = 25","8 or more","Low or none",2,1
+"Female","55–64","No School","> = 25","8 or more","Low or none",0,3
+"Female","25–34","Primary school","> = 25","8 or more","Low or none",2,0
+"Female","35–44","Primary school","> = 25","8 or more","Low or none",2,2
+"Male",">64","Primary school","> = 25","8 or more","Low or none",2,0
+"Female",">64","Primary school","> = 25","8 or more","Low or none",2,0
+"Female","35–44","Secondary","> = 25","8 or more","Low or none",2,0
+"Female","45–54","Secondary","> = 25","8 or more","Low or none",4,0
+"Male","55–64","Secondary","> = 25","8 or more","Low or none",1,0
+"Female","55–64","Secondary","> = 25","8 or more","Low or none",2,0
+"Male",">64","Secondary","> = 25","8 or more","Low or none",4,0
+"Female",">64","Secondary","> = 25","8 or more","Low or none",2,0
+"Male","25–34","University","> = 25","8 or more","Low or none",0,2
+"Male","35–44","University","> = 25","8 or more","Low or none",3,2
+"Male",">64","University","> = 25","8 or more","Low or none",2,2

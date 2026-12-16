@@ -1,0 +1,9 @@
+model,variable,cases,controls,n
+poor_selfcare,sex,253,90,343
+poor_selfcare,residence,253,90,343
+poor_selfcare,education,253,90,343
+poor_selfcare,traditional,253,90,343
+poor_selfcare,alcohol,253,90,343
+poor_selfcare,hospital,253,90,343
+poor_selfcare,nyha,253,90,343
+poor_selfcare,meds,253,90,343

@@ -1,0 +1,19 @@
+"variable","level","cases","controls","profile_cases","profile_controls","match"
+"sex","Male",24,194,24,194,TRUE
+"sex","Female",109,171,109,171,TRUE
+"age","19–24",6,36,6,36,TRUE
+"age","25–34",14,117,14,117,TRUE
+"age","35–44",32,91,32,91,TRUE
+"age","45–54",30,61,30,61,TRUE
+"age","55–64",31,42,31,42,TRUE
+"age",">64",20,18,20,18,TRUE
+"education","No School",29,56,29,56,TRUE
+"education","Primary school",34,74,34,74,TRUE
+"education","Secondary",45,89,45,89,TRUE
+"education","University",25,146,25,146,TRUE
+"bmi","<25",23,196,23,196,TRUE
+"bmi","> = 25",110,169,110,169,TRUE
+"sitting","Less than 8 hrs",100,346,100,346,TRUE
+"sitting","8 or more",33,19,33,19,TRUE
+"exercise","Vigorous / moderate",10,82,10,82,TRUE
+"exercise","Low or none",123,283,123,283,TRUE

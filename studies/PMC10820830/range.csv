@@ -1,0 +1,3 @@
+question,group,first,first_level,second,second_level,outer_low,outer_high,attained_low,attained_high,n_distinct,gaps
+1,cases,gender,female,food,insecure,22,98,22,98,77,
+2,cases,hungarian,good,gender,female,0,6,0,6,7,

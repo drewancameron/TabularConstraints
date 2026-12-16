@@ -1,0 +1,22 @@
+model,variable,level,reference,aor,al,au,min_se,printed_min_or,printed_max_or,printed,wider_min_or,wider_max_or,wider
+postpartum,Age group (years),>28,≤28,1.03,0.56,1.90,0.1840699317023,1.025536444989,1.035,open,1.01,1.05,open
+postpartum,Marital status,Othersb,Married,1.34,0.37,4.87,0.4321092419786,1.335,1.345,open,1.32,1.36,open
+postpartum,Education,High school or lower,Diploma/bachelor or higher,1.48,0.77,2.81,0.1894825503959,1.475,1.47703249795,open,1.46,1.495225735466,open
+postpartum,Type of family,Nuclear family,Extended family,2.04,1.10,3.77,0.1864792969828,2.035,2.042394428116,open,2.02,2.06,open
+postpartum,Monthly household income (MMK),"≤700,000",">700,000",1.33,0.61,2.87,0.2210475755013,1.325,1.329708614697,open,1.31,1.349333168643,open
+postpartum,Income for household living,Not enough,Enough,2.15,1.09,4.25,0.1973589233874,2.146118589454,2.155,open,2.13,2.17,open
+postpartum,Planned pregnancy,No,Yes,2.76,1.47,5.16,0.1979128904004,2.755,2.76014039498,open,2.74,2.778164861919,open
+postpartum,ANC visits during the last pregnancy,<8 visits,≥8 visits,3.29,1.74,6.23,0.2057071789204,3.286392398969,3.295,open,3.27,3.31,open
+postpartum,Complications during the last pregnancy,Yes,No,1.42,0.73,2.76,0.1943335003144,1.415,1.425,open,1.4,1.44,open
+postpartum,Mode of delivery,Caesarean section,Vaginal delivery,1.39,0.68,2.83,0.2085335021421,1.385,1.393547631048,open,1.37,1.41,open
+postpartum,Birth assistant,Traditional birth attendant,Doctor/nurse/midwife,2.50,0.20,31.27,0.598925929,2.495,2.505,open,2.48,2.52,open
+postpartum,Gestational age,≤36 weeks,≥37 weeks,2.47,0.54,11.29,0.2521674342005,2.465,2.475,open,2.45,2.49,open
+postpartum,Birth weight of the last baby,"<2,500g","≥2,500g",5.69,1.17,27.71,0.278043050517,5.685,5.695,open,5.67,5.71,open
+postpartum,Sex of the last baby,Different from desired,Same as desire,1.64,0.90,2.99,0.1897507962677,1.635,1.645,open,1.62,1.66,open
+postpartum,Complications of the last baby,Yes,No,2.12,1.09,4.14,0.1942389961058,2.118130071549,2.125,open,2.1,2.14,open
+postpartum,Support from partner,No,Yes,11.28,5.62,22.63,0.242764160822,11.275,11.28369952631,open,11.26,11.3,open
+postpartum,Support from parents,No,Yes,3.83,2.08,7.04,0.2002098497369,3.825,3.83260029223,open,3.81,3.85,open
+postpartum,Support from parents-in-law,No,Yes,2.00,1.06,3.76,0.2201489736782,1.995,2.00242977405,open,1.98,2.02,open
+postpartum,Support from friends,No,Yes,1.74,0.95,3.18,0.1903903353984,1.735,1.744039850462,open,1.72,1.76,open
+postpartum,Depressive symptoms before the last pregnancy,Yes,No,1.53,0.64,3.65,0.258592397309,1.525,1.535,open,1.51,1.55,open
+postpartum,Depressive symptoms during the last pregnancy,Yes,No,3.08,1.52,6.26,0.2287532759139,3.078364013563,3.085,open,3.06,3.1,open

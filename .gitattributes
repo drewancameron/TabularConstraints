@@ -1,0 +1,3 @@
+# Preserve exact bytes for exported CSVs, including source hash manifests.
+*.csv -text whitespace=cr-at-eol
+*.gz binary

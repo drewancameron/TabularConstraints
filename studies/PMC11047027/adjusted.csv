@@ -1,0 +1,5 @@
+model,variable,level,reference,aor,al,au,min_se,printed_min_or,printed_max_or,printed,wider_min_or,wider_max_or,wider
+glycaemia,age,40–60,≤40,3.35,1.78,6.30,0.2418165258996,3.345,3.354761541451,open,3.33,3.37,open
+glycaemia,age,≥60,≤40,1.65,0.71,3.87,0.3130754060598,1.650704395099,1.655,open,1.63,1.67,open
+glycaemia,marital,Single,Ever married,2.53,1.21,5.30,0.2881748306926,2.525960213463,2.535,open,2.51,2.55,open
+glycaemia,marital,Married,Ever married,1.82,0.94,3.53,0.2581988897472,1.815454488551,1.825,open,1.8,1.84,open

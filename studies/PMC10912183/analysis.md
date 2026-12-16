@@ -1,0 +1,11 @@
+# PMC10912183 · Table 4 analysis record
+
+Use [PMC XML v1](https://pmc-oa-opendata.s3.amazonaws.com/PMC10912183.1/PMC10912183.1.xml), Methods on sampling, data quality, analysis and operational definitions, and Results with Tables 1–4 and Figure 1. The event is double burden as defined in Table 4. Use Table 3 overall counts, without adding overlapping anthropometric components. Link age, education, child sex and wealth to Table 1, child dietary diversity (<4 versus ≥4) to Table 2, and food security to the Figure 1 text. Check both regression columns for all six [Table 4 predictors](inputs.csv) with rows marked 1 as references. Consider reversal of the two dietary-diversity labels separately.
+
+Use the 661 participating mother–child pairs out of 702, one child per participating household. Questionnaires were reviewed for completeness. The SPSS 25 analysis does not specify imputation or further exclusions. Two-stage sampling and a planning design effect are reported, without cluster-level fit details. The Results also mention maternal dietary diversity among adjustment terms. Table 2 provides only overall maternal totals. If it was included, a fit based on just the six displayed factors is insufficient. A contradiction in shared fixed margins or log-Wald centering would survive additional terms.
+
+## Matching rule set before calculation
+
+Keep every count exact. Assume ordinary unweighted main-effects logistic regression with model-based 95% Wald limits on the log-odds scale, exponentiated for reporting. Require each reported point and each endpoint to match simultaneously on the same allocation. The primary band is half a unit in the last displayed place, including both boundaries. For each positive OR-scale component x, the sensitivity band is the larger of that half-unit and min(0.02, 0.05 x). This allows small numerical differences without giving tiny limits an unrestricted 0.02 allowance.
+
+Check linked counts, direct crude contrasts where published, and necessary adjusted interval conditions first. A contradiction excludes the whole assigned combination under that scenario. Only if all necessary conditions hold, seek integer allocations and independently verify fits. A failed search leaves feasibility unresolved.

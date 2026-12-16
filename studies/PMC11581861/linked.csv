@@ -1,0 +1,15 @@
+model,variable,level,source,expected_total,reported_cases_plus_controls,difference
+urban,education,cannot_read,Table 1,10,10,0
+urban,education,can_read,Table 1,17,17,0
+urban,education,primary,Table 1,66,66,0
+urban,education,secondary,Table 1,94,94,0
+urban,education,college,Table 1,73,73,0
+urban,complication,yes,Table 2,66,66,0
+urban,complication,no,Table 2,194,194,0
+urban,fetus_sex,male,Table 2,78,78,0
+urban,fetus_sex,female,Table 2,79,79,0
+urban,fetus_sex,unidentified,Table 2,103,103,0
+urban,planned,yes,Table 2,222,222,0
+urban,planned,no,Table 2,38,38,0
+urban,ever_depression,yes,Results,25,25,0
+urban,ever_depression,no,Results (260 minus 25),235,235,0

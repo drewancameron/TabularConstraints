@@ -1,0 +1,22 @@
+model,variable,level,reference,cases,controls,cor,cl,cu,aor,al,au
+Table5,age,18–30years,1,62,80,,,,,,
+Table5,age,31–40years,0,26,21,1.598,0.823,3.103,0.365,0.142,0.940
+Table5,age,>41years,0,14,7,2.581,0.982,6.780,0.521,0.139,1.951
+Table5,sex,Male,1,9,5,,,,,,
+Table5,sex,Female,0,93,103,0.502,0.162,1.551,0.191,0.043,0.840
+Table5,marital,Single,1,33,59,,,,,,
+Table5,marital,Married,0,56,41,2.442,1.359,4.389,1.912,0.787,4.648
+Table5,marital,Divorced,0,7,6,2.086,0.647,6.725,1.695,0.387,7.412
+Table5,marital,Widowed,0,6,2,5.364,1.024,28.098,2.634,0.260,26.730
+Table5,experience,≤2years,1,28,55,,,,,,
+Table5,experience,2–5years,0,52,48,2.128,1.167,3.880,1.519,0.702,3.287
+Table5,experience,>5 years,0,22,5,8.643,2.958,25.257,5.793,1.419,23.649
+Table5,water_change,Within 30 min,1,17,9,,,,,,
+Table5,water_change,Every hour,0,80,87,0.487,0.205,1.154,1.015,0.356,2.894
+Table5,water_change,Every 6 h,0,5,12,0.221,0.059,0.825,0.460,0.091,2.313
+Table5,cover,No,1,3,14,,,,,,
+Table5,cover,Yes,0,99,94,4.915,1.369,17.650,2.236,0.537,9.300
+Table5,environment,No,1,30,62,,,,,,
+Table5,environment,Yes,0,72,46,3.235,1.826,5.730,2.860,1.484,5.512
+Table5,knowledge,Poor,1,24,56,,,,,,
+Table5,knowledge,Good,0,78,52,3.500,1.934,6.334,2.726,1.317,5.643

@@ -1,0 +1,9 @@
+model,variable,level,reference,cases,controls,cor,cl,cu,aor,al,au
+S1M4,severe,no,1,122,152,,,,,,
+S1M4,severe,yes,0,10,4,,,,1.70,0.40,7.15
+S1M4,nonsevere,no,1,111,144,,,,,,
+S1M4,nonsevere,yes,0,21,12,,,,1.58,0.63,3.95
+S1M4,prescription,no,1,97,134,,,,,,
+S1M4,prescription,yes,0,35,22,,,,1.86,0.91,3.80
+S1M4,laboratory,no,1,110,142,,,,,,
+S1M4,laboratory,yes,0,22,14,,,,1.14,0.47,2.75

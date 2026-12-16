@@ -1,0 +1,5 @@
+# Analysis plan
+
+Use [Tables 1 and 3](https://pmc.ncbi.nlm.nih.gov/articles/PMC10927344/), Results on associated factors and Methods on SPSS 22. Table 3 lists No before Yes. Model 151 IDA cases and 213 noncases. The 201 anaemic children of Table 2 are a different subset. Keep Table 1 demographics where shared. For deworming preserve an unreported stratum under the full N and use the available rows for its own crude comparison. No imputation or separate fit size identified. Check all Table 3 crude rows and the displayed adjusted sex, current diarrhoea, acceptable meal frequency, vegetable and fruit levels, with printed references. Assess materially ambiguous labels without replacing primary inputs.
+
+Assume ordinary logistic regression with an intercept, categorical main effects and model-based 95% Wald intervals. Keep all counts fixed and compare each OR and endpoint at half a last unit, then max(printed,min(0.02,0.05 × target)). An exact conflict in linked counts or a fixed crude contrast excludes the full conjunction independently of the adjustment. If so, assess any narrower adjusted conclusion separately.
